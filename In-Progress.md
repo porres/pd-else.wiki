@@ -10,5 +10,5 @@
 **Remaining:**
 - [autofade~] has a different (broken backwards compatibility) structure and is now multichannel (in progress)
 
-For 1.0 Beta 9
+**For 1.0 Beta 9**
 - new [envgen~] object
