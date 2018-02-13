@@ -1,4 +1,4 @@
-For 1.0 Beta 8
+**For 1.0 Beta 8**
 - renamed [tdel~]/[tdel2~]/[tgate~] to [trig.delay~]/[trig.delay2~]/[timed.gate~]
 - [metro~] object has been renamed to [tempo~] and now includes a new swing feature
 - [loop] now can also count backwards and has a secondary bang outlet
