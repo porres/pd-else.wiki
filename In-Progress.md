@@ -7,5 +7,8 @@ For 1.0 Beta 8
 - [dust~] and [dust2~] are now actual clones of supercollider's
 - 3 new objects: - [tempo] / [window] / [togedge~]
 
+**Remaining:**
 - [autofade~] has a different (broken backwards compatibility) structure and is now multichannel (in progress)
-- new [envgen~] object (in progress)
+
+For 1.0 Beta 9
+- new [envgen~] object
