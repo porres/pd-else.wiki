@@ -5,7 +5,7 @@
 - [asr~] has a status outlet like [adsr~]
 - [sr~] now also reports period
 - [dust~] and [dust2~] are now actual clones of supercollider's
-- 3 new objects: - [tempo] / [window] / [togedge~]
+- 4 new objects: - [tempo] / [window] / [togedge~] / [biquads~]
 
 **Remaining:**
 - [autofade~] has a different (broken backwards compatibility) structure and is now multichannel (in progress)
