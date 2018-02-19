@@ -5,7 +5,7 @@
 - [asr~] has a status outlet like [adsr~]
 - [sr~] and [nyquist~] now also report period (in sec and ms)
 - [dust~] and [dust2~] are now actual clones of supercollider's
-- 12 new objects for a total of 176: - [lorenz~] / [lfo] / [toany] / [fromany] / [tempo] / [window] / [togedge~] / [biquads~] / [lop.bw~] / [hip.bw~] / [fbsine2~] / [pack2]
+- 13 new objects for a total of 177: - [lorenz~] / [lfo] / [toany] / [fromany] / [tempo] / [window] / [togedge~] / [biquads~] / [lop.bw~] / [hip.bw~] / [fbsine2~] / [player~] / [pack2]
 
 **Remaining:**
 - [autofade~] has a different (broken backwards compatibility) structure and is now multichannel (in progress)
