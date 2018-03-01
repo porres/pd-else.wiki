@@ -13,7 +13,7 @@ Improvements:
 - [asr~] has a status outlet like [adsr~]
 - [ramp~] has a secondary bang outlet
 - [sr~] and [nyquist~] now also report period (in sec and ms)
-- 15 new objects for a total of 179: - [matrix.ctl] / [lorenz~] / [lfo] / [toany] / [fromany] / [tempo] / [window] / [togedge~] / [biquads~] / [lop.bw~] / [hip.bw~] / [fbsine2~] / [player~]  / [autofade2~] / [pack2]
+- 16 new objects for a total of 180: - [mtx~] / [mtx.ctl] / [lorenz~] / [lfo] / [toany] / [fromany] / [tempo] / [window] / [togedge~] / [biquads~] / [lop.bw~] / [hip.bw~] / [fbsine2~] / [player~]  / [autofade2~] / [pack2]
 
 **For 1.0 Beta 9**
 - new [envgen~] object
