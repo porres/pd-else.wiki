@@ -8,7 +8,7 @@ Improvements:
 - [args] now sets args
 - [dir] now can get the directory from parent patches
 - clicking on [player~]/[sampler~] opens files, [player~] can search for files in the same folder as the parent patch, clicking on [e]/pi is the same as "bang"
-- 25 new objects (for a total of 206): [hot], [crusher~], [quantizer~], [int~], [rint~], [pinknoise~], [ffdelay~], [mavg~], [suspedal], [voices], [mono], [message], [link], [colors], [pic], [hex2dec], [dec2hex], [click], [properties], [car2pol], [car2pol~], [mag], [mag~], [pol2car] & [pol2car~].
+- 25 new objects (for a total of 207): [hot], [crusher~], [quantizer~], [int~], [rint~], [pinknoise~], [ffdelay~], [mavg~], [suspedal], [voices], [mono], [message], [link], [colors], [pic], [hex2dec], [dec2hex], [click], [properties], [car2pol], [car2pol~], [mag], [mag~], [pol2car] & [pol2car~].
 
 
 
