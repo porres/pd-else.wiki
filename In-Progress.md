@@ -12,3 +12,4 @@ Improvements:
 
 (in progress)
 - new objects: [message] / [envgen~]
+- add retrigger to adsr~ / asr~
