@@ -13,3 +13,4 @@ Improvements:
 (in progress)
 - new objects: [message] / [envgen~]
 - add retrigger to adsr~ / asr~
+- removing or fixing inlet2~
