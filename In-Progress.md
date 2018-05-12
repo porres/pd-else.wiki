@@ -11,6 +11,8 @@ Improvements:
 - 28 new objects (for a total of 210): [schmitt], [schmitt~], [hot], [crusher~], [quantizer], [quantizer~], [int~], [rint], [rint~], [pinknoise~], [ffdelay~], [mavg~], [suspedal], [voices], [mono], [openfile], [colors], [pic], [hex2dec], [dec2hex], [click], [properties], [car2pol], [car2pol~], [mag], [mag~], [pol2car] & [pol2car~].
 
 (in progress)
-- new objects: [message] / [envgen~]
 - add retrigger to adsr~ / asr~
 - removing or fixing inlet2~
+
+(for next)
+- new objects: [message] / [envgen~]
