@@ -1,7 +1,7 @@
 **1.0 Beta 9**
 
 Breaking changes:
-- [graph~]: new method, bla bla bla 
+- [graph~]: new design, and you can now set a "skip" parameter that reflects on the refresh rate. The changed parameters are saved with the patch.
 - [inlet2~] removed because it crashed on windows
 - [oscbank~] reverted back to version from 1.0 beta 7 because [inlet2~] was removed 
 
