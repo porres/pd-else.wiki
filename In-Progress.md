@@ -2,6 +2,8 @@
 
 Breaking changes:
 - [graph~]: new method, bla bla bla 
+- [inlet2~] removed because it crashed on windows
+- [oscbank~] reverted back to version from 1.0 beta 7 because [inlet2~] was removed 
 
 Improvements:
 - fixed [lfo]
@@ -13,7 +15,6 @@ Improvements:
 
 (in progress)
 - more examples to [suspedal]
-- removing or fixing inlet2~  // fix oscbank~ (plateverb~-help.pd also crashes)
 
 **Beta 10**
 - new objects: [message] / [envgen~]
