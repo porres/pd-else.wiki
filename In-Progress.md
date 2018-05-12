@@ -12,6 +12,7 @@ Improvements:
 - 28 new objects (for a total of 210): [schmitt], [schmitt~], [hot], [crusher~], [quantizer], [quantizer~], [int~], [rint], [rint~], [pinknoise~], [ffdelay~], [mavg~], [suspedal], [voices], [mono], [openfile], [colors], [pic], [hex2dec], [dec2hex], [click], [properties], [car2pol], [car2pol~], [mag], [mag~], [pol2car] & [pol2car~].
 
 (in progress)
+- more examples to [suspedal]
 - fix plateverb~-help.pd crash
 - removing or fixing inlet2~
 
