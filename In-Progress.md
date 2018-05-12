@@ -13,8 +13,7 @@ Improvements:
 
 (in progress)
 - more examples to [suspedal]
-- fix plateverb~-help.pd crash
-- removing or fixing inlet2~
+- removing or fixing inlet2~  // fix oscbank~ (plateverb~-help.pd also crashes)
 
 **Beta 10**
 - new objects: [message] / [envgen~]
