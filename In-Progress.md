@@ -1,11 +1,12 @@
 **1.0 Beta 9**
 
-Breaking changes:
+Updates with breaking changes:
 - [graph~]: new design, and you can now set a "skip" parameter that reflects on the refresh rate. The changed parameters are saved with the patch.
+- [rescaled]/[rescaled~]: "factor" method changed to "exp", new behaviour for extra arguments
 - [inlet2~] removed because it crashed on windows
 - [oscbank~] reverted back to version from 1.0 beta 7 because [inlet2~] was removed 
 
-Updates/Improvements:
+Updates:
 - random number generator (noise) from supercollider ported by Matt Barber, brown~ and gray~ now use it
 - fixed [lfo]
 - [args] now sets args
