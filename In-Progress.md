@@ -5,7 +5,7 @@ Breaking changes:
 - [inlet2~] removed because it crashed on windows
 - [oscbank~] reverted back to version from 1.0 beta 7 because [inlet2~] was removed 
 
-Improvements:
+Updates/Improvements:
 - random number generator (noise) from supercollider ported by Matt Barber, brown~ and gray~ now use it
 - fixed [lfo]
 - [args] now sets args
