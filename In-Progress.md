@@ -6,6 +6,7 @@ Breaking changes:
 - [oscbank~] reverted back to version from 1.0 beta 7 because [inlet2~] was removed 
 
 Improvements:
+- random number generator (noise) from supercollider ported by Matt Barber, brown~ and gray~ now use it
 - fixed [lfo]
 - [args] now sets args
 - [dir] now can get the directory from parent patches
