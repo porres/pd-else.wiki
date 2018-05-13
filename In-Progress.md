@@ -16,7 +16,6 @@ Updates/Improvements:
 - 30 new objects (for a total of 211): [count], [mrms~], [schmitt], [schmitt~], [hot], [crusher~], [quantizer], [quantizer~], [int~], [rint], [rint~], [pinknoise~], [ffdelay~], [mavg~], [suspedal], [voices], [mono], [openfile], [colors], [pic], [hex2dec], [dec2hex], [click], [properties], [car2pol], [car2pol~], [mag], [mag~], [pol2car] & [pol2car~].
 
 (in progress)
-- more examples to [suspedal] 
 - [pinknoise~] from SC
 
 **Beta 10**
