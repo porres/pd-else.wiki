@@ -4,7 +4,7 @@
 [togedge~] changed to [status~], added an argument
 
 - imoprovements
-1 new object, for a total of 212 objects: [status]
+2 new object, for a total of 213 objects: [status] & [nbang].
 
 (In progress)
 - [pic], update
