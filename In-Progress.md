@@ -7,6 +7,6 @@
 2 new object, for a total of 213 objects: [status] & [nbang].
 
 (In progress)
-- [pic], update
+- [pic] update
 - new objects: [message] / [envgen~]
 
