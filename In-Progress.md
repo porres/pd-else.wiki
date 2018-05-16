@@ -3,8 +3,8 @@
 - breaking changes
 [togedge~] changed to [status~], added an argument
 
-- imoprovements
-2 new object, for a total of 213 objects: [status] & [nbang].
+- imoprovements 
+3 new object, for a total of 214 objects: [status], [blocksize~] & [nbang].
 
 (In progress)
 - [pic] update
