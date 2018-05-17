@@ -6,7 +6,7 @@
 - improvements:
 - [sr~] now sets the sample rate and outputs when sample rate changes
 - [nyquist~] outputs when sample rate changes
-- 3 new object, for a total of 214 objects: [status], [blocksize~] & [nbang].
+- 3 new objects, for a total of 214 objects: [status], [blocksize~] & [nbang].
 
 (In progress)
 - [pic] update
