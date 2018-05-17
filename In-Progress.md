@@ -1,9 +1,9 @@
 **Beta 10**
 
-- breaking changes
-[togedge~] changed to [status~], added an argument
+breaking changes:
+- [togedge~] changed to [status~], added an argument
 
-- improvements:
+improvements:
 - [sr~] now sets the sample rate and outputs when sample rate changes
 - [nyquist~] outputs when sample rate changes
 - 3 new objects, for a total of 214 objects: [status], [blocksize~] & [nbang].
