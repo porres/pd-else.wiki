@@ -7,7 +7,7 @@ improvements:
 - [sr~] now sets the sample rate and outputs when sample rate changes
 - [nyquist~] outputs when sample rate changes
 - [elapsed~] triggered in negative-positive transition, -ms flag
-- 4 new objects, for a total of 215 objects: [status], [drive~], [blocksize~] & [nbang].
+- 5 new objects, for a total of 216 objects: [status], [drive~], [blocksize~], [wavetable~] & [nbang].
 
 (In progress)
 - [pic] update
