@@ -7,7 +7,7 @@ improvements:
 - [sr~] now sets the sample rate and outputs when sample rate changes
 - [nyquist~] outputs when sample rate changes
 - [elapsed~] triggered in negative-positive transition, -ms flag
-- 8 new objects, for a total of 219 objects: [initmess], [status], [crossover~], [drive~], [shaper~], [blocksize~], [wavetable~] & [nbang].
+- 17 new objects, for a total of 228 objects: [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~],  [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~], [initmess], [status], [crossover~], [drive~], [shaper~], [blocksize~], [wavetable~] & [nbang].
 
 (In progress)
 - [pic] update
