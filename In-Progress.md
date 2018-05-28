@@ -2,6 +2,7 @@
 
 breaking changes:
 - [togedge~] changed to [status~], added an argument
+- [rotate~] is now multichannel and 1st argument is now number of channels
 
 improvements:
 - [sr~] now sets the sample rate and outputs when sample rate changes
