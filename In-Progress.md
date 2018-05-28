@@ -12,5 +12,5 @@ improvements:
 
 (In progress)
 - [pic] update
-- new objects: [message] / [envgen~]
+- new object: [envgen~]
 
