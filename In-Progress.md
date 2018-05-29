@@ -5,6 +5,7 @@ breaking changes:
 - [rotate~] is now multichannel and 1st argument is now number of channels
 
 improvements:
+- [lfo] frequency fixed
 - [sr~] now sets the sample rate and outputs when sample rate changes
 - [nyquist~] outputs when sample rate changes
 - [elapsed~] triggered in negative-positive transition, -ms flag
