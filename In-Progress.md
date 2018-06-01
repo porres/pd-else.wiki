@@ -5,7 +5,7 @@ Updates with breaking changes:
 - [rotate~] is now multichannel and 1st argument is now number of channels
 
 Other Updates:
-- [fbdelay~] added 4 point interpolation, added samps mode and -gain flag
+- [fbdelay~] added 4 point interpolation instead of linear, added samps mode and -gain flag
 - [lfo] frequency fixed
 - [sr~] now sets the sample rate and outputs when sample rate changes
 - [nyquist~] outputs when sample rate changes
