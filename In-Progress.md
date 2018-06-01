@@ -1,10 +1,10 @@
 **Beta 10**
 
-breaking changes:
+Updates with breaking changes:
 - [togedge~] changed to [status~], added an argument
 - [rotate~] is now multichannel and 1st argument is now number of channels
 
-improvements:
+Other Updates:
 - [fbdelay~] added 4 point interpolation, added samps mode and -gain flag
 - [lfo] frequency fixed
 - [sr~] now sets the sample rate and outputs when sample rate changes
