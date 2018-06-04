@@ -10,7 +10,7 @@ Other Updates:
 - [sr~] now sets the sample rate and outputs when sample rate changes
 - [nyquist~] outputs when sample rate changes
 - [elapsed~] triggered in negative to positive transition, -ms flag
-- 20 new objects, for a total of 231 objects: [coin], [table~], [randpulse2~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~],  [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~], [initmess], [status], [crossover~], [drive~], [shaper~], [blocksize~], [wavetable~] & [nbang].
+- 21 new objects, for a total of 232 objects: [bpm], [coin], [table~], [randpulse2~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~],  [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~], [initmess], [status], [crossover~], [drive~], [shaper~], [blocksize~], [wavetable~] & [nbang].
 
 (In progress)
 - [pic] update
