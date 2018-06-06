@@ -2,7 +2,7 @@
 
 Updates with breaking changes:
 - [togedge~] changed to [status~], added an argument
-- [rotate~] is now multichannel and 1st argument is now number of channels
+- [rotate~] is now multichannel and 1st argument now represents number of channels
 
 Other Updates:
 - [fbdelay~] added 4 point interpolation instead of linear, added samps mode and -gain flag
