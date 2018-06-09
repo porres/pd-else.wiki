@@ -13,8 +13,10 @@ Other Updates:
 - [nyquist~] outputs when sample rate changes
 - [elapsed~] triggered in negative to positive transition, -ms flag
 - 22 new objects, for a total of 233 objects: [noisegate~], [bpm], [coin], [table~], [randpulse2~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~],  [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~], [initmess], [status], [crossover~], [drive~], [shaper~], [blocksize~], [wavetable~] & [nbang].
+- many bug fixes, featuring objects like [ramp~] and [player~] and others.
 
 (In progress)
 - [pic] update
 - new object: [envgen~]
+- [dir] bug
 
