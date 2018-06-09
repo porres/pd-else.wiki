@@ -3,10 +3,12 @@
 Updates with breaking changes:
 - [togedge~] changed to [status~], added an argument
 - [rotate~] is now multichannel and 1st argument now represents number of channels
+- [sawtooth~] renamed to [saw~]
+- [triangular~] renamed to [tri~].
 
 Other Updates:
 - [fbdelay~] added 4 point interpolation instead of linear, added samps mode and -gain flag
-- [lfo] frequency fixed
+- [lfo] frequency bug fixed
 - [sr~] now sets the sample rate and outputs when sample rate changes
 - [nyquist~] outputs when sample rate changes
 - [elapsed~] triggered in negative to positive transition, -ms flag
