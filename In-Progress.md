@@ -18,5 +18,3 @@ Other Updates:
 (In progress)
 - [pic] update
 - new object: [envgen~]
-- [dir] bug
-
