@@ -5,7 +5,8 @@ Breaking changes:
 - [mavg~] renamed to [mov.avg~]
 
 Improvements:
-[player~] - fix for windows
+
+- [player~] - fix for windows
 
 (In progress)
 - [pic] update
