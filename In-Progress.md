@@ -7,6 +7,7 @@ Breaking changes:
 Improvements:
 
 - [player~] - fix for windows
+- 1 new object (for a total of 248): [freqshift~]
 
 (In progress)
 - [pic] update
