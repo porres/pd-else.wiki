@@ -1,9 +1,9 @@
 **Beta 11**
 
 Breaking changes:
-- [mrms~] renamed to [mov.rms~]
-- [mavg~] renamed to [mov.avg~]
-- [pluck~], trigger now determines output amplitude
+- [mrms~] - renamed to [mov.rms~]
+- [mavg~] - renamed to [mov.avg~]
+- [pluck~] - trigger now determines output amplitude
 
 Improvements:
 
