@@ -8,7 +8,7 @@ Breaking changes:
 Improvements:
 
 - [player~] - fix for windows
-- 3 new objects (for a total of 250): [sequencer], [norm~] and [freqshift~]
+- 4 new objects (for a total of 251): [tremolo~], [sequencer], [norm~] and [freqshift~]
 
 (In progress)
 - [pic] update
