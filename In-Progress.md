@@ -8,6 +8,7 @@ Breaking changes:
 Improvements:
 
 - [player~] - fix for windows
+- [shaper~] - addition of a DC filter
 - 4 new objects (for a total of 251): [tremolo~], [sequencer], [norm~] and [freqshift~]
 
 (In progress)
