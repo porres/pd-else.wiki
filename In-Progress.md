@@ -4,10 +4,10 @@ Breaking changes:
 - [mrms~] - renamed to [mov.rms~]
 - [mavg~] - renamed to [mov.avg~]
 - [pluck~] - trigger now determines output amplitude
-- [rescale]/[rescale~] - added clip method/flag
 
 Improvements:
 
+- [rescale]/[rescale~] - added clip method/flag
 - [player~] - fix for windows
 - [shaper~] - addition of a DC filter
 - 5 new objects (for a total of 251): [svfilter~], [tremolo~], [sequencer], [norm~] and [freqshift~]
