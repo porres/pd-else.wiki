@@ -10,7 +10,7 @@ Improvements:
 - [rescale]/[rescale~] - added clip method/flag
 - [player~] - fix for windows
 - [shaper~] - addition of a DC filter
-- 5 new objects (for a total of 251): [svfilter~], [tremolo~], [sequencer], [norm~] and [freqshift~]
+- 6 new objects (for a total of 251): [select~], [svfilter~], [tremolo~], [sequencer], [norm~] and [freqshift~]
 
 (In progress)
 - [pic] update
