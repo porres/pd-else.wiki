@@ -5,6 +5,7 @@ Breaking changes:
 - [mavg~] - renamed to [mov.avg~]
 - [pluck~] - trigger now determines output amplitude
 - [downsample~] - default frequency argument now is pd's sample rate, not 0
+- [vsaw~] - width is now from 0 to 1 to be more like square~ 
 
 Improvements:
 
