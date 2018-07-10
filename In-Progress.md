@@ -6,6 +6,7 @@ Breaking changes:
 - [pluck~] - trigger now determines output amplitude
 - [downsample~] - default frequency argument now is pd's sample rate, not 0
 - [vsaw~] - width is now from 0 to 1 to be more like square~ 
+- [decay~] and [decay2~] - bang and float methods
 
 Improvements:
 
