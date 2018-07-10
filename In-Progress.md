@@ -10,7 +10,7 @@ Breaking changes:
 
 Improvements:
 
-- [changed2~] - added 2nd outlet like cyclone/changed~ 
+- [changed2~] - added 2nd outlet like cyclone/change~ 
 - [decay~] - bang and float methods
 - [rescale]/[rescale~] - added clip method/flag
 - [player~] - fix for windows
