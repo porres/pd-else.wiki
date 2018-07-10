@@ -1,7 +1,8 @@
 recycloned:
-- sigpack/impulse~
-- hcs/square~
-- hcs/pi
+- creb/count
 - creb/ramp~
 - creb/rms~
-- creb/count
+- hcs/pi
+- hcs/square~
+- sigpack/freqshift~
+- sigpack/impulse~
