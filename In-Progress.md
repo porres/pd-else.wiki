@@ -1,6 +1,7 @@
 **Beta 11**
 
 Breaking changes:
+- [accum~] - is now a proper accumulator (old behaviour is in a new object named [inc~])
 - [mrms~] - renamed to [mov.rms~] and -abs flag was added
 - [mavg~] - renamed to [mov.avg~]
 - [pluck~] - trigger now determines output amplitude
@@ -16,7 +17,7 @@ Improvements:
 - [rescale]/[rescale~] - added clip method/flag
 - [player~] - fix for windows
 - [shaper~] - addition of a DC filter
-- 6 new objects (for a total of 253): [envelope~], [svfilter~], [tremolo~], [sequencer], [norm~] and [freqshift~]
+- 7 new objects (for a total of 254): [inc~], [envelope~], [svfilter~], [tremolo~], [sequencer], [norm~] and [freqshift~]
 
 (In progress)
 - [pic] update
