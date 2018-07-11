@@ -10,6 +10,7 @@ Breaking changes:
 
 Improvements:
 
+- [clipnoise~] - added seed and made it a compuled object 
 - [changed2~] - added 2nd outlet like cyclone/change~ 
 - [decay~] - bang and float methods
 - [rescale]/[rescale~] - added clip method/flag
