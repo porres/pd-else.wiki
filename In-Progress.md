@@ -1,7 +1,7 @@
 **Beta 11**
 
 Breaking changes:
-- [mrms~] - renamed to [mov.rms~]
+- [mrms~] - renamed to [mov.rms~] and -abs flag was added
 - [mavg~] - renamed to [mov.avg~]
 - [pluck~] - trigger now determines output amplitude
 - [downsample~] - default frequency argument now is pd's sample rate, not 0
