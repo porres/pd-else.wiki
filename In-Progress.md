@@ -10,13 +10,13 @@ Breaking changes:
 - [decay2~] - normalization factor added, plus bang and float methods
 
 Improvements:
-
-- [clipnoise~] - added seed and made it a compuled object 
-- [changed2~] - added 2nd outlet like cyclone/change~ 
 - [decay~] - bang and float methods
+- [clipnoise~] - added seed and made it a compiled object 
+- [changed2~] - added 2nd outlet like cyclone/change~ 
 - [rescale]/[rescale~] - added clip method/flag
 - [player~] - fix for windows
 - [shaper~] - addition of a DC filter
+- [graph~] - added graph range parameter
 - 7 new objects (for a total of 254): [inc~], [envelope~], [svfilter~], [tremolo~], [sequencer], [norm~] and [freqshift~]
 
 (In progress)
