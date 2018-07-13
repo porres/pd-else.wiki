@@ -10,6 +10,7 @@ Breaking changes:
 - [decay2~] - normalization factor added, plus bang and float methods
 
 Improvements:
+- [pulsecount~] - added "max" argument
 - [decay~] - bang and float methods
 - [clipnoise~] - added seed and made it a compiled object 
 - [changed2~] - added 2nd outlet like cyclone/change~ 
