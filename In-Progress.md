@@ -1,7 +1,7 @@
 **Beta 11**
 
 Breaking changes:
-- [accum~] - is now a proper accumulator (old behaviour is in a new object named [inc~])
+- [accum~] - this was basically deleted, and a new proper accumulator is named as [add~] (the old behaviour is still kinda possible using [ramp~])
 - [mrms~] - renamed to [mov.rms~] and -abs flag was added
 - [mavg~] - renamed to [mov.avg~]
 - [pluck~] - trigger now determines output amplitude
@@ -18,7 +18,7 @@ Improvements:
 - [player~] - fix for windows
 - [shaper~] - addition of a DC filter
 - [graph~] - added graph range parameter
-- 9 new objects (for a total of 255): [bangdiv], [coin], [inc~], [envelope~], [svfilter~], [tremolo~], [sequencer], [norm~] and [freqshift~]
+- 9 new objects (for a total of 255): [add], [bangdiv], [coin], [envelope~], [svfilter~], [tremolo~], [sequencer], [norm~] and [freqshift~]
 
 (In progress)
 - [pic] update
