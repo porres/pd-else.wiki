@@ -6,3 +6,4 @@ recycloned:
 - hcs/square~
 - sigpack/freqshift~
 - sigpack/impulse~
+- mapping/median
