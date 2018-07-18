@@ -1,6 +1,7 @@
 **Beta 11**
 
 Breaking changes:
+- [past~] - this was deleted!
 - [accum~] - this was basically deleted, and a new proper accumulator is named as [add~] (the old behaviour is still kinda possible using [ramp~])
 - [mrms~] - renamed to [mov.rms~] and -abs flag was added
 - [mavg~] - renamed to [mov.avg~]
@@ -18,7 +19,7 @@ Improvements:
 - [player~] - fix for windows
 - [shaper~] - addition of a DC filter
 - [graph~] - added graph range parameter
-- 10 new objects (for a total of 256): [median], [add], [bangdiv], [coin], [envelope~], [svfilter~], [tremolo~], [sequencer], [norm~] and [freqshift~]
+- 10 new objects (for a total of 255): [median], [add], [bangdiv], [coin], [envelope~], [svfilter~], [tremolo~], [sequencer], [norm~] and [freqshift~]
 
 (In progress)
 - [pic] update
