@@ -7,7 +7,7 @@ Breaking changes:
 - [mavg~] - renamed to [mov.avg~]
 - [pluck~] - trigger now determines output amplitude
 - [downsample~] - default frequency argument now is pd's sample rate, not 0
-- [vsaw~] - width is now from 0 to 1 to be more like square~ 
+- [vsaw~] - width is now from 0 to 1 to be more like [square~] 
 - [decay2~] - normalization factor added, plus bang and float methods
 
 Improvements:
@@ -19,8 +19,7 @@ Improvements:
 - [player~] - fix for windows
 - [shaper~] - addition of a DC filter
 - [graph~] - added graph range parameter
-- 10 new objects (for a total of 255): [median], [add], [bangdiv], [coin], [envelope~], [svfilter~], [tremolo~], [sequencer], [norm~] and [freqshift~]
+- 11 new objects (for a total of 256): [median], [add], [bangdiv], [coin], [envelope~], [svfilter~], [tremolo~], [rm~], [sequencer], [norm~] and [freqshift~]
 
 (In progress)
-- [pic] update
 - new object: [envgen~]
