@@ -1,4 +1,4 @@
-recycloned:
+recycloned (objects that have the same name as old extended objects and are backwards compatible):
 - creb/count
 - creb/ramp~
 - creb/rms~
