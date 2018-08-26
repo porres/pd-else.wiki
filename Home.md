@@ -1,1 +1,1 @@
-Hi, welcome to the ELSE library wiki.
+Hi, welcome to the ELSE library wiki. Check the sidebar links!
