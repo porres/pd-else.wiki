@@ -2,7 +2,7 @@
 
 Breaking changes:
 - [past~] - this was deleted!
-- [accum~] - this was basically deleted, and a new proper accumulator is named as [add~] (the old behaviour is still kinda possible using [ramp~])
+- [accum~] - this was basically deleted, and a new proper accumulator is named as [add~] (the [accum~] behaviour is still kinda possible using [ramp~])
 - [mrms~] - renamed to [mov.rms~] and -abs flag was added
 - [mavg~] - renamed to [mov.avg~]
 - [pluck~] - trigger now determines output amplitude
