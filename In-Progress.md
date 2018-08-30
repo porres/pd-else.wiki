@@ -19,4 +19,4 @@ Improvements:
 - [player~] - fix for windows
 - [shaper~] - addition of a DC filter
 - [graph~] - added graph range parameter
-- 15 new objects (for a total of 260): [envgen~], [median], [add], [bangdiv], [coin], [power], [power~], [envelope~], [svfilter~], [tremolo~], [rm~], [sequencer], [norm~], [freqshift~] and [function~]
+- 16 new objects (for a total of 261): [envelope], [envgen~], [median], [add], [bangdiv], [coin], [power], [power~], [envelope~], [svfilter~], [tremolo~], [rm~], [sequencer], [norm~], [freqshift~] and [function~]
