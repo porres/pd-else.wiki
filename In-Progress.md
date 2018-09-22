@@ -1,8 +1,7 @@
-**Beta 13**
+**Beta 14**
 
 Breaking changes:
 - not yet
 
 Improvements:
-- [hann~] - fixed
-- 1 new object (for a total of 266): [comb.filt~].
+- 4 new objects (for a total of 270): [flanger~], [ping.pong~], [pshift~] and [morph~].
