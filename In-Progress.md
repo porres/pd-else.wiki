@@ -4,4 +4,4 @@ Breaking changes:
 - not yet
 
 Improvements:
-- 4 new objects (for a total of 270): [flanger~], [ping.pong~], [pshift~] and [morph~].
+- 5 new objects (for a total of 271): [flanger~], [vibrato~], [ping.pong~], [pshift~] and [morph~].
