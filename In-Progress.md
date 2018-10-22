@@ -5,5 +5,5 @@ Breaking changes:
 
 Improvements:
 - [envgen~] fix
-- [allpass.2nd~] help fix
-- [timed.gate~]: added ms method
+- [allpass.2nd~] - help fix
+- [timed.gate~] - added ms method
