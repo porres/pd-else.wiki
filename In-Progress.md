@@ -4,6 +4,6 @@ Breaking changes:
 - [envelope] renamed to [function]
 
 Improvements:
-- [envgen~] fix
+- [envgen~] - bug fix
 - [allpass.2nd~] - help fix
 - [timed.gate~] - added ms method
