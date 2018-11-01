@@ -3,6 +3,8 @@
 Breaking changes:
 - [envelope] renamed to [function]
 - [sampler~] renamed to [play.file~]
+- [pshift~] renamed to [pitch.shift~]
+- [freqshift~] renamed to [freq.shift~]
 
 Improvements:
 - [envgen~] - bug fix
