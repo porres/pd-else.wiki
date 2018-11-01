@@ -1,4 +1,4 @@
-"Recycloned" objects are objects that have the same name as old extended objects and are backwards compatible, they are:
+"Recycloned" objects are objects that have the same name as old extended objects and are also backwards compatible to them, they are:
 
 - creb/count
 - creb/ramp~
