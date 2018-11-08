@@ -5,10 +5,12 @@ Breaking changes:
 - [sampler~] renamed to [play.file~]
 - [pshift~] renamed to [pitch.shift~]
 - [freqshift~] renamed to [freq.shift~]
+- [sig2float~] is now a compiled object and "start" and "stop" messages are now sent to the main left inlet. Float in the right inlet now syncs the output.
 
 Improvements:
 - [envgen~] - bug fix
 - [allpass.2nd~] - help fix
 - [timed.gate~] - added 'ms' method
 - [graph~] - fixed range message
+- [sig2float~] is now a compiled object with many new features (such as: offset, sync and more), there's also a [s2f~] alias.
 - 2 new objects for a total of 273: [rec.file~] and [name]
