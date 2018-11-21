@@ -9,6 +9,7 @@ Breaking changes:
 - [sig2float~] is now a compiled object and "start" and "stop" messages are now sent to the main left inlet. Float in the right inlet now syncs the output.
 
 Improvements:
+- [tempo] - can now set time in ms
 - [envgen~] - bug fix
 - [allpass.2nd~] - help fix
 - [timed.gate~] - added 'ms' method
