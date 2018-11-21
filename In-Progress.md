@@ -1,6 +1,7 @@
 **Beta 15**
 
 Breaking changes:
+- [elapsed~] renamed to [detect~], and new options added (hz/bpm)
 - [envelope] renamed to [function]
 - [sampler~] renamed to [play.file~]
 - [pshift~] renamed to [pitch.shift~]
