@@ -15,4 +15,4 @@ Improvements:
 - [timed.gate~] - added 'ms' method
 - [graph~] - fixed range message
 - [sig2float~] is now a compiled object with many new features (such as: offset, sync and more), there's also a [s2f~] alias.
-- 9 new objects for a total of 280: [drunkard], [drunkard~], [stretch~], [gran.player~], [pvoc.player~], [pvoc.live~], [rec.file~], [impulse] and [pulse]
+- 10 new objects for a total of 281: [drunkard], [drunkard~], [stretch~], [gran.player~], [pvoc.player~], [pvoc.live~], [rec.file~], [vocoder~], [impulse] and [pulse]
