@@ -7,6 +7,7 @@ Breaking changes:
 - [pshift~] renamed to [pitch.shift~]
 - [freqshift~] renamed to [freq.shift~]
 - [sig2float~] is now a compiled object and "start" and "stop" messages are now sent to the main left inlet. Float in the right inlet now syncs the output.
+- [xgate2~] inlets were swapped
 
 Improvements:
 - [tempo]/[tempo~] - can now set time in ms
