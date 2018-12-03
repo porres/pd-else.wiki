@@ -10,7 +10,7 @@ Breaking changes:
 - [xgate2~] inlets were swapped
 
 Improvements:
-- [tempo]/[tempo~] - can now set time in ms
+- [tempo]/[tempo~] - can now set time in ms and have a subdivision parameter
 - [envgen~] - bug fix
 - [allpass.2nd~] - help fix
 - [timed.gate~] - added 'ms' method
