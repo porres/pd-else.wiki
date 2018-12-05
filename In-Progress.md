@@ -10,9 +10,11 @@ Breaking changes:
 - [xgate2~] inlets were swapped
 
 Improvements:
+- [allpass.2nd~] - help file fix
 - [tempo]/[tempo~] - can now set time in ms and have a subdivision parameter
 - [envgen~] - bug fix
-- [allpass.2nd~] - help fix
+- [coin]/[coin~] - added 2nd outlet for negative cases
+- [any2symbol]/[order] - fixed stack overflow for large lists.
 - [timed.gate~] - added 'ms' method
 - [graph~] - fixed range message
 - [sig2float~] is now a compiled object with many new features (such as: offset, sync and more), there's also a [s2f~] alias.
