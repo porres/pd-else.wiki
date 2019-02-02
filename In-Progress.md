@@ -1,4 +1,11 @@
-**Beta 16**
+**Beta 17**
+
+Breaking changes:
+- not yet
+
+Improvements/fixes:
+- 1 new object for a total of 294: [fdn.rev~].
+
 
 Breaking changes:
 - [xmod~] now defaults to a new FM method, PM is obtained via a flag
