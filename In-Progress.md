@@ -1,7 +1,7 @@
 **Beta 17**
 
 Breaking changes:
-- not yet
+- not yet, but there should be, of course.
 
 Improvements/fixes:
 - [rec.file~]: fixes and improvements.
