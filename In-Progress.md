@@ -4,4 +4,4 @@ Breaking changes:
 - not yet!
 
 Improvements/fixes:
-- 0 new object for a total of 294: 
+- 1 new object for a total of 295: [note] 
