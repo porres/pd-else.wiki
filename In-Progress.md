@@ -6,4 +6,4 @@ Breaking changes:
 Improvements/fixes:
 - [keyboard] now works properly in a subpatch
 - fixes to [display] and [any2symbol]
-- 3 new objects for a total of 296: [note], [giga.rev~] and [free.rev~] 
+- 3 new objects for a total of 297: [note], [giga.rev~] and [free.rev~] 
