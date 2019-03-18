@@ -6,4 +6,5 @@ Breaking changes:
 Improvements/fixes:
 - [keyboard] now works properly in a subpatch
 - fixes to [display] and [any2symbol]
+- fixes to "clip" function in [rescale]/[rescale~] 
 - 3 new objects for a total of 297: [note], [giga.rev~] and [free.rev~] 
