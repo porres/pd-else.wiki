@@ -10,4 +10,4 @@ Improvements/fixes:
 - finished [fdn.rev~] (it was experimental in the last release) 
 - 5 new objects for a total of 299: [above], [above~]*, [note], [giga.rev~] and [free.rev~] 
 
-- * The [above~] object is the same as the [past~] object that had been removed in ELSE 1.0 beta 11 
+- (*) The [above~] object is the same as the [past~] object that had been removed in ELSE 1.0 beta 11 
