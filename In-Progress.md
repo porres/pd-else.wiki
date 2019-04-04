@@ -8,4 +8,4 @@ Improvements/fixes:
 - fixes to [display] and [any2symbol]
 - fixes to "clip" function in [rescale]/[rescale~] 
 - finished [fdn.rev~] (it was experimental in the last release) 
-- 9 new objects for a total of 303: [note], [mono.rev~], [stereo.rev~], [giga.rev~], [free.rev~], [duck~], [slew~], [above] and [above~] (the [above~] object is the same as the [past~] object that had been removed in ELSE 1.0 beta 11).
+- 10 new objects for a total of 304: [meter], [note], [mono.rev~], [stereo.rev~], [giga.rev~], [free.rev~], [duck~], [slew~], [above] and [above~] (the [above~] object is the same as the [past~] object that had been removed in ELSE 1.0 beta 11).
