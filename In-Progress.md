@@ -5,6 +5,7 @@ Breaking changes:
 
 Improvements/fixes:
 - [keyboard] now works properly in a subpatch
+- [meter~] and [meter2~] now have a release hardcoded to 2 seconds
 - fixes to [display] and [any2symbol]
 - fixes to "clip" function in [rescale]/[rescale~] 
 - finished [fdn.rev~] (it was experimental in the last release) 
