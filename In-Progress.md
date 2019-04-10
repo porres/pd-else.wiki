@@ -8,5 +8,5 @@ Improvements/fixes:
 - [meter~] and [meter2~] now have a release hardcoded to 2 seconds
 - fixes to [display] and [any2symbol]
 - fixes to "clip" function in [rescale]/[rescale~] 
-- finished [fdn.rev~] (it was experimental in the last release) 
+- finished [fdn.rev~] - this was quite experimental in the last release, so in practice it counts as a new object.
 - 13 new objects for a total of 307: [meter], [note], [mono.rev~], [stereo.rev~], [giga.rev~], [free.rev~], [maxpeak~], [compress~], [duck~], [expand~], [slew~], [above] and [above~] (the [above~] object is the same as the [past~] object that had been removed in ELSE 1.0 beta 11).
