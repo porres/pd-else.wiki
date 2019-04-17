@@ -10,4 +10,4 @@ Improvements/fixes:
 - fixes to "clip" function in [rescale]/[rescale~] 
 - [player~], [gran.player~] and [pvoc.player~] now have a new 'range' parameter to set a sample range. 
 - finished [fdn.rev~] - this was quite experimental in the last release, so in practice it counts as a new object.
-- 22 new objects for a total of 316: [trigger2]/[t2], [avg], [mov.avg], [merge], [unmerge], [router], [selector], [meter], [note], [mono.rev~], [stereo.rev~], [giga.rev~], [free.rev~], [chorus~], [chorus2~], [maxpeak~], [compress~], [duck~], [expand~], [slew~], [above] and [above~] (the [above~] object is the same as the [past~] object that had been removed in ELSE 1.0 beta 11).
+- 26 new objects for a total of 320: [sort], [randu], [regroup], [scramble], [trigger2]/[t2], [avg], [mov.avg], [merge], [unmerge], [router], [selector], [meter], [note], [mono.rev~], [stereo.rev~], [giga.rev~], [free.rev~], [chorus~], [chorus2~], [maxpeak~], [compress~], [duck~], [expand~], [slew~], [above] and [above~] (the [above~] object is the same as the [past~] object that had been removed in ELSE 1.0 beta 11).
