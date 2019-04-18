@@ -4,6 +4,7 @@ Breaking changes:
 - [plateverb~] renamed to [plate.rev~] to conform with the standard of reverbe objects in else. All messages are now sent to a secondary inlet and a new "clear" method was included.
 
 Improvements/fixes:
+- [biplot] now works for cascading.
 - [keyboard] now works properly in a subpatch
 - [meter~] and [meter2~] now have a release hardcoded to 2 seconds
 - fixes to [display] and [any2symbol]
