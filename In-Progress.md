@@ -8,4 +8,4 @@ Improvements/fixes:
 - fixed a couple of bugs in [dir] where the open message crashed Pd.
 - added a symbol arg to [dir] to specify directory to open.
 - [function] now saves its args with the patch (still in progress, as it needs to take other args)
-- 1 new object for a total of 325: [message].
+- 2 new objects for a total of 326: [message] and [lfnoise].
