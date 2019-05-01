@@ -4,6 +4,7 @@ Breaking changes:
 - [changed] - removed the 'set' method
 
 Improvements/fixes:
+- [loop] - new -b flag sets it to output bangs instead of floats
 - [changed] - new inlet sets internal state instead of the 'set' method
 - [function] - new float input method and fixes to binding receive names.
 - [envgen~] - new inlet sets envelope
