@@ -2,7 +2,7 @@
 
 Breaking changes:
 - [changed] - removed the 'set' method
-- [setmess] - designed changed dramatically
+- [setmess] - designed changed dramatically, it almost got deleted and renamed
 
 Improvements/fixes:
 - [loop] - new -b flag sets it to output bangs instead of floats
