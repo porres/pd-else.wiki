@@ -5,6 +5,8 @@ Breaking changes:
 - [setmess] - designed changed dramatically, it almost got deleted and renamed
 
 Improvements/fixes:
+- [pick] - this was worthless, now it's fixed
+- [message] - now you can set a message to store.
 - [loop] - new -b flag sets it to output bangs instead of floats
 - [changed] - new inlet sets internal state instead of the 'set' method
 - [function] - new float input method and fixes to binding receive names.
