@@ -13,4 +13,4 @@ Improvements/fixes:
 - [note] - now it allows saving unexpanded receive names
 - [envgen~] - new inlet sets envelope
 - [dir] - fixed a bug with the dump message where it leaked file handles
-- 3 new object for a total of 329: [stack], [dollarzero] and [receiver].
+- 3 new objects for a total of 329: [stack], [dollarzero] and [receiver].
