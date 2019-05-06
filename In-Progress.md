@@ -9,7 +9,8 @@ Improvements/fixes:
 - [message] - now you can set a message to store.
 - [loop] - new -b flag sets it to output bangs instead of floats
 - [changed] - new inlet sets internal state instead of the 'set' method
-- [function] - new float input method and fixes to binding receive names.
+- [function] - new float input method and fixes to binding receive names
+- [note] - allows saving unexpanded receive names
 - [envgen~] - new inlet sets envelope
 - [dir] - fixed a bug with the dump message where it leaked file handles
 - 1 new object for a total of 327: [stack].
