@@ -6,7 +6,7 @@ Breaking changes:
 
 Improvements/fixes:
 - [pick] - this was worthless, now it's fixed
-- [message] - now you can set a message to store.
+- [message] - now you can set a message to store vias the main (hot) inlet and a new (cold) one.
 - [loop] - new -b flag sets it to output bangs instead of floats
 - [changed] - new inlet sets internal state instead of the 'set' method
 - [function] - new float input method and fixes to binding receive names
