@@ -10,7 +10,7 @@ Improvements/fixes:
 - [loop] - new -b flag sets it to output bangs instead of floats
 - [changed] - new inlet sets internal state instead of the 'set' method
 - [function] - new float input method and fixes to binding receive names
-- [note] - allows saving unexpanded receive names
+- [note] - now it allows saving unexpanded receive names
 - [envgen~] - new inlet sets envelope
 - [dir] - fixed a bug with the dump message where it leaked file handles
 - 3 new object for a total of 329: [stack], [dollarzero] and [receiver].
