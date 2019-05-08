@@ -6,6 +6,7 @@ Breaking changes:
 
 Improvements/fixes:
 - [pick] - this was worthless, now it's fixed
+- [rand.seq] - fixed a bug where lists with '0' crashed Pd.
 - [message] - now you can set a message to store vias the main (hot) inlet and a new (cold) one.
 - [loop] - new -b flag sets it to output bangs instead of floats
 - [changed] - new inlet sets internal state instead of the 'set' method
