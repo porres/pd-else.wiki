@@ -9,7 +9,7 @@ Improvements/fixes:
 - [message] - now you can set a message to store vias the main (hot) inlet and a new (cold) one.
 - [loop] - new -b flag sets it to output bangs instead of floats
 - [changed] - new inlet sets internal state instead of the 'set' method
-- [function] - new float input method and fixes to binding receive names
+- [function] - new float input method, fixes to binding receive names, ability to save unexpanded send/receive names
 - [note] - now it allows saving unexpanded receive names
 - [envgen~] - new inlet sets envelope
 - [dir] - fixed a bug with the dump message where it leaked file handles
