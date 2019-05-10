@@ -1,7 +1,7 @@
 **Beta 21**
 
 Breaking changes:
-- [loop] - the 2nd outlet was removed (painful change, but I got convinced that using trigger is a better design).
+- [loop] - the 2nd outlet was removed (painful change, but I got convinced that using trigger is a better design choice).
 
 Improvements/fixes:
 - [mtc.ctl] - new float method makes it a drum pattern. 
