@@ -7,4 +7,5 @@ Improvements/fixes:
 - [mtc.ctl] - new float method makes it a drum pattern. 
 - [loop] - new float inlet set number of iterations. 
 - [sort] - better and more efficient design under the hood. 
+- [play.file~] - fixed a regression bug where it didn't play if you only had 1 argument.
 - 0 new objects for a total of 329: [].
