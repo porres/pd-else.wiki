@@ -10,4 +10,6 @@ Improvements/fixes:
 - [play.file~] - fixed a regression bug where it didn't play if you only had 1 argument.
 - [unmerge] - fixed selector output, now a symbol/list selector is output.
 - [merge]/[unmerge] - added a -trim flag. 
+- [routetype] - now handles pointers.  
+- [display] - now it can print pointers.
 - 1 new object for a total of 330: [reverse].
