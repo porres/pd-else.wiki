@@ -12,4 +12,5 @@ Improvements/fixes:
 - [merge]/[unmerge] - added a -trim flag. 
 - [routetype] - now handles pointers.  
 - [display] - now it can print pointers.
+- [function] - fixed a bug that triggered a tcl error.
 - 1 new object for a total of 330: [reverse].
