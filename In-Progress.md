@@ -8,4 +8,6 @@ Improvements/fixes:
 - [loop] - new float inlet set number of iterations. 
 - [sort] - better and more efficient design under the hood. 
 - [play.file~] - fixed a regression bug where it didn't play if you only had 1 argument.
+- [unmerge] - fixed selector output, now a symbol/list selector is output.
+- [merge]/[unmerge] - added a -trim flag. 
 - 1 new object for a total of 330: [reverse].
