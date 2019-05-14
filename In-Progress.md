@@ -5,7 +5,7 @@ Breaking changes:
 
 Improvements/fixes:
 - [loop] - new float inlet set number of iterations. 
-- [mtc.ctl] - new float method makes it a drum pattern. 
+- [mtc.ctl] - new float method makes it a drum pattern. New import/export/flush methods.
 - [sort] - better and more efficient design under the hood. 
 - [play.file~] - fixed a regression bug where it didn't play if you only had 1 argument.
 - [unmerge] - fixed selector output, now a symbol/list selector is output.
