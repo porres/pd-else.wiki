@@ -5,7 +5,8 @@ Breaking changes:
 
 Improvements/fixes:
 - [loop] - new float inlet set number of iterations. 
-- [mtc.ctl] - new float method makes it a drum pattern. New import/export/flush methods. Improvements under the hood.
+- [mtc.ctl] - new float method makes it a drum pattern. New import/export/flush methods. Improvements under the hood. It can now keep/save its parameters as regular GUIs do.
+- [slider2d] - fixed a bug that didn't save its parameters/arguments right.
 - [sort] - better and more efficient design under the hood. 
 - [play.file~] - fixed a regression bug where it didn't play if you only had 1 argument.
 - [unmerge] - fixed selector output, now a symbol/list selector is output.
