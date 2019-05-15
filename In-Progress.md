@@ -15,4 +15,4 @@ Improvements/fixes:
 - [routetype] - can now handle pointers.  
 - [display] - now it can print pointers.
 - [function] - fixed a bug that triggered a tcl error.
-- 2 new objects for a total of 331: [reverse] and [rotate].
+- 3 new objects for a total of 331: [reverse], [rotate] and [drum.seq].
