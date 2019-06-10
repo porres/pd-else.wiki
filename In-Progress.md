@@ -1,11 +1,11 @@
 **Beta 21**
 
 Breaking changes:
-- [loop] - the 2nd outlet was removed (painful change, but I got convinced that using trigger is a better design choice).
+- [loop] - the 2nd outlet was removed (painful change, but I got convinced that just using trigger to send a bang after the loop is finished is a better design choice).
 
 Improvements/fixes:
 - [loop] - new float inlet set number of iterations. 
-- [mtx.ctl] - new float method makes it a drum pattern. New import/export/flush methods. Improvements under the hood. It can now keep/save its parameters as regular GUIs do. A new embed method save the contents with the object.
+- [mtx.ctl] - New import/export/flush methods. Improvements under the hood. It can now keep/save its parameters as regular GUIs do. A new embed method save the contents with the object.
 - [slider2d] - fixed a bug that didn't save its parameters/arguments right.
 - [graph~] - new 'dim' method/flag sets dimension.
 - [sort] - new outlet to spit indexes and better and more efficient design under the hood. 
