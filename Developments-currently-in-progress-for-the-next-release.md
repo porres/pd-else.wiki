@@ -1,4 +1,5 @@
 **Next Release: ELSE 1.0 Beta 21**
+----------------------------------------------------------------
 
 Breaking changes:
 - [loop] - the 2nd outlet was removed (painful change, but I got convinced that just using trigger to send a bang after the loop is finished is a better design choice).
