@@ -5,7 +5,7 @@ Breaking changes:
 
 Improvements/fixes:
 - [loop] - new float inlet set number of iterations. 
-- [mtx.ctl] - New import/export/flush methods. Improvements under the hood. It can now keep/save its parameters as regular GUIs do. A new embed method save the contents with the object.
+- [mtx.ctl] - New import/export/flush methods. Improvements under the hood. It can now keep/save its parameters as regular GUIs do. A new embed method saves the contents within the object.
 - [slider2d] - fixed a bug that didn't save its parameters/arguments right.
 - [graph~] - new 'dim' method/flag sets dimension.
 - [sort] - new outlet to spit indexes and better and more efficient design under the hood. 
