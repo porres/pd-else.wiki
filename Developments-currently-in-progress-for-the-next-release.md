@@ -16,4 +16,5 @@ Improvements/fixes:
 - [routetype] - can now handle pointers.  
 - [display] - now it can print pointers.
 - [function] - fixed a bug that triggered a tcl error.
+- [voices] - added a new 'voices' method that only works for list mode and resets the number of voices.
 - 4 new objects for a total of 333: [reverse], [rotate], [iterate] and [drum.seq].
