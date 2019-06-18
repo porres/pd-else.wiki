@@ -5,4 +5,5 @@ Breaking changes:
 - nothing yet
 
 Improvements/fixes:
-- nothing yet
+- [spectrograph~], nem 'dim' method to set dimensions and ability to set the object with flags and save the properties with the patch.
+- 0 new objects for a total of 333: [].
