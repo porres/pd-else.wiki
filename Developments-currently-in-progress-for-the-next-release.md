@@ -2,7 +2,7 @@
 ----------------------------------------------------------------
 
 Breaking changes:
-- 
+- nothing yet
 
 Improvements/fixes:
-- 
+- nothing yet
