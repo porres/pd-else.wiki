@@ -6,4 +6,4 @@ Breaking changes:
 
 Improvements/fixes:
 - [spectrograph~], nem 'dim' method to set dimensions and ability to set the object with flags and save the properties with the patch.
-- 2 new objects for a total of 335: [sum] and [stream].
+- 3 new objects for a total of 336: [sum], [slice] and [stream].
