@@ -1,4 +1,4 @@
-"Recycloned" objects are objects that have the same name as old objects from Pd Extended that were loaded automatically and are also backwards or 100% compatible to them, they are:
+These are objects that have the same name as old objects from Pd Extended that were loaded automatically. They all have the same purpose/idea and most have extra functionalities, but are also backwards or 100% compatible to these old ones from other legacy libraries, they are:
 
 - creb/count
 - creb/ramp~
