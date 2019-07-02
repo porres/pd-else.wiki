@@ -5,7 +5,7 @@ Breaking changes:
 - [dir] now needs to 'reopen' to reload the contents of a directory.
 
 Improvements/fixes:
-- [spectrograph~], new 'dim' method to set dimensions and ability to set the object with flags and save the properties with the patch.
 - [dir] can now specify a file format to browse in the directory, fixed a bug where the output wasn't sorted, new 'reopen' message. 
 - [sort] is now a compiled object that can also sort words. 
+- [spectrograph~], new 'dim' method to set dimensions and ability to set the object with flags and save the properties with the patch.
 - 3 new objects for a total of 336: [sum], [slice] and [stream].
