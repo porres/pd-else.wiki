@@ -2,7 +2,7 @@
 ----------------------------------------------------------------
 
 Breaking changes:
-- [dir]: the 3rd outlet now reports 'n' number of found files, the open flag is now reported on a new 4th outlet.?Moreover, [dir] now needs to 'reopen' to reload the contents of a directory.
+- [dir]: the 3rd outlet now reports 'n' number of found files, the open flag is now reported on a new 4th outlet. Moreover, [dir] now needs to 'reopen' to reload the contents of a directory.
 
 Improvements/fixes:
 - [dir] can now specify a file format to browse in the directory, fixed a bug where the output wasn't sorted, new 'reopen' message. 
