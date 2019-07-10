@@ -9,4 +9,5 @@ Improvements/fixes:
 - [sort] is now a compiled object that can also sort symbols. 
 - [spectrograph~], new 'dim' method to set dimensions and ability to set the object with flags and save the properties with the patch.
 - [envgen~], new 'exp' method/flag to set exponentiality of line segments.
+- [rescale]/[rescale~], negative exponentials are allowed, in the same way as in [envgen~].
 - 3 new objects for a total of 336: [sum], [slice] and [stream].
