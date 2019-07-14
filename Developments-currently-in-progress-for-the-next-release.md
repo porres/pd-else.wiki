@@ -2,7 +2,7 @@
 ----------------------------------------------------------------
 
 Breaking changes:
-- nothing yet.
+- [glide2~] and [slew~] were swapped.
 
 Improvements/fixes:
 - nothing yet.
