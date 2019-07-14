@@ -6,4 +6,4 @@ Breaking changes:
 
 Improvements/fixes:
 - nothing yet.
-- 0 new objects for a total of 336: .
+- 1 new object for a total of 337: [slew2~].
