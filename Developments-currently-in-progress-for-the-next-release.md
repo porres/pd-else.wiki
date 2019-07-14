@@ -2,7 +2,7 @@
 ----------------------------------------------------------------
 
 Breaking changes:
-- [glide2~] and [slew~] were swapped.
+- [glide2~] and [slew~] were swapped (as it only makes sense and I don't know what I was thinking, sorry).
 
 Improvements/fixes:
 - [glide~]/[glide2~] have an exponential parameter like [rescale~].
