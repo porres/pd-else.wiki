@@ -7,4 +7,5 @@ Breaking changes:
 Improvements/fixes:
 - [asr~]/[adsr~] have an optional exponential slew mode.
 - [glide~]/[glide2~] have an exponential parameter like [rescale~].
+- fixed missing symbol/list selector in [separator]. 
 - 1 new object for a total of 337: [slew2~].
