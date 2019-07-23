@@ -2,10 +2,10 @@
 ----------------------------------------------------------------
 
 Breaking changes:
-- [glide2~] and [slew~] were swapped (as it only makes sense and I don't know what I was thinking, sorry). The new [slew~] has also minor changes.
+- [glide2~] renamed to [lag~] and [slew~] renamed to [glide2~] (sorry, old names and structure didn't make sense! I don't know what I was thinking)..
 
 Improvements/fixes:
-- [asr~]/[adsr~] have an optional exponential slew mode.
+- [asr~]/[adsr~] have an optional exponential mode.
 - [glide~]/[glide2~] have an exponential parameter like [rescale~].
 - fixed missing symbol/list selector in [separator]. 
-- 1 new object for a total of 337: [slew2~].
+- 1 new object for a total of 337: [lag2~].
