@@ -9,4 +9,5 @@ Improvements/fixes:
 - [asr~]/[adsr~] have an optional log mode.
 - [glide~]/[glide2~] have an exponential parameter like [rescale~].
 - fixed missing symbol/list selector in [separator]. 
+- fixed [rint~] (this was useless, sorry). 
 - 1 new object for a total of 337: [lag2~].
