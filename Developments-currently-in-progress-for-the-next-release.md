@@ -10,4 +10,5 @@ Improvements/fixes:
 - [glide~]/[glide2~] have an exponential parameter like [rescale~]/[envgen~].
 - fixed missing symbol/list selector in [separator]. 
 - fixed [rint~] (this was useless, sorry). 
+- fixed [graph~] bug where dim message did reset range.
 - 1 new object for a total of 337: [lag2~].
