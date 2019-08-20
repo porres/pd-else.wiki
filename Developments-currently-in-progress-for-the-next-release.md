@@ -11,4 +11,4 @@ Improvements/fixes:
 - fixed missing symbol/list selector in [separator]. 
 - fixed [rint~] (this was useless, sorry). 
 - fixed [graph~] bug where dim message did reset range.
-- 5 new objects for a total of 341: [lag2~], [common.div], [factor], [mouse] & [button].
+- 6 new objects for a total of 341: [lag2~], [common.div], [factor], [mouse], [range.hsl] & [button].
