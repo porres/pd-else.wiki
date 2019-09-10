@@ -2,7 +2,7 @@
 ----------------------------------------------------------------
 
 Breaking changes:
-- nothing yet
+- [bpm] has been fixed and oversimplified.
 
 Improvements/fixes:
-- 0 new objects for a total of 342: (range.vsl)
+- 1 new objects for a total of 343: [op~] (range.vsl)
