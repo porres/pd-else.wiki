@@ -5,4 +5,4 @@ Breaking changes:
 - nothing yet
 
 Improvements/fixes:
-- 0 new objects for a total of 342: (rang.vsl)
+- 0 new objects for a total of 342: (range.vsl)
