@@ -10,6 +10,5 @@ These are objects that have the same name as old objects from Pd Extended that w
 - zexy/sort
 - zexy/sum
 
-conflicts:
-At least this one has the same name of an object present in Pd extended, but it's not loaded automatically. Anyway, it is not backwards compatible to it.
+**Conflict:** At least this one has the same name of an object present in Pd extended, but it's not loaded automatically. Anyway, it is not backwards compatible to it.
 - mrpeach/op~
