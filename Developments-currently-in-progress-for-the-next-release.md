@@ -5,6 +5,7 @@ Breaking changes:
 - [bpm] has been fixed and oversimplified.
 
 Improvements/fixes:
-- 10 new objects for a total of 352: [gui], [op~], [range], [range~], [out1~], [out4~], [out8~], [meter4~], [meter8~] and [pan8~] 
+- fixed negative frequencies for [lfnoise].
+- 12 new objects for a total of 354: [rampnoise], [stepnoise], [gui], [op~], [range], [range~], [out1~], [out4~], [out8~], [meter4~], [meter8~] and [pan8~] 
 
 comming (range.vsl)
