@@ -5,6 +5,6 @@ Breaking changes:
 - [bpm] has been fixed and oversimplified.
 
 Improvements/fixes:
-- 6 new objects for a total of 348: [op~], [range], [range~], [meter4~], [meter8~] and [pan8~] 
+- 9 new objects for a total of 351: [op~], [range], [range~], [out1~], [out4~], [out8~], [meter4~], [meter8~] and [pan8~] 
 
 comming (range.vsl)
