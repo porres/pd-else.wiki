@@ -7,4 +7,4 @@ Breaking changes:
 Improvements/fixes:
 - 6 new objects for a total of 348: [op~], [range], [range~], [meter4~], [meter8~] and [pan8~] 
 
-coming (range.vsl)
+comming (range.vsl)
