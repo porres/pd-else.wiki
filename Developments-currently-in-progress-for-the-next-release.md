@@ -6,6 +6,6 @@ Breaking changes:
 
 Improvements/fixes:
 - fixed negative frequencies for [lfnoise].
-- 13 new objects for a total of 355: [name], [rampnoise], [stepnoise], [gui], [op~], [range], [range~], [out1~], [out4~], [out8~], [meter4~], [meter8~] and [pan8~] 
+- 15 new objects for a total of 357: [canvas.mouse], [canvas.name], [canvas.wname], [rampnoise], [stepnoise], [gui], [op~], [range], [range~], [out1~], [out4~], [out8~], [meter4~], [meter8~] and [pan8~] 
 
 comming (range.vsl)
