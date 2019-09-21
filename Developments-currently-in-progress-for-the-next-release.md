@@ -2,7 +2,7 @@
 ----------------------------------------------------------------
 
 Breaking changes:
-- [bpm] has been fixed and oversimplified.
+- [bpm] has been oversimplified (and also fixed).
 
 Improvements/fixes:
 - fixed negative frequencies for [lfnoise].
