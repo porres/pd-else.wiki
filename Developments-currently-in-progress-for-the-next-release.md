@@ -6,4 +6,4 @@ Breaking changes:
 
 Improvements/fixes:
 - .
-- 0 new objects for a total of 358: 
+- 1 new objects for a total of 358: [canvas.wname]
