@@ -6,4 +6,4 @@ Breaking changes:
 
 Improvements/fixes:
 - actually include [canvas.wname]
-- 0 new objects for a total of 358: 
+- 1 new object for a total of 359: [timed.gate] 
