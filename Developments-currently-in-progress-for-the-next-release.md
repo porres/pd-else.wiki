@@ -6,5 +6,5 @@ Breaking changes:
 
 Improvements/fixes:
 - actually include [canvas.wname]
-- fixed bug in [rms~]/[peak~]/[vu~]/[meter~] for Linux where the output was just wrong...
+- fixed bug in [rms~]/[peak~]/[vu~]/[meter~]/[meter2~]/[meter4~]/[meter8~] for Linux where the output was just wrong...
 - 1 new object for a total of 359: [timed.gate] 
