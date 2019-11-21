@@ -3,6 +3,7 @@
 
 Breaking changes:
 - [sequencer] and [sequencer~] have been simplified and some methods are gone, the 'goto' method is now a float method.
+- [slider2d] does not clip values anymore to be compliant with pd vanilla's slider behaviour.
 
 Improvements/fixes:
 - actually include [canvas.wname]
