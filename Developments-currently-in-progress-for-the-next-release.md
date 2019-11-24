@@ -2,9 +2,8 @@
 ----------------------------------------------------------------
 
 Breaking changes:
-- nothing yet
-
+- [slider2d] has a new argument order because it now includes an independent x/y size
 
 Improvements/fixes:
-- nothing...
+- [slider2d] now has independent x/y sizes
 - 0 new objects for a total of 360:  
