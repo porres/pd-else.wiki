@@ -5,5 +5,5 @@ Breaking changes:
 - [slider2d] has a new argument order because it now includes an independent x/y size
 
 Improvements/fixes:
-- [slider2d] now has independent x/y sizes and an option to hide coordinate lines
+- [slider2d] now has independent x/y sizes and an option to hide coordinate lines, added colors for background and foreground.
 - 0 new objects for a total of 360:  
