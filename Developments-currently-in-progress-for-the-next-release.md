@@ -6,7 +6,7 @@ Breaking changes:
 - [canvas.mouse] is now not responsive while in 'edit mode' ([mouse] still is)
 
 Improvements/fixes:
-- [slider2d]: included independent x/y sizes, an option to hide coordinate lines, a grid option, colors for background and foreground, a steady mode (default [jump on click now setable]).
+- [slider2d]: included independent x/y sizes, an option to hide coordinate lines, a grid option, colors for background and foreground, an 'init' option, a steady mode (default [jump on click now setable]).
 - [mouse.canvas] has a new argument for 'position mode'.
 - [lastvalue] new inlet to set initial/last value.
 - 0 new objects for a total of 360:  
