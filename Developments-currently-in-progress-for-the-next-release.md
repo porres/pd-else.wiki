@@ -8,5 +8,6 @@ Breaking changes:
 Improvements/fixes:
 - [slider2d]: included send/receive names, independent x/y sizes, an option to hide coordinate lines, a grid option, colors for background and foreground, an 'init' option, a steady mode (default [jump on click now setable]).
 - [mouse.canvas] has a new argument for 'position mode'.
+- [receiver] now always has an inlet, fixed a bug where dollarzeros were not expanded, and added a clear method.
 - [lastvalue] new inlet to set initial/last value.
 - 0 new objects for a total of 360:  
