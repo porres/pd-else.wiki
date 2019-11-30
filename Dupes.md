@@ -10,6 +10,7 @@ These are objects that have the same name as old objects from Pd Extended that w
 - zexy/sort
 - zexy/sum
 
-**Conflicts:** 
+**Conflicts (yeah, I've given this up):** 
 - mrpeach/op~ (not loaded automatically)
 - zexy/makesymbol
+- gem/circle
