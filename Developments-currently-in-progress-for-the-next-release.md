@@ -4,6 +4,7 @@
 Breaking changes:
 - [slider2d] has a new argument order because it now includes an independent x/y size. By default it doesn't work with jump on click but a new steady mode.
 - [canvas.mouse] is now not responsive while in 'edit mode' ([mouse] still is)
+- [window] renamed to [canvas.active]
 
 Improvements/fixes:
 - [slider2d]: included send/receive names, independent x/y sizes, an option to hide coordinate lines, a grid option, colors for background and foreground, an 'init' option, a steady mode (default [jump on click now setable]), shift key now offers fine tuning.
