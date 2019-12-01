@@ -11,4 +11,5 @@ Improvements/fixes:
 - [mouse.canvas] has a new argument for 'position mode'.
 - [receiver] now always has an inlet, fixed a bug where dollarzeros were not expanded, and added a clear method.
 - [lastvalue] new inlet to set initial/last value.
+- [args] has a new depth argument.
 - 1 new object for a total of 361: [circle]  
