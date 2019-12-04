@@ -15,4 +15,4 @@ Improvements/fixes:
 - [args] has a new depth argument.
 - [unmnerge] fixed a bug where the number of outlets argument wasn't really happening.
 - [match~] new list method resets arguments
-- 3 new objects for a total of 363: [circle], [limit] and [savechange]
+- 3 new objects for a total of 364: [circle], [limit] and [savechange]
