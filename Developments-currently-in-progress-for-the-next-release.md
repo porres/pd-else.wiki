@@ -2,7 +2,8 @@
 ----------------------------------------------------------------
 
 Breaking changes:
-- a lot, just wait for it
+- [canvas.mouse] now works in edit mode again
+- a lot more, just wait for it
 
 Improvements/fixes:
 - improved efficiency in [slider2d] and [circle] by including the [limit] object.
