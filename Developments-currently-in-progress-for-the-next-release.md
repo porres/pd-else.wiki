@@ -6,4 +6,4 @@ Breaking changes:
 
 Improvements/fixes:
 - improved efficiency in [slider2d] and [circle] by including the [limit] object.
-- 0 new objects for a total of 364 (228 signal and 136 control objects): 
+- 1 new object for a total of 365 (228 signal and 137 control objects): [canvas.edit]
