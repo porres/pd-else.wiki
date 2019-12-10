@@ -2,8 +2,7 @@
 ----------------------------------------------------------------
 
 Breaking changes:
-- [canvas.mouse] now works in edit mode again
-- [canvas.active] no bang input, no visibilty
+- [canvas.active] no bang input, removed visibilty outlet (this is now in a separate object)
 - a lot more, just wait for it
 
 Improvements/fixes:
