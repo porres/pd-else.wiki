@@ -7,6 +7,7 @@ Breaking changes:
 
 Improvements/fixes:
 - With the new feature of inlet~ where it can take arguments, several objects got improvements. 11 objects affected: [allpass.filt~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~], [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~] & [crusher~].
+- fixed a bug in canvas.active where in Linux it did deactivate in a wrong way
 - fixed 'clip' function in [rescale] and [rescale~].
 - [slider2d] and [circle]: improved efficiency by including the [limit] object. Fixed the way [savechange] was being used.
 - [circle]: improved mouse interaction, added bgcolor and 'no-clip' mode.
