@@ -15,5 +15,6 @@ Improvements/fixes:
 - [slider2d] and [circle]: improved efficiency by including the [limit] object. Fixed the way [savechange] was being used.
 - [circle]: improved mouse interaction, added bgcolor and 'no-clip' mode.
 - [graph~]: added an outlet for the input signal come out to.
-- [pic]: fixed and improved many things, now clicking on it sends a bang added send/receive symbols.
+- [function] & [note]: added 'dirty' flag for when things changed so it asks you if you wanna save it.
+- [pic]: fixed and improved many things, added dirty flag, now clicking on it sends a bang, added send/receive symbols.
 - 2 new objects for a total of 366 (228 signal and 138 control objects): [canvas.edit], [canvas.vis]
