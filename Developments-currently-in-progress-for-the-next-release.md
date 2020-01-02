@@ -16,5 +16,5 @@ Improvements/fixes:
 - [circle]: improved mouse interaction, added bgcolor and 'no-clip' mode.
 - [graph~]: added an outlet for the input signal come out to.
 - [function] & [note]: added 'dirty' flag for when things changed so it asks you if you wanna save it.
-- [pic]: fixed and improved many things, added dirty flag, now clicking on it sends a bang, added send/receive symbols.
+- [pic]: fixed and improved many things, added dirty flag, now clicking on it sends a bang, added send/receive symbols, added outline mode, now when you're in edit mode you can se an outline and inlets/outlets.
 - 2 new objects for a total of 366 (228 signal and 138 control objects): [canvas.edit], [canvas.vis]
