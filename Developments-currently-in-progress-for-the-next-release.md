@@ -13,7 +13,8 @@ Improvements/fixes:
 - fixed a regression bug in [keyboard] where it was just not working
 - fixed a bug in [canvas.active] where in Linux it did deactivate in a wrong way
 - fixed 'clip' function in [rescale] and [rescale~].
-- [slider2d] and [circle]: improved efficiency by including the [limit] object. Fixed the way [savechange] was being used.
+- added zoom support for [canvas.mouse].
+- [slider2d] and [circle]: improved efficiency by including the [limit] object. Fixed the way [savechange] was being used. Because of the zoom support in [canvas.mouse], these objects also now work properly in zoom mode!
 - [circle]: improved mouse interaction, added bgcolor and 'no-clip' mode.
 - [graph~]: added an outlet for the input signal come out to.
 - [function] & [note]: added 'dirty' flag for when things changed so it asks you if you wanna save it.
