@@ -10,6 +10,7 @@ Breaking changes:
 
 Improvements/fixes:
 - With the new feature of inlet~ where it can take arguments, several objects got improvements. 11 objects affected: [allpass.filt~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~], [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~] & [crusher~].
+- [blocksize~]: fixed potential risky issues.
 - [dir]: fixed bugs where it wasn't loading directories quite right and the behaviour of the open flag - improved documentation.
 - [play.file~]: fixed opening files as messages and arguments.
 - fixed a regression bug in [keyboard] where it was just not working
