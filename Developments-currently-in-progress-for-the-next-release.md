@@ -15,7 +15,7 @@ Improvements/fixes:
 - added ZOOM support for [canvas.mouse], also added zero and reset methods. Fixed the output order of outlets!
 - [slider2d] and [circle]: improved efficiency by including the [limit] object. Fixed the way [savechange] was being used. Because of the ZOOM support in [canvas.mouse], these objects also now work properly in ZOOM mode!
 - [circle]: improved mouse interaction, added bgcolor and 'no-clip' mode.
-- [range.hsl]: improved a bit management when in ZOOM (still has known issues).
+- [range.hsl]: improved a bit; management when in ZOOM (still has known issues).
 - [function] & [note]: added 'dirty' flag for when things changed so it asks you if you wanna save it.
 - [pic]: fixed and improved many things, added dirty flag, now clicking on it sends a bang, added send/receive symbols, added outline mode, now when you're in edit mode you can see an outline and the inlet/outlet. There's also a handy properties windows now!
 - [function]: First take at implementing ZOOM capability! Fixed outline color of dots to foreground's (it was always black), fixed a bug where setting receive name repeatedly made the object disappear.
