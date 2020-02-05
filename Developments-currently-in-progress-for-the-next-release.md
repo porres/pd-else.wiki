@@ -17,8 +17,8 @@ Improvements/fixes:
 - [circle]: improved mouse interaction, added bgcolor and 'no-clip' mode.
 - [range.hsl]: improved a bit; management when in ZOOM (still has known issues).
 - [function] & [note]: added 'dirty' flag for when things changed so it asks you if you wanna save it.
-- [pic]: fixed and improved many things, added dirty flag, now clicking on it sends a bang, added send/receive symbols, added outline mode, now when you're in edit mode you can see an outline and the inlet/outlet. There's also a handy properties windows now!
-- [function]: First take at implementing ZOOM capability! Fixed outline color of dots to foreground's (it was always black), fixed a bug where setting receive name repeatedly made the object disappear.
+- [function]: Implemented ZOOM capability! Fixed outline color of dots to foreground's (it was always black), fixed a bug where setting receive name repeatedly made the object disappear.
+- [pic]: fixed and improved many things, added dirty flag, now clicking on it sends a bang, added send/receive symbols, added outline mode, now when you're in edit mode you can see an outline and the inlet/outlet. There's also a handy properties windows now! Implemented ZOOM capability, but this doesn't mean the picture gets zoomed.
 - 2 new objects for a total of 366 (228 signal and 138 control objects): [canvas.edit], [canvas.vis]
 
 **Next Release: ELSE 1.0 Beta 28**
