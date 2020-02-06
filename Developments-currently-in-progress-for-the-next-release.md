@@ -9,3 +9,4 @@ Breaking changes:
 Improvements/fixes:
 - With the new feature of inlet~ where it can take arguments, several objects got improvements. 11 objects affected: [allpass.filt~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~], [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~] & [crusher~].
 - [graph~]: added an outlet for the input signal come out to.
+- 0 new objects for a total of 366
