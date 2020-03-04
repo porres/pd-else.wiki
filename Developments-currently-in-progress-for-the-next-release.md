@@ -11,4 +11,5 @@ Improvements/fixes:
 - [graph~]: added an outlet for the input signal come out to.
 - [dir]: fixed a bug where it printed an annoying error on windows.
 - [pic]: added "set" and "size" methods.
+- fixed peak estimation for [peak~], [vu~], [meter~], [meter2~], [meter4~] and [meter8~].
 - 1 new object for a total of 367: [canvas.zoom].
