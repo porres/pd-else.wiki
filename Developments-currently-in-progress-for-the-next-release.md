@@ -4,6 +4,7 @@
 Breaking changes:
 - [out~] has been renamed to [out2~] & [out1~] was renamed to [out~] and is now a mono input to stereo output abstraction (you cannot set a mono output channel anymore).
 - With the new feature of inlet~ where it can take control messages (as of Pd 0.51), several objects had their inlet messages changed. 29 objects affected: [bin.shift~], [bpbank], [compress~], [conv~], [drunkard~], [duck~], [free.rev~], [freeze~], [gain~], [gain2~], [graph~], [mix2~], [mix4~], [mono.rev~], [oscbank~], [out~], [out2~], [out4~], [out8~], [phaser~], [plate.rev~], [pvoc.freeze~], [pvoc.live~], [resonbank~], [resonbank2~], [spectrograph~], [stereo.rev~], [stretch.shift~] & [vocoder~] 
+- [savechange] object deleted.
 
 
 Improvements/fixes:
@@ -13,4 +14,4 @@ Improvements/fixes:
 - [pic]: added "set" and "size" methods - included an example on how to use [canvas.zoom] for emulating a zoom.
 - fixed peak estimation for [peak~], [vu~], [meter~], [meter2~], [meter4~] and [meter8~].
 - Now [spectrograph~], [graph~], [range.hsl], [drum.seq], [mtx.ctl] and [button] will properly ask if you want to save changes on parent patch.
-- 1 new object for a total of 367: [canvas.zoom].
+- 2 new object for a total of 367: [canvas.zoom] & [canvas.setname].
