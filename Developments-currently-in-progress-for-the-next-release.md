@@ -12,5 +12,5 @@ Improvements/fixes:
 - [dir]: fixed a bug where it printed an annoying error on windows.
 - [pic]: added "set" and "size" methods.
 - fixed peak estimation for [peak~], [vu~], [meter~], [meter2~], [meter4~] and [meter8~].
-- minor improvements and now [spectrograph~], [graph~], [range.hsl], [drum.seq], [mtx.ctl] and [button] will properly ask if you want to save changes on parent patch.
+- Now [spectrograph~], [graph~], [range.hsl], [drum.seq], [mtx.ctl] and [button] will properly ask if you want to save changes on parent patch.
 - 1 new object for a total of 367: [canvas.zoom].
