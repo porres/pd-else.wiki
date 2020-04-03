@@ -9,6 +9,7 @@ Breaking changes:
 
 Improvements/fixes:
 - With the new feature of inlet~ where it can take arguments, several objects got improvements. 11 objects affected: [allpass.filt~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~], [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~] & [crusher~].
+- fixed "clear" message in [avg].
 - [graph~]: added an outlet for the input signal come out to.
 - [dir]: fixed a bug where it printed an annoying error on windows.
 - [pic]: added "set" and "size" methods - included an example on how to use [canvas.zoom] for emulating a zoom.
