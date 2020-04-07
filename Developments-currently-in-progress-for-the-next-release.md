@@ -12,6 +12,7 @@ Improvements/fixes:
 - fixed "clear" message in [avg].
 - [graph~]: added an outlet for the input signal come out to.
 - [dir]: fixed a bug where it printed an annoying error on windows.
+- [canvas.dir]: fixed bug when it didn't report it being invisible when the window was closed.
 - [pic]: added "set" and "size" methods - included an example on how to use [canvas.zoom] for emulating a zoom.
 - fixed peak estimation for [peak~], [vu~], [meter~], [meter2~], [meter4~] and [meter8~].
 - Now [spectrograph~], [graph~], [range.hsl], [drum.seq], [mtx.ctl] and [button] will properly ask if you want to save changes on parent patch.
