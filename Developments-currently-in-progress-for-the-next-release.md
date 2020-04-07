@@ -4,7 +4,7 @@
 Breaking changes:
 - [out~] has been renamed to [out2~] & [out1~] was renamed to [out~] and is now a mono input to stereo output abstraction (you cannot set a mono output channel anymore).
 - With the new feature of inlet~ where it can take control messages (as of Pd 0.51), several objects had their inlet messages changed. 29 objects affected: [bin.shift~], [bpbank], [compress~], [conv~], [drunkard~], [duck~], [free.rev~], [freeze~], [gain~], [gain2~], [graph~], [mix2~], [mix4~], [mono.rev~], [oscbank~], [out~], [out2~], [out4~], [out8~], [phaser~], [plate.rev~], [pvoc.freeze~], [pvoc.live~], [resonbank~], [resonbank2~], [spectrograph~], [stereo.rev~], [stretch.shift~] & [vocoder~] 
-- [savechange] object deleted.
+- [savechange] object deleted (using [canvas.setname] for that now).
 
 
 Improvements/fixes:
