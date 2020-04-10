@@ -17,4 +17,4 @@ Improvements/fixes:
 - [pic]: added "set" and "size" methods - included an example on how to use [canvas.zoom] for emulating a zoom.
 - fixed peak estimation for [peak~], [vu~], [meter~], [meter2~], [meter4~] and [meter8~].
 - Now [spectrograph~], [graph~], [range.hsl], [drum.seq], [mtx.ctl] and [button] will properly ask if you want to save changes on parent patch.
-- 3 new object for a total of 368: [else], [canvas.zoom] & [canvas.setname].
+- 3 new objects for a total of 368: [else], [canvas.zoom] & [canvas.setname].
