@@ -8,6 +8,7 @@ Breaking changes:
 
 
 Improvements/fixes:
+- A new [else] object now allows the ELSE library to be loaded as a regular lib, via Startup, using [declare -lib else] or by loading the object itself.
 - With the new feature of inlet~ where it can take arguments, several objects got improvements. 11 objects affected: [allpass.filt~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~], [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~] & [crusher~].
 - fixed "clear" message in [avg].
 - [graph~]: added an outlet for the input signal come out to.
@@ -16,4 +17,4 @@ Improvements/fixes:
 - [pic]: added "set" and "size" methods - included an example on how to use [canvas.zoom] for emulating a zoom.
 - fixed peak estimation for [peak~], [vu~], [meter~], [meter2~], [meter4~] and [meter8~].
 - Now [spectrograph~], [graph~], [range.hsl], [drum.seq], [mtx.ctl] and [button] will properly ask if you want to save changes on parent patch.
-- 2 new object for a total of 367: [canvas.zoom] & [canvas.setname].
+- 3 new object for a total of 368: [else], [canvas.zoom] & [canvas.setname].
