@@ -4,13 +4,14 @@
 Breaking changes:
 - [out~] has been renamed to [out2~] & [out1~] was renamed to [out~] and is now a mono input to stereo output abstraction (you cannot set a mono output channel anymore).
 - With the new feature of inlet~ where it can take control messages (as of Pd 0.51), several objects had their inlet messages changed. 29 objects affected: [bin.shift~], [bpbank], [compress~], [conv~], [drunkard~], [duck~], [free.rev~], [freeze~], [gain~], [gain2~], [graph~], [mix2~], [mix4~], [mono.rev~], [oscbank~], [out~], [out2~], [out4~], [out8~], [phaser~], [plate.rev~], [pvoc.freeze~], [pvoc.live~], [resonbank~], [resonbank2~], [spectrograph~], [stereo.rev~], [stretch.shift~] & [vocoder~] 
-- [savechange] object deleted (using [canvas.setname] for that now).
+- [savechange] object deleted (using something based on [canvas.setname] for what that other object did now).
 
 
 Improvements/fixes:
 - A new [else] object now allows the ELSE library to be loaded as a regular lib, via Startup, using [declare -lib else] or by loading the object itself.
 - With the new feature of inlet~ where it can take arguments, several objects got improvements. 11 objects affected: [allpass.filt~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~], [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~] & [crusher~].
-- fixed "clear" message in [avg].
+- [slider2d] and [cricle] are now usable in an abstraction or GOP subpatch, but only as deep as only one layer of encapsulation.
+- [avg]: fixed "clear" message.
 - [graph~]: added an outlet for the input signal come out to.
 - [dir]: fixed a bug where it printed an annoying error on windows.
 - [canvas.vis]: fixed bug when it didn't report it being invisible when the window was closed, added an inlet to query for visibility with a bang.
