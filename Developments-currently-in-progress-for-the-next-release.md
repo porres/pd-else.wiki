@@ -12,6 +12,7 @@ Improvements/fixes:
 - With the new feature of inlet~ where it can take arguments, several objects got improvements. 11 objects affected: [allpass.filt~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~], [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~] & [crusher~].
 - [slider2d] and [cricle] are now usable in an abstraction or GOP subpatch, but only as deep as only one layer of encapsulation.
 - [avg]: fixed "clear" message.
+- [nyquist~]: wasn't creating in linux.
 - [graph~]: added an outlet for the input signal come out to.
 - [dir]: fixed a bug where it printed an annoying error on windows.
 - [canvas.vis]: fixed bug when it didn't report it being invisible when the window was closed, added an inlet to query for visibility with a bang.
