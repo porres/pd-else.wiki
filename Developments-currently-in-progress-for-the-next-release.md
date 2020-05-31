@@ -10,6 +10,7 @@ Breaking changes:
 Improvements/fixes:
 - A new [else] object now allows the ELSE library to be loaded as a regular lib, via Startup, using [declare -lib else] or by loading the object itself.
 - With the new feature of inlet~ where it can take arguments, several objects got improvements. 11 objects affected: [allpass.filt~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~], [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~] & [crusher~].
+- [keyboard]: many improvements to the code and some small fixes, finally implemented the toggle mode, added also a flush message.
 - [slider2d] and [cricle] are now usable in an abstraction or GOP subpatch, but only as deep as only one layer of encapsulation.
 - [avg]: fixed "clear" message.
 - [nyquist~]: wasn't creating in linux.
