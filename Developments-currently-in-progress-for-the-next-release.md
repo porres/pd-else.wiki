@@ -10,7 +10,7 @@ Breaking changes:
 Improvements/fixes:
 - A new [else] object now allows the ELSE library to be loaded as a regular lib, via Startup, using [declare -lib else] or by loading the object itself (this does nothing but add the path to the search paths and print library info on Pd's terminal window)
 - With the new feature of inlet~ where it can take arguments, several objects got improvements. 11 objects affected: [allpass.filt~], [bl.imp~], [bl.imp2~], [bl.saw~], [bl.saw2~], [bl.sine~], [bl.square~], [bl.tri~], [bl.vsaw~], [bl.wavetable~] & [crusher~].
-- [keyboard]: many improvements to the code and some small fixes, finally implemented zooming, the toggle mode, and also added a flush message. Improved/fixed the way it was detecting the click on the right keys. Fixed clicking in Graph on Parent.
+- [keyboard]: many improvements to the code (basically a rewrite from scratch). Implemented zooming. Finally implemented the toggle mode and added a flush message. Improved/fixed the way it was detecting the click on the right keys. Fixed clicking in Graph on Parent. Now the object asks you if you want to save changes after changing parameters from messages, plus other minor fixes.
 - [slider2d] and [cricle] are now usable in an abstraction or GOP subpatch, but only as deep as only one layer of encapsulation.
 - [avg]: fixed "clear" message.
 - [nyquist~]: wasn't creating in linux.
