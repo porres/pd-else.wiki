@@ -19,8 +19,10 @@ CHANGELOG:
 
 Breaking changes:
 - [keyboard] - behaviour changed a bit, bow, bu default, the velocity value depends on where you click on the vertical axis. You can set a normalized value if you want.
+- [pic] deleted 'bang' method.
 
 Improvements/fixes:
 - keyboard: many improvements to the code, now velocities can be set depending where you click, there's a normalizatoin method, and you can also toggle keys by pressing "shift".
+- [pic]: some improvements to the code, new latch mode.
 - added secondary inlets to drunkard~ to set lower and upper bounds.
 - 0 new objects for a total of 371: 
