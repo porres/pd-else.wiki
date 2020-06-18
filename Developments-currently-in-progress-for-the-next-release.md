@@ -18,7 +18,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- [keyboard] - behaviour changed a bit, bow, bu default, the velocity value depends on where you click on the vertical axis. You can set a normalized value if you want.
+- [keyboard] - behaviour changed a bit: now, by default, the velocity value depends on where you click on the vertical axis. You can set a normalized value if you want.
 - [pic] deleted 'bang' method.
 - [makesymbol] renamed to [format] and behaviour also changed: now it outputs anythings instead of symbols, bang method was removed from secondary inlets, variable arguments are mandatory for the object to output values (errors are given otherwise). You can still generate symbols as [makesymbol] used to (see help file for details).
 
