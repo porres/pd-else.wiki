@@ -23,7 +23,7 @@ Breaking changes:
 - [makesymbol] renamed to [format] and behaviour also changed: now it outputs anythings instead of symbols, bang method was removed from secondary inlets, variable arguments are mandatory for the object to output values (errors are given otherwise). You can still generate symbols as [makesymbol] used to (see help file for details).
 
 Improvements/fixes:
-- keyboard: many improvements to the code, now velocities can be set depending where you click, there's a normalizatoin method, and you can also toggle keys by pressing "shift".
+- keyboard: many improvements to the code, now velocities can be set depending where you click, there's a normalizatoin method, and you can also toggle keys by pressing "shift". Also added send/receive symbols, and inlets/outlet are drawn when in edit mode.
 - [pic]: some improvements to the code, fixed a bug in the properties window, added new latch mode.
 - added secondary inlets to drunkard~ to set lower and upper bounds.
 - 0 new objects for a total of 371: 
