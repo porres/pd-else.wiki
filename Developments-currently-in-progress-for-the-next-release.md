@@ -24,6 +24,6 @@ Breaking changes:
 
 Improvements/fixes:
 - keyboard: many improvements to the code, now velocities can be set depending where you click, there's a normalizatoin method, and you can also toggle keys by pressing "shift". Also added send/receive symbols, and inlets/outlet are drawn when in edit mode. Now we have a checkbutton (toggle) in the properties where pertinent.
-- [pic]: Fixed a bug in the properties window, added new latch mode. Now we have a checkbutton (toggle) in the properties where pertinent, plus a few minor improvements to the code
+- [pic]: Fixed a bug in the properties window where you couldn't set "report size". Improved management of dollarsigns in properties window. Now we have a checkbutton (toggle) in the properties where pertinent, plus a few minor improvements to the code.
 - added secondary inlets to drunkard~ to set lower and upper bounds.
 - 0 new objects for a total of 371: 
