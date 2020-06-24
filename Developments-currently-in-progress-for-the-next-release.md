@@ -27,6 +27,7 @@ Breaking changes:
 Improvements/fixes:
 - keyboard: Now velocities can be set depending where you click, there's a normalization method, and you can also toggle keys by pressing "shift". Also added send/receive symbols, and inlets/outlet are drawn when in edit mode. Now we have a checkbutton (toggle) in the properties where pertinent. You should also now use flags instead of arguments. There are also many improvements to the code and other minor fixes. 
 - [pic]: Fixed a bug in the properties window where you couldn't set "report size". Improved management of special characters in properties window (now you don't need to escape them anymore, for instance). Now we have a checkbutton (toggle) in the properties where pertinent, plus other minor improvements to the code.
+- [any2symbol] added new inlet/argument to set a new separator character.
 - [drunkard~]: added secondary inlets to set lower and upper bounds.
 - [routeall] fixed/improved routing for anythings.
 - 0 new objects for a total of 369: 
