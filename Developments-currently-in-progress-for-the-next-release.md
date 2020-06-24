@@ -29,4 +29,4 @@ Improvements/fixes:
 - [pic]: Fixed a bug in the properties window where you couldn't set "report size". Improved management of special characters in properties window (now you don't need to escape them anymore, for instance). Now we have a checkbutton (toggle) in the properties where pertinent, plus other minor improvements to the code.
 - [drunkard~]: added secondary inlets to set lower and upper bounds.
 - [routeall] fixed/improved routing for anythings.
-- 0 new objects for a total of 371: 
+- 0 new objects for a total of 369: 
