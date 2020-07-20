@@ -1,7 +1,7 @@
 **Twenty-nineth Beta Release of ELSE 1.0-0:**
 ---------------------------
 
-Objects count: total of 369 (228 signal and 141 control objects)! 
+Objects count: total of 370 (228 signal and 142 control objects)! 
 
 This library version needs at Pd version 0.51-0 or above!
 
