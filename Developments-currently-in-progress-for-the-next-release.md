@@ -30,4 +30,4 @@ Improvements/fixes:
 - [any2symbol] added new inlet/argument to set a new separator character.
 - [drunkard~]: added secondary inlets to set lower and upper bounds.
 - [routeall] fixed/improved routing for anythings.
-- 0 new objects for a total of 369: 
+- 1 new object for a total of 370: [messbox] 
