@@ -3,7 +3,7 @@
 
 Objects count: total of 371 (228 signal and 143 control objects)! 
 
-This library version needs at Pd version 0.51-1 or above!
+This library version needs at least Pd version 0.51-1 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-beta30/README.md for more details and an object list (separated into categories)! The readme is also available as a PDF in the download. You can also download else directly via Pd (in Help => Find Externals).
 
