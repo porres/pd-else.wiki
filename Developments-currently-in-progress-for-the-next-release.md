@@ -19,6 +19,7 @@ CHANGELOG:
 
 Breaking changes:
 - [dollarzero] renamed to [dollsym] as the name was just plain wrong as it also expands any dollar sign symbols (bang method was also removed).
+- [rec.file~]: I missed updating this one to remove rightmost control inlet, now the main (left) inlet also takes control messages (toggle/float method removed).
 
 Improvements/fixes:
 - [else]: fixed version checking (it would complain if you upgrade to newer versions of Pd)
