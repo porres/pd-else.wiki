@@ -19,7 +19,8 @@ CHANGELOG:
 
 Breaking changes:
 - [dollarzero] renamed to [dollsym] as the name was just plain wrong as it also expands any dollar sign symbols (bang method was also removed).
-- [rec.file~]: leftmost inlet now takes control messages, this makes it more compliant to toher similar objects in the library (as [rec~] and [autofade~]).
+- [messbox]: clear message remove, just use 'set' instead.
+- [rec.file~]: leftmost inlet now takes control messages, this makes it more compliant to other similar objects in the library (as [rec~] and [autofade~]).
 
 Improvements/fixes:
 - [else]: fixed version checking (it would complain if you upgrade to newer versions of Pd)
