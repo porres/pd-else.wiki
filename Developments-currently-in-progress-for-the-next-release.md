@@ -3,7 +3,7 @@
 
 Objects count: total of 371 (228 signal and 143 control objects)! 
 
-This library version needs at Pd version 0.51-0 or above!
+This library version needs at Pd version 0.51-1 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-beta30/README.md for more details and an object list (separated into categories)! The readme is also available as a PDF in the download. You can also download else directly via Pd (in Help => Find Externals).
 
@@ -21,6 +21,6 @@ Breaking changes:
 - [dollarzero] renamed to [dollsym] as the name was just plain wrong as it also expands any dollar sign symbols (bang method was also removed).
 
 Improvements/fixes:
-- [else]: fixed version checking
+- [else]: fixed version checking (it would complain if you upgrade to newer versions of Pd)
 - [display] now resizes better for non-fixed size setting with characters like "ç" and "ã", but still doesn't work well for other foreign alphabets like katakana and stuff. Instead of an abstraction, I should probably write an actual GUI compiled external for this and [display~] soonish.
 - 1 new object for a total of 371: [fontsize] 
