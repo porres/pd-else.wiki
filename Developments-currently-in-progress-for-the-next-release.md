@@ -24,6 +24,7 @@ Breaking changes:
 
 Improvements/fixes:
 - [else]: fixed version checking (it would complain if you upgrade to newer versions of Pd)
+- [sample~]: fixed loading arguments
 - [play.file~] and [sample]: fixed a bug where they couldn't load files that didn't exist by the time they were created.
 - [display] now resizes better for non-fixed size setting with characters like "ç" and "ã", but still doesn't work well for other foreign alphabets like katakana and stuff. Instead of an abstraction, I should probably write an actual GUI compiled external for this and [display~] soonish.
 - 3 new objects for a total of 372: [batch.rec~], [tabplayer~] and [fontsize] 
