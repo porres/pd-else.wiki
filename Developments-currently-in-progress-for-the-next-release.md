@@ -1,7 +1,7 @@
 **Thirtieth Beta Release of ELSE 1.0-0:**
 ---------------------------
 
-Objects count: total of 372 (229 signal and 143 control objects)! 
+Objects count: total of 373 (230 signal and 143 control objects)! 
 
 This library version needs at least Pd version 0.51-1 or above!
 
@@ -26,4 +26,4 @@ Improvements/fixes:
 - [else]: fixed version checking (it would complain if you upgrade to newer versions of Pd)
 - [play.file~] and [sample]: fixed a bug where they couldn't load files that didn't exist by the time they were created.
 - [display] now resizes better for non-fixed size setting with characters like "ç" and "ã", but still doesn't work well for other foreign alphabets like katakana and stuff. Instead of an abstraction, I should probably write an actual GUI compiled external for this and [display~] soonish.
-- 2 new objects for a total of 372: [batch.rec~] and [fontsize] 
+- 3 new objects for a total of 372: [batch.rec~], [tabplayer~] and [fontsize] 
