@@ -22,4 +22,5 @@ Breaking changes:
 
 Improvements/fixes:
 - [else]: fixed Pd version check (minimum should have been 0.51-1, not 0.51-0). 
+- [tabplayer~]: fixed -loop flag. 
 - 0 new objects for a total of 373: 
