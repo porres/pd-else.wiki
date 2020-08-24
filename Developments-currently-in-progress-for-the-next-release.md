@@ -23,4 +23,5 @@ Breaking changes:
 Improvements/fixes:
 - [else]: fixed Pd version check (minimum should have been 0.51-1, not 0.51-0). 
 - [tabplayer~]: fixed -loop flag. 
-- 1 new objects for a total of 374: [pad] 
+- [slider2d]: init message fixed. Now [slider2d] can be used in a GOP buried more than one level of depth (this means it can be used anywhere) - this is thanks to a new strategy using the new [pad] object. 
+- 2 new objects for a total of 375: [pad] and [perlin~].
