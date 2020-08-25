@@ -24,5 +24,6 @@ Improvements/fixes:
 - [else]: fixed Pd version check (minimum should have been 0.51-1, not 0.51-0). 
 - [tabplayer~]: fixed -loop flag. 
 - [slider2d]: init message fixed. 
-- [circle] & [slider2d]: Now these can be used in a GOP buried more than one level of depth (this means it can be used anywhere) - this is thanks to a new implementation based on the new [pad] object. 
+- [circle] & [slider2d]: Now these can be used in a GOP (Graph On Parent) buried more than one level of depth (this means it can be used anywhere) - this is thanks to a new implementation based on the new [pad] object. 
+- [button]: this is now a compiled object and can now be used inside GOP (in any depth level). You can set colors and different dimension sizes for x/y axis. 
 - 2 new objects for a total of 375: [pad] and [perlin~].
