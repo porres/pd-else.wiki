@@ -22,6 +22,7 @@ Breaking changes:
 
 Improvements/fixes:
 - [else]: fixed Pd version check (minimum should have been 0.51-1, not 0.51-0). 
+- [tempo~]: added 'hz' time measure. 
 - [tempo]: added 'hz' time measure and messages with more than one item now gets spread through the inlets like other Pd objects. 
 - [tabplayer~]: fixed -loop flag. 
 - [slider2d]: init message fixed. 
