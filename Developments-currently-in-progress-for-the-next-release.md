@@ -18,7 +18,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- removed -lin crossfade option from xgate~
+- [xgate~] & [xselect~] removed linear crossfade option, instead of adding this option to all the other objects that were similar, it was decided just not to support this option, as it doesn't seem the best option.
 
 Improvements/fixes:
 - [else]: fixed Pd version check (minimum should have been 0.51-1, not 0.51-0). 
