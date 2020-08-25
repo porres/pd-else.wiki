@@ -1,7 +1,7 @@
 **Thirtieth first Beta Release of ELSE 1.0-0:**
 ---------------------------
 
-Objects count: total of 375 (231 signal and 144 control objects)! 
+Objects count: total of 376 (231 signal and 145 control objects)! 
 
 This library version needs at least Pd version 0.51-1 or above!
 
@@ -22,8 +22,9 @@ Breaking changes:
 
 Improvements/fixes:
 - [else]: fixed Pd version check (minimum should have been 0.51-1, not 0.51-0). 
+- [tempo]: added 'hz' time measure and messages with more than one item now gets spread through the inlets like other Pd objects. 
 - [tabplayer~]: fixed -loop flag. 
 - [slider2d]: init message fixed. 
 - [circle] & [slider2d]: Now these can be used in a GOP (Graph On Parent) buried more than one level of depth (this means it can be used anywhere) - this is thanks to a new implementation based on the new [pad] object. 
 - [button]: this is now a compiled object and can now be used inside GOP (in any depth level). You can set colors and different dimension sizes for x/y axis. 
-- 2 new objects for a total of 375: [pad] and [perlin~].
+- 3 new objects for a total of 376: [gbman], [pad] and [perlin~].
