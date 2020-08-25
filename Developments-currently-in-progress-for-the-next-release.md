@@ -22,6 +22,7 @@ Breaking changes:
 
 Non breaking changes:
 - [mono.rev~] and [stereo.rev~]: Default wet values is now "0.5". 
+- [rec.file~]: minimum fade is now 0 ms. 
 
 Improvements/fixes:
 - [else]: fixed Pd version check (minimum should have been 0.51-1, not 0.51-0). 
