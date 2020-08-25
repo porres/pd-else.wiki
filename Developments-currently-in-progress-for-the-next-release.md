@@ -22,8 +22,7 @@ Breaking changes:
 
 Improvements/fixes:
 - [else]: fixed Pd version check (minimum should have been 0.51-1, not 0.51-0). 
-- [tempo~]: added 'hz' time measure. 
-- [tempo]: added 'hz' time measure and messages with more than one item now gets spread through the inlets like other Pd objects. 
+- [tempo] & [tempo~]: added 'hz' time measure and messages with more than one item (like 'ms 100') now sets other parameters. 
 - [tabplayer~]: fixed -loop flag. 
 - [slider2d]: init message fixed. 
 - [circle] & [slider2d]: Now these can be used in a GOP (Graph On Parent) buried more than one level of depth (this means it can be used anywhere) - this is thanks to a new implementation based on the new [pad] object. 
