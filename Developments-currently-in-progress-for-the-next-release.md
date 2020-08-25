@@ -18,7 +18,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- none.
+- removed -lin crossfade option from xgate~
 
 Improvements/fixes:
 - [else]: fixed Pd version check (minimum should have been 0.51-1, not 0.51-0). 
