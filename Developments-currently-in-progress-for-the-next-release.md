@@ -19,6 +19,7 @@ CHANGELOG:
 
 Breaking changes:
 - [xgate~] & [xselect~] removed linear crossfade option, instead of adding this option to all the other objects that were similar, it was decided just not to support this option, as it doesn't seem the best option.
+- [rec~] renamed to [tabwriter~], so it's related to [tabwrite~] and [tabplayer~].
 
 Non breaking changes:
 - [mono.rev~] and [stereo.rev~]: Default wet values is now "0.5". 
