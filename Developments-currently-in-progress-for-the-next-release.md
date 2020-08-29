@@ -1,7 +1,7 @@
 **Thirtieth first Beta Release of ELSE 1.0-0:**
 ---------------------------
 
-Objects count: total of 376 (231 signal and 145 control objects)! 
+Objects count: total of 377 (232 signal and 145 control objects)! 
 
 This library version needs at least Pd version 0.51-1 or above!
 
@@ -19,7 +19,7 @@ CHANGELOG:
 
 Breaking changes:
 - [xgate~] & [xselect~] removed linear crossfade option, instead of adding this option to all the other objects that were similar, it was decided just not to support this option, as it doesn't seem the best option.
-- [rec~] renamed to [tabwriter~], so it's related to [tabwrite~] and [tabplayer~].
+- [rec~] renamed to [tabwriter~], so it's related to [tabwrite~] and [tabplayer~]. Design has changed as well.
 
 Non breaking changes:
 - [mono.rev~] and [stereo.rev~]: Default wet values is now "0.5". 
@@ -35,4 +35,4 @@ Improvements/fixes:
 - [slider2d]: init message fixed. 
 - [circle] & [slider2d]: Now these can be used in a GOP (Graph On Parent) buried more than one level of depth (this means it can be used anywhere) - this is thanks to a new implementation based on the new [pad] object. 
 - [button]: this is now a compiled object and can now be used inside GOP (in any depth level). You can set colors and different dimension sizes for x/y axis. 
-- 3 new objects for a total of 376: [gbman], [pad] and [perlin~].
+- 4 new objects for a total of 377: [gbman], [pad], [perlin~] and [batch.write~.
