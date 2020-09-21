@@ -18,8 +18,9 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- 
+- [separate]: now elements that look like floats are converted to floats.
 
 Improvements/fixes:
+[separate]: added an "empty" separator that separates all characters from the symbol. 
 - [unmerge]: fixed outlet order (now is right to left) 
 - 0 new objects for a total of 376: 
