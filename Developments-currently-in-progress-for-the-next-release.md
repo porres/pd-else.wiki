@@ -1,7 +1,7 @@
 **Thirtieth second Beta Release of ELSE 1.0-0:**
 ---------------------------
 
-Objects count: total of 376 (232 signal and 144 control objects)! 
+Objects count: total of 378 (232 signal and 146 control objects)! 
 
 This library version needs at least Pd version 0.51-1 or above!
 
@@ -23,4 +23,4 @@ Breaking changes:
 Improvements/fixes:
 - [separate]: added an "empty" separator that separates all characters from the symbol. 
 - [unmerge]: fixed outlet order (now is right to left) 
-- 0 new objects for a total of 376: 
+- 2 new objects for a total of 378: [unite] and [symbol2any]
