@@ -18,7 +18,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- [separate]: now elements that look like floats are converted to floats.
+- [separate]: now elements that look like floats are converted to floats. Only single character separators are allowed now.
 
 Improvements/fixes:
 [separate]: added an "empty" separator that separates all characters from the symbol. 
