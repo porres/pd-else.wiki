@@ -18,7 +18,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- [separate]: now elements that look like floats are converted to floats / only single symbolic character separators are allowed now anf separator method has been removed in favor of a secondary inlet. This now makes it compliant to a new counterpart object named [unite].
+- [separate]: now elements that look like floats are converted to floats / separator method has been removed in favor of a secondary inlet (this now makes it compliant to a new counterpart object named [unite]).
 
 Improvements/fixes:
 - [separate]: added an "empty" separator that separates all characters from the symbol. 
