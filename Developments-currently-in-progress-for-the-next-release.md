@@ -23,5 +23,5 @@ Breaking changes:
 Improvements/fixes:
 - [separate]: added an "empty" separator that separates all characters from the symbol. 
 - [unmerge]: fixed outlet order (now is right to left) 
-- [gain~]/[gain2~]: fixed set method, added init option, flags for all parameters and now pd asks you if you want to save changes. 
+- [gain~]/[gain2~]: fixed set method, added init option, bang method to mute/unmute, added flags for all parameters and now pd asks you if you want to save changes. 
 - 2 new objects for a total of 378: [unite] and [symbol2any]
