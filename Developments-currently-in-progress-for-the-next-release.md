@@ -22,6 +22,7 @@ Breaking changes:
 
 Improvements/fixes:
 - [separate]: added an "empty" separator that separates all characters from the symbol. 
-- [unmerge]: fixed outlet order (now is right to left) 
+- [unmerge]: fixed outlet order (now is right to left). 
+- [rotate~]: fixed/added a 2nd position argument. 
 - [gain~]/[gain2~]: fixed set method, added init option, bang method to mute/unmute, added flags for all parameters and now pd asks you if you want to save changes. 
-- 2 new objects for a total of 378: [unite] and [symbol2any]
+- 2 new objects for a total of 378: [unite] and [symbol2any].
