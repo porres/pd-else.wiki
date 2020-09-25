@@ -24,6 +24,7 @@ Improvements/fixes:
 - [separate]: added an "empty" separator that separates all characters from the symbol. 
 - [spectrograph~]: added a hann window and fixed a bug related to setting parameters via messages.
 - [unmerge]: fixed outlet order (now is right to left). 
+- [display]/[display~]: fixed loading via dynamic patching. 
 - [rotate~]: added a 2nd argument for position. 
 - [player~]: added a float argument to the start message to set a staring point in ms. 
 - [gain~]/[gain2~]: fixed set method, added init option, bang method to mute/unmute, added flags for all parameters and now pd asks you if you want to save changes. 
