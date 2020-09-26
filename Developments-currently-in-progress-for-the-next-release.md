@@ -25,6 +25,7 @@ Improvements/fixes:
 - virtually all abstractions: now it's possible to create them and load them correctly via dynamic patching. 
 - [canvas.edit]: added a a bang method to query for edit status. 
 - [spectrograph~]: added a hann window and fixed a bug related to setting parameters via messages and also another bug with the -db and -log flags.
+- [colors]: added inpout for gray scqale, CMYK, HSL and HSV. 
 - [unmerge]: fixed outlet order (now is right to left). 
 - [rotate~]: added a 2nd argument for position. 
 - [player~]: added a float argument to the start message to set a staring point in ms. 
