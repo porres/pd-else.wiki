@@ -19,6 +19,7 @@ CHANGELOG:
 
 Breaking changes:
 - [separate]: now elements that look like floats are converted to floats / separator method has been removed in favor of a secondary inlet (this now makes it compliant to a new counterpart object named [unite]).
+- [colors]: you must now specify "iemgui" instead of "gui".
 
 Improvements/fixes:
 - [separate]: added an "empty" separator that separates all characters from the symbol. 
