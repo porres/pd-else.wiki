@@ -23,6 +23,7 @@ Breaking changes:
 Improvements/fixes:
 - [separate]: added an "empty" separator that separates all characters from the symbol. 
 - virtually all abstractions: now it's possible to create them and load them correctly via dynamic patching. 
+- [canvas.edit]: added a a bang method to query for edit status. 
 - [spectrograph~]: added a hann window and fixed a bug related to setting parameters via messages and also another bug with the -db and -log flags.
 - [unmerge]: fixed outlet order (now is right to left). 
 - [rotate~]: added a 2nd argument for position. 
