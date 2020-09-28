@@ -31,4 +31,5 @@ Improvements/fixes:
 - [rotate~]: added a 2nd argument for position. 
 - [player~]: added a float argument to the start message to set a staring point in ms. 
 - [gain~]/[gain2~]: fixed set method, added init option, bang method to mute/unmute, added flags for all parameters and now pd asks you if you want to save changes. 
+- [note]: fixed loading receive symbol arg without making Pd asking to save changes. 
 - 2 new objects for a total of 378: [unite] and [symbol2any].
