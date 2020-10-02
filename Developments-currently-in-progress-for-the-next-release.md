@@ -24,6 +24,7 @@ Breaking changes:
 Improvements/fixes:
 - [separate]: added an "empty" separator that separates all characters from the symbol. 
 - virtually all abstractions: now it's possible to create them and load them correctly via dynamic patching. 
+- improved GOP visibility for GUI objects: keyboard, pad, button & function. 
 - [canvas.edit]/[canvas.zoom]/[fontsize]: added a a bang method to query for status. 
 - [spectrograph~]: added a hann window and fixed a bug related to setting parameters via messages and also another bug with the -db and -log flags. Added a rate parameter and the possibility to graph via bangs. 
 - [colors]: added input for gray scale, CMYK, HSL and HSV. 
