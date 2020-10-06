@@ -22,6 +22,7 @@ Breaking changes:
 - [colors]: you must now specify "iemgui" instead of "gui", and default output is now 'hexadecimal'
 
 Improvements/fixes:
+- Fixed issues that prevented ELSE from being compiled inside Camomile (which turns pd patches into plugins). 
 - [separate]: added an "empty" separator that separates all characters from the symbol. 
 - virtually all abstractions: now it's possible to create them and load them correctly via dynamic patching. 
 - improved GOP visibility for GUI objects: keyboard, pad, button & function. 
