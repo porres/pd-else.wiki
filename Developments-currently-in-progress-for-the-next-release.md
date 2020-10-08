@@ -20,6 +20,7 @@ CHANGELOG:
 Breaking changes:
 - [separate]: now elements that look like floats are converted to floats / separator method has been removed in favor of a secondary inlet (this now makes it compliant to a new counterpart object named [unite]).
 - [colors]: you must now specify "iemgui" instead of "gui", and default output is now 'hexadecimal'
+- [else]: now it won't add else's path anymore to preference's path, so you must now load else via preferences => path or [declare -path else]. You can still load else in startup to print the library version.
 
 Improvements/fixes:
 - Fixed issues that prevented ELSE from being compiled inside Camomile (which turns pd patches into plugins). 
