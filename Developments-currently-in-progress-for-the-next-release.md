@@ -18,12 +18,14 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
+- [note]: changed some method/flag names.
 - [separate]: now elements that look like floats are converted to floats / separator method has been removed in favor of a secondary inlet (this now makes it compliant to a new counterpart object named [unite]).
 - [colors]: you must now specify "iemgui" instead of "gui", and default output is now 'hexadecimal'
 - [else]: now it won't add else's path anymore to preference's path, so you must now load else via preferences => path or [declare -path else]. You can still load else in startup to print the library version.
 
 Improvements/fixes:
 - Fixed issues that prevented ELSE from being compiled inside Camomile (which turns pd patches into plugins). 
+- [note]: several new methods and graphical improvements as well as a properties window (this is basically stolen from cyclone's comment).
 - [separate]: added an "empty" separator that separates all characters from the symbol. 
 - virtually all abstractions: now it's possible to create them and load them correctly via dynamic patching. 
 - improved GOP visibility for GUI objects: keyboard, pad, button & function. 
