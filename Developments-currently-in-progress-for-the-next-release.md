@@ -1,7 +1,7 @@
 **Thirtieth second Beta Release of ELSE 1.0-0:**
 ---------------------------
 
-Objects count: total of 378 (232 signal and 146 control objects)! 
+Objects count: total of 379 (233 signal and 146 control objects)! 
 
 This library version needs at least Pd version 0.51-1 or above!
 
@@ -38,4 +38,4 @@ Improvements/fixes:
 - [gain~]/[gain2~]: fixed set method, added init option, bang method to mute/unmute, added flags for all parameters and now pd asks you if you want to save changes. 
 - [note]: fixed loading receive symbol arg without making Pd asking to save changes. 
 - [canvas.edit]: now also detects getting into edit mode via "select all" (also true for compiled GUI objects that react to getting in and out of edit mode: keyboard/pad/pic/function/button). 
-- 2 new objects for a total of 378: [unite] and [symbol2any].
+- 3 new objects for a total of 379: [unite], [symbol2any] and [oscilloscope~] (basically stolen from cyclone).
