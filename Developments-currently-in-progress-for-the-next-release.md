@@ -25,6 +25,7 @@ Breaking changes:
 
 Improvements/fixes:
 - Fixed issues that prevented ELSE from being compiled inside Camomile (which turns pd patches into plugins). 
+- Lots of random objects now have a unique seed value based on system time. Objects affected: rand.f/rand.f~/rand.i/rand.i~/rampnoise/rampnoise~/stepnoise/stepnoise~/lfnoise/lfnoise~.
 - [note]: several new methods and graphical improvements as well as a properties window (this is basically stolen from cyclone's comment).
 - [separate]: added an "empty" separator that separates all characters from the symbol. 
 - virtually all abstractions: now it's possible to create them and load them correctly via dynamic patching. 
