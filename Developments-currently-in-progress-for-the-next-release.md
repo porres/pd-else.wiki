@@ -5,9 +5,9 @@ Objects count: total of 379 (233 signal and 146 control objects)!
 
 This library version needs at least Pd version 0.51-1 or above!
 
-See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-beta32/README.md for more details and an object list (separated into categories)! The readme is also available as a PDF in the download. You can also download else directly via Pd (in Help => Find Externals).
+See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-beta33/README.md for more details and an object list (separated into categories)! The readme is also available as a PDF in the download. You can also download else directly via Pd (in Help => Find Externals).
 
-This download also contains the "Live Electronics Tutorial", in a version compatible to this version of ELSE - available in: https://github.com/porres/Live-Electronic-Music-Tutorial/releases/tag/v1.0-beta-32 -  this tutorial heavily uses the objects from the ELSE library and it's a nice counterpart to it.
+This download also contains the "Live Electronics Tutorial", in a version compatible to this version of ELSE - available in: https://github.com/porres/Live-Electronic-Music-Tutorial/releases/tag/v1.0-beta-33 -  this tutorial heavily uses the objects from the ELSE library and it's a nice counterpart to it.
 
 When you download via Pd you also get else with the live electronics tutorial directly via Pd. Just find the 'live-electronics-tutorial' folder inside the 'else' folder! Check the tutorial's readme as well. The last experimental version of ELSE is always downloadable directly from within Pure Data. Other earlier experimental versions reside in this repository.
 
