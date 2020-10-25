@@ -24,5 +24,4 @@ Breaking changes:
 Improvements/fixes:
 - [nbang] now allows '0' bangs.
 - [lastvalue] has lots new functionalities, like setting to 'none', which prevents output when first value is received.
-- Fixed issues that prevented ELSE from being compiled inside Camomile (which turns pd patches  
 - 0 new objects for a total of 379: 
