@@ -24,4 +24,5 @@ Breaking changes:
 Improvements/fixes:
 - [nbang] now allows '0' bangs.
 - [lastvalue] has lots new functionalities, like setting to 'none', which prevents output when first value is received.
+- [stacks]: new store method/flag, dump method and now clicking the object opens window.
 - 0 new objects for a total of 379: 
