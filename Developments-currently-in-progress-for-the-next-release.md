@@ -20,10 +20,10 @@ CHANGELOG:
 Breaking changes:
 - [nbang]: default is now '0'.
 - [lastvalue]: default is now 'none'.
-- [sequencer]: float now outputs value, a new 'goto' message sets index but doesn't output.
+- [sequencer]: float now outputs value.
 
 Improvements/fixes:
-- [sequencer] now allows symbols/bangs as elements, and a new "-" syntax joins elements together.
+- [sequencer] now allows symbols/bangs as elements, and a new "-" syntax joins elements together or represents a pause. A new 'goto' message sets index but doesn't output as the float method used to.
 - [nbang] now allows '0' bangs.
 - Fixed all band limited oscillators.
 - [lastvalue] has lots new functionalities, like setting to 'none', which prevents output when first value is received.
