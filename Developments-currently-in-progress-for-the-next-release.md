@@ -20,6 +20,7 @@ CHANGELOG:
 Breaking changes:
 - [nbang]: default is now '0'.
 - [lastvalue]: default is now 'none'.
+- [sequencer]: float now outputs value, a new 'goto' message sets index but doesn't output.
 
 Improvements/fixes:
 - [sequencer] now allows symbols/bangs as elements, and a new "-" syntax joins elements together.
