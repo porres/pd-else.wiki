@@ -25,6 +25,7 @@ Breaking changes:
 Improvements/fixes:
 - [sequencer] now allows symbols/bangs as elements, and a new "-" syntax joins elements together.
 - [nbang] now allows '0' bangs.
+- Fixed all band limited oscillators.
 - [lastvalue] has lots new functionalities, like setting to 'none', which prevents output when first value is received.
 - [stack]: new store method/flag, dump method and now clicking the object opens window. Fixed a bug where you always had "list" selector displayed.
 - 1 new object for a total of 380: [combine] 
