@@ -25,7 +25,7 @@ Breaking changes:
 - [sequencer~]: float method removed, it is now a "goto" message.
 
 Improvements/fixes:
-- [drum.seq]: fixed crashing at creation.
+- [drum.seq]: fixed crashing at creation. Added goto message and bang method.
 - [sequencer] now allows symbols/bangs as elements, and a new "-" syntax joins elements together or represents a pause. A new 'goto' message sets index but doesn't output as the float method used to.
 - [nbang] now allows '0' bangs.
 - Fixed all band limited oscillators.
