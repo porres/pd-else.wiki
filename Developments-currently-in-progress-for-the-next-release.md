@@ -21,6 +21,7 @@ Breaking changes:
 - [nbang]: default is now '0'.
 - [lastvalue]: default is now 'none'.
 - [sequencer]: float now outputs value.
+- [sequencer~]: float method removed, it is now a "goto" message.
 
 Improvements/fixes:
 - [sequencer] now allows symbols/bangs as elements, and a new "-" syntax joins elements together or represents a pause. A new 'goto' message sets index but doesn't output as the float method used to.
