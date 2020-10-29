@@ -20,6 +20,7 @@ CHANGELOG:
 Breaking changes:
 - [nbang]: default is now '0'.
 - [lastvalue]: default is now 'none'.
+- [drum.seq]: tracks and slots are now indexed from 1, like sequencer/sequencer~.
 - [sequencer]: float now outputs value.
 - [sequencer~]: float method removed, it is now a "goto" message.
 
