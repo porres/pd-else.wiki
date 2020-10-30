@@ -31,4 +31,5 @@ Improvements/fixes:
 - Fixed all band limited oscillators.
 - [lastvalue] has lots new functionalities, like setting to 'none', which prevents output when first value is received.
 - [stack]: new store method/flag, dump method and now clicking the object opens window. Fixed a bug where you always had "list" selector displayed.
+- [midi] new dump method.
 - 1 new object for a total of 380: [combine] 
