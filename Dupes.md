@@ -14,3 +14,5 @@ These are objects that have the same name as old objects from Pd Extended that w
 - mrpeach/op~ (not loaded automatically)
 - group (don't even know what library this is from cause I don't care no more and did not even get what it really does)
 - gem/circle
+
+There might be others, I've stopped meticulously keeping track
