@@ -1,9 +1,9 @@
-**Thirtieth furth Beta Release of ELSE 1.0-0:**
+**Thirtieth fourth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
 Objects count: total of 380 (233 signal and 147 control objects)! 
 
-This library version needs at least Pd version 0.51-1 or above!
+This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-beta34/README.md for more details and an object list (separated into categories)! The readme is also available as a PDF in the download. You can also download else directly via Pd (in Help => Find Externals).
 
@@ -20,5 +20,6 @@ CHANGELOG:
 Breaking changes:
 
 Improvements/fixes:
-- [sequencer] new right inlet to set sequence and new right outlet to bang when finishing sequence. 
+- [sequencer] new right inlet to set sequence and new right outlet to bang when finishing sequence.
+- [susloop~] new right outlet to report status. 
 - 0 new objects for a total of 380: 
