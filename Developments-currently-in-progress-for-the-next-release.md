@@ -22,4 +22,5 @@ Breaking changes:
 Improvements/fixes:
 - [sequencer] new right inlet to set sequence and new right outlet to bang when finishing sequence.
 - [susloop~] new right outlet to report status. 
+- [voices] add right intlet to set release time. 
 - 0 new objects for a total of 380: 
