@@ -18,8 +18,10 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
+- [tabplayer~]: changed the purpose of 'start' message, a new 'play' message handles what start did.
 
 Improvements/fixes:
+- [tabplayer~]: several new methods and fixed a bug with banging when finished playing.
 - [sequencer] new right inlet to set sequence and new right outlet to bang when finishing sequence.
 - [susloop~] new right outlet to report status. 
 - [voices] add right intlet to set release time.
