@@ -26,5 +26,5 @@ Improvements/fixes:
 - [susloop~] new right outlet to report status. 
 - [voices] add right intlet to set release time.
 - [keyboard] fixed a bug where it always made Pd ask if you wanted to save changes. 
-- [xselect~] now has an extra outlet to report status. 
+- [xselect~]/[xgate~]: both now have an extra outlet to report off status. 
 - 0 new objects for a total of 380: 
