@@ -19,13 +19,15 @@ CHANGELOG:
 
 Breaking changes:
 - [tabplayer~]: changed the purpose of 'start' message, a new 'play' message handles what start did.
+- [player~] also has some method changes 'play' (and is now based on tabplayer~).
 
 Improvements/fixes:
 - [tabplayer~]: several new methods and fixed a bug with banging when finished playing.
+- [player~]: is now based on [tabplayer~] and has no issues reading very large files.
+- [sample~]: new info method. 
 - [sequencer] new right inlet to set sequence and new right outlet to bang when finishing sequence.
 - [susloop~] new right outlet to report status. 
 - [voices] add right intlet to set release time.
 - [keyboard] fixed a bug where it always made Pd ask if you wanted to save changes. 
 - [xselect~]/[xgate~]: both now have an extra outlet to report off status. 
-- [sample~]: new info method. 
 - 0 new objects for a total of 380: 
