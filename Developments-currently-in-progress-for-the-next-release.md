@@ -27,4 +27,5 @@ Improvements/fixes:
 - [voices] add right intlet to set release time.
 - [keyboard] fixed a bug where it always made Pd ask if you wanted to save changes. 
 - [xselect~]/[xgate~]: both now have an extra outlet to report off status. 
+- [sample~]: new info method. 
 - 0 new objects for a total of 380: 
