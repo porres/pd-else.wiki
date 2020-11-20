@@ -1,7 +1,7 @@
 **Thirtieth fourth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 380 (233 signal and 147 control objects)! 
+Objects count: total of 381 (233 signal and 148 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -32,4 +32,4 @@ Improvements/fixes:
 - [keyboard] fixed a bug where it always made Pd ask if you wanted to save changes. 
 - [xselect~]/[xgate~]: both now have an extra outlet to report off status. 
 - [bl.wavetable~]: new 'set' method.
-- 0 new objects for a total of 380: 
+- 1 new objects for a total of 381: [phasor] 
