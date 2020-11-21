@@ -20,6 +20,7 @@ CHANGELOG:
 Breaking changes:
 - [tabplayer~]: changed the purpose of 'start' message, a new 'play' message handles what start did.
 - [player~] also has some method changes 'play' (and is now based on tabplayer~).
+- [lfo] vsaw now has width from 0 to 1 as vsaw~
 
 Improvements/fixes:
 - [tabplayer~]: several new methods and fixed a bug with banging when finished playing.
