@@ -25,7 +25,7 @@ Breaking changes:
 Improvements/fixes:
 - [tabplayer~]: several new methods and fixed a bug with banging when finished playing.
 - [player~]: is now based on [tabplayer~] and has no issues reading very large files.
-- [pvoc.player~]: fixed several range and loop issues.
+- [pvoc.player~] & [gran.player~]: fixed several range and loop issues.
 - [sample~]: new info method. 
 - [sequencer] new right inlet to set sequence and new right outlet to bang when finishing sequence.
 - [susloop~] new right outlet to report status. 
