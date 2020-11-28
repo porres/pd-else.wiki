@@ -21,4 +21,4 @@ Breaking changes:
 - [setmess] object deleted (use the new [insert] object instead)
 
 Improvements/fixes:
-- 3 new objects for a total of 382: [markov], [euclid] and [insert]
+- 3 new objects for a total of 383: [markov], [euclid] and [insert]
