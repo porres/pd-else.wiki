@@ -23,5 +23,6 @@ Breaking changes:
 
 Enhancements/fixes:
 - [group] new right outlet to bang when there's no remainder
-- [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie"
+- [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie".
+- [drum.seq] output bang when reaching the end of the sequence. Export now takes an argument to define a single track number to export.
 - 3 new objects for a total of 383: [markov], [euclid] and [insert]
