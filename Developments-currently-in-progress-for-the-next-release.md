@@ -21,7 +21,7 @@ Breaking changes:
 - [setmess] object deleted (use the new [insert] object instead)
 - [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie"
 
-Improvements/fixes:
+Enhancements/fixes:
 - [group] new right outlet to bang when there's no remainder
 - [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie"
 - 3 new objects for a total of 383: [markov], [euclid] and [insert]
