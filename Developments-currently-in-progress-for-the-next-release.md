@@ -1,7 +1,7 @@
 **Thirtieth fifth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 383 (233 signal and 150 control objects)! 
+Objects count: total of 384 (233 signal and 151 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -26,4 +26,4 @@ Enhancements/fixes:
 - [group] new right outlet to bang when there's no remainder
 - [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie".
 - [drum.seq] output bang when reaching the end of the sequence. Export now takes an argument to define a single track number to export.
-- 3 new objects for a total of 383: [markov], [euclid] and [insert]
+- 4 new objects for a total of 383: [markov], [euclid], [spread] and [insert]
