@@ -22,6 +22,7 @@ Breaking changes:
 - [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie"
 
 Enhancements/fixes:
+- [routeall] new right inlet sets element to match to
 - [group] new right outlet to bang when there's no remainder
 - [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie".
 - [drum.seq] output bang when reaching the end of the sequence. Export now takes an argument to define a single track number to export.
