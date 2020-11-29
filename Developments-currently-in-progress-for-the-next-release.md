@@ -1,7 +1,7 @@
 **Thirtieth fifth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 384 (233 signal and 151 control objects)! 
+Objects count: total of 383 (232 signal and 151 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -18,6 +18,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
+- [moses~] object deleted (that was just stupid, right?)
 - [setmess] object deleted (use the new [insert] object instead)
 - [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie"
 
