@@ -23,6 +23,7 @@ Breaking changes:
 - [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie"
 
 Enhancements/fixes:
+- [mono] fixed input bug, now picthes need to be >= 0, otherwise it's ignored
 - [routeall] new right inlet sets element to match to
 - [bangdiv] new right outlet when there is a rest
 - [group] new right outlet to bang when there's no remainder
