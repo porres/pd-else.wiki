@@ -20,13 +20,14 @@ CHANGELOG:
 Breaking changes:
 - [moses~] object deleted (that was just stupid, right?)
 - [setmess] object deleted (use the new [insert] object instead)
+
+Breaking enhancement:
 - [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie"
 
 Enhancements/fixes:
 - [mono] fixed input bug, now picthes need to be >= 0, otherwise it's ignored
 - [routeall] new right inlet sets element to match to
-- [bangdiv] new right outlet when there is a rest
-- [group] new right outlet to bang when there's no remainder
-- [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie".
-- [drum.seq] output bang when reaching the end of the sequence. Export now takes an argument to define a single track number to export.
+- [bangdiv] new right outlet bangs when there is a rest
+- [group] new right outlet bangs when there's no remainder
+- [drum.seq] outputs bangs when reaching the end of the sequence. Export now takes an argument to define a single track number to export.
 - 4 new objects for a total of 383: [markov], [euclid], [spread] and [insert]
