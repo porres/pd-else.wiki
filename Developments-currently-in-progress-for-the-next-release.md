@@ -21,6 +21,7 @@ Breaking changes:
 - [moses~] object deleted (that was just stupid, right?)
 - [setmess] object deleted (use the new [insert] object instead)
 - [coin] object deleted (use the new [chance] object instead)
+- [plate.rev~] not a real issue I hope, but now we have some default parameters other than 0.
 
 Breaking enhancement:
 - [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie"
