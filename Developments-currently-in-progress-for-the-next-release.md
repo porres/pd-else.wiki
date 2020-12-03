@@ -18,18 +18,8 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- [moses~] object deleted (that was just stupid, right?)
-- [setmess] object deleted (use the new [insert] object instead)
-- [coin]/[coin~] objects deleted (use the new [chance]/[chance~] objects instead now)
-- [plate.rev~] not a real issue I hope, but now we have some default parameters other than 0.
-
-Breaking enhancement:
-- [sequencer] new middle outlet to output rests and "." are now filtered to represent a "tie"
+-
 
 Enhancements/fixes:
-- [mono] fixed input bug, now picthes need to be >= 0, otherwise it's ignored
-- [routeall] new right inlet sets element to match to
-- [bangdiv] new right outlet bangs when there is a rest
-- [group] new right outlet bangs when there's no remainder
-- [drum.seq] outputs bangs when reaching the end of the sequence. Export now takes an argument to define a single track number to export.
-- 6 new objects for a total of 383: [markov], [euclid], [spread], [chance], [chance~] and [insert]
+- [player~] fixed loading args correctly
+- 3 new objects for a total of 386: [autotune], [retune] and [frac2ratio]
