@@ -21,5 +21,6 @@ Breaking changes:
 - not yet
 
 Enhancements/fixes:
+- many fixes so we can compile ELSE in camomille on windows
 - [player~] fixed loading args correctly
-- 3 new objects for a total of 386: [autotune], [retune] and [frac2ratio]
+- 4 new objects for a total of 387: [autotune], [retune], [eqdiv] and [frac2ratio]
