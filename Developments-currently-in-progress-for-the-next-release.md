@@ -18,7 +18,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- not yet
+- [gran.player~] inserted a 2nd inlet so it's consistent to [stretch.shift~]
 
 Enhancements/fixes:
 - many fixes so we can compile ELSE in camomille on windows
