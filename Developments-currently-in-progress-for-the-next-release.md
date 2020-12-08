@@ -1,7 +1,7 @@
 **Thirtieth fifth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 383 (232 signal and 151 control objects)! 
+Objects count: total of 388 (232 signal and 156 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -23,4 +23,4 @@ Breaking changes:
 Enhancements/fixes:
 - many fixes so we can compile ELSE in camomille on windows
 - [player~] fixed loading args correctly
-- 4 new objects for a total of 387: [autotune], [retune], [eqdiv] and [frac2ratio]
+- 5 new objects for a total of 388: [autotune], [retune], [eqdiv], [midi2freq] and [frac2ratio]
