@@ -23,4 +23,5 @@ Breaking changes:
 Enhancements/fixes:
 - many fixes so we can compile ELSE in camomille on windows
 - [player~] fixed loading args correctly
+- [loop] now can count with float precision 
 - 5 new objects for a total of 388: [autotune], [retune], [eqdiv], [midi2freq] and [frac2ratio]
