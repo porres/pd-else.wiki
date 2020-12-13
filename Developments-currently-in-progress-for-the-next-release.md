@@ -25,4 +25,5 @@ Enhancements/fixes:
 - [sampler~] fixed loading args correctly
 - [player~] fixed loading args correctly
 - [loop] now can count with float precision 
+- [message] fixed dealing with anything messages of only one element. 
 - 5 new objects for a total of 388: [autotune], [retune], [eqdiv], [midi2freq] and [frac2ratio]
