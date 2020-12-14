@@ -19,6 +19,7 @@ CHANGELOG:
 
 Breaking changes:
 - [gran.player~] inserted a 2nd inlet so it's consistent to [stretch.shift~]
+- reverted changes from beta 31 in random generators. Now seeds are back to the way it was before, so we do not have a different seed every time we open Pd.
 
 Enhancements/fixes:
 - many fixes so we can compile ELSE in camomille on windows
