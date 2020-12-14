@@ -1,7 +1,7 @@
 **Thirtieth fifth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 389 (232 signal and 157 control objects)! 
+Objects count: total of 392 (235 signal and 157 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -29,4 +29,4 @@ Enhancements/fixes:
 - [loop] now can count with float precision 
 - [limit] now works properly, it was really malfunctioning. New 2nd argument sets to "ignore" mode. This is also now a compiled object.
 - [message] fixed dealing with anything messages of only one element. 
-- 6 new objects for a total of 389: [autotune], [autotune2], [retune], [eqdiv], [midi2freq] and [frac2ratio]
+- 9 new objects for a total of 392: [grain.synth~], [grain.sampler~], [grain.live~],[autotune], [autotune2], [retune], [eqdiv], [midi2freq] and [frac2ratio]
