@@ -1,13 +1,13 @@
-**Thirtieth fifth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
+**Thirtieth seventh Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
 Objects count: total of 392 (235 signal and 157 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
-See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-beta35/README.md for more details and an object list (separated into categories)! The readme is also available as a PDF in the download. You can also download else directly via Pd (in Help => Find Externals).
+See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-beta37/README.md for more details and an object list (separated into categories)! The readme is also available as a PDF in the download. You can also download else directly via Pd (in Help => Find Externals).
 
-This download also contains the "Live Electronics Tutorial", in a version compatible to this version of ELSE - available in: https://github.com/porres/Live-Electronic-Music-Tutorial/releases/tag/v1.0-beta-35 -  this tutorial heavily uses the objects from the ELSE library and it's a nice counterpart to it.
+This download also contains the "Live Electronics Tutorial", in a version compatible to this version of ELSE - available in: https://github.com/porres/Live-Electronic-Music-Tutorial/releases/tag/v1.0-beta-37 -  this tutorial heavily uses the objects from the ELSE library and it's a nice counterpart to it.
 
 When you download via Pd you also get else with the live electronics tutorial directly via Pd. Just find the 'live-electronics-tutorial' folder inside the 'else' folder! Check the tutorial's readme as well. The last experimental version of ELSE is always downloadable directly from within Pure Data. Other earlier experimental versions reside in this repository.
 
@@ -23,7 +23,7 @@ Breaking changes:
 - reverted changes from beta 31 in random generators. Now seeds are back to the way it was before, so we do not have a different seed every time we open Pd.
 
 Enhancements/fixes:
-- many fixes so we can compile ELSE in camomille on windows
+- many fixes so we can compile ELSE in camomile on windows
 - [sampler~] fixed loading args correctly
 - [player~] fixed loading args correctly
 - [loop] now can count with float precision 
