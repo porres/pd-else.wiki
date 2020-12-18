@@ -23,7 +23,7 @@ Breaking changes:
 - reverted changes from beta 31 in random generators. Now seeds are back to the way it was before, so we do not have a different seed every time we open Pd.
 
 Enhancements/fixes:
-- many fixes so we can compile ELSE in camomile on windows
+- Many fixes so we can compile ELSE in camomile on windows
 - [sample~] fixed loading args correctly
 - [player~] fixed loading args correctly
 - [loop] now can count with float precision 
