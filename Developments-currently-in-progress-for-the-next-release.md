@@ -30,4 +30,4 @@ Enhancements/fixes:
 - [tabplayer~] fixed loading flags and 'set' message 
 - [limit] now works properly, it was really malfunctioning. New 2nd argument sets to "ignore" mode. This is also now a compiled object.
 - [message] fixed dealing with anything messages of only one element. 
-- 9 new objects for a total of 392: [grain.synth~], [grain.sampler~], [grain.live~], [autotune], [autotune2], [retune], [eqdiv], [midi2freq] and [frac2ratio].
+- 10 new objects for a total of 393: [grain.synth~], [grain.sampler~], [grain.live~], [rdelay~], [autotune], [autotune2], [retune], [eqdiv], [midi2freq] and [frac2ratio].
