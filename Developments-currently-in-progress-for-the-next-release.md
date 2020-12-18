@@ -25,6 +25,7 @@ Breaking changes:
 Enhancements/fixes:
 - Many fixes so we can compile ELSE in camomile on windows
 - [sample~] fixed loading args correctly
+- [envelope~] improved efficiency and now we allow the user to change the envelope type
 - [player~] fixed loading args correctly
 - [loop] now can count with float precision 
 - [tabplayer~] fixed loading flags and 'set' message, added a new 'pos' method 
