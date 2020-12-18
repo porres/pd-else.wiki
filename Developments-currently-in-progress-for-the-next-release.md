@@ -27,7 +27,7 @@ Enhancements/fixes:
 - [sample~] fixed loading args correctly
 - [player~] fixed loading args correctly
 - [loop] now can count with float precision 
-- [tabplayer~] fixed loading flags and 'set' message 
+- [tabplayer~] fixed loading flags and 'set' message, added a new 'pos' method 
 - [limit] now works properly, it was really malfunctioning. New 2nd argument sets to "ignore" mode. This is also now a compiled object.
 - [message] fixed dealing with anything messages of only one element. 
 - 10 new objects for a total of 393: [grain.synth~], [grain.sampler~], [grain.live~], [rdelay~], [autotune], [autotune2], [retune], [eqdiv], [midi2freq] and [frac2ratio].
