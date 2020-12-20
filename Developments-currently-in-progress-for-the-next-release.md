@@ -27,7 +27,7 @@ Enhancements/fixes:
 - [sample~] fixed loading args correctly
 - [envelope~] improved efficiency and now we allow the user to change the envelope type
 - [player~] fixed loading args correctly
-- [dollsym] added argument, anything and bang method 
+- [dollsym] added symbol argument to expand to, anything and bang method 
 - [loop] now can count with float precision 
 - [tabplayer~] fixed loading flags and 'set' message, added a new 'pos' method 
 - [limit] now works properly, it was really malfunctioning. New 2nd argument sets to "ignore" mode. This is also now a compiled object.
