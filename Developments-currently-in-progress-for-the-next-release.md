@@ -29,7 +29,7 @@ Enhancements/fixes:
 - [player~] fixed loading args correctly
 - [dollsym] added symbol argument to expand to, anything and bang method 
 - [loop] now can count with float precision 
-- [tabplayer~] fixed loading flags and 'set' message, added a new 'pos' method and added 'fade in/out' parameter. Fixed looping while playing backwards
+- [tabplayer~] Fixed looping while playing backwards, fixed loading flags and 'set' message, added a new 'pos' method and added 'fade in/out' parameter, 'xfade' mode and sample rate correction method message/flag. Added other missing flags (range/speed). 
 - [limit] now works properly, it was really malfunctioning. New 2nd argument sets to "ignore" mode. This is also now a compiled object.
 - [chance] now you can change the number of chances via messages
 - [message] fixed dealing with anything messages of only one element. 
