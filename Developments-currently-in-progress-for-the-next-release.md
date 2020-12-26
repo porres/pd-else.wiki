@@ -23,14 +23,14 @@ Breaking changes:
 - Reverted changes from beta 31 in random generators. Now seeds are back to the way it was before, so we do not have a different seed every time we open Pd.
 
 Enhancements/fixes:
-- Many fixes so we can compile ELSE in camomile on windows
-- [sample~] fixed loading args correctly
-- [envelope~] improved efficiency and now we allow the user to change the envelope type
-- [player~] fixed loading args correctly
-- [dollsym] added symbol argument to expand to, anything and bang method 
-- [loop] now can count with float precision 
+- Many fixes so we can compile ELSE in camomile on windows.
+- [sample~] fixed loading args correctly.
+- [envelope~] improved efficiency and now we allow the user to change the envelope type.
+- [dollsym] added symbol argument to expand to, anything and bang method.
+- [loop] now can count with float precision.
 - [tabplayer~] Fixed looping while playing backwards, fixed loading flags and 'set' message, added a new 'pos' method and added 'fade in/out' parameter, 'xfade' mode and sample rate correction method message/flag. Added other missing flags (range/speed). 
+- [player~] fixed loading args correctly, added sample rate correction, fade/xfade methods.
 - [limit] now works properly, it was really malfunctioning. New 2nd argument sets to "ignore" mode. This is also now a compiled object.
-- [chance] now you can change the number of chances via messages
+- [chance] now you can change the number of chances via messages.
 - [message] fixed dealing with anything messages of only one element. 
 - 10 new objects for a total of 393: [grain.synth~], [grain.sampler~], [grain.live~], [rdelay~], [autotune], [autotune2], [retune], [eqdiv], [midi2freq] and [frac2ratio].
