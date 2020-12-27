@@ -33,4 +33,5 @@ Enhancements/fixes:
 - [limit] now works properly, it was really malfunctioning. New 2nd argument sets to "ignore" mode. This is also now a compiled object.
 - [chance] now you can change the number of chances via messages.
 - [message] fixed dealing with anything messages of only one element. 
+- [circle] fixed loading size argument. 
 - 10 new objects for a total of 393: [grain.synth~], [grain.sampler~], [grain.live~], [rdelay~], [autotune], [autotune2], [retune], [eqdiv], [midi2freq] and [frac2ratio].
