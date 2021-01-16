@@ -24,4 +24,4 @@ Enhancements/fixes:
 - [hex2dec] fixed conversion errors, added support for float. 
 - [note.in]/[note.out] fixed dealing with note off messages. 
 - [bangdiv] fixed reset message. 
-- 0 new objects for a total of 393: 
+- 2 new objects for a total of 395: [note2pitch] and [pitch2note]. 
