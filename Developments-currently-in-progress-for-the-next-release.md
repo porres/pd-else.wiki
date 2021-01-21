@@ -21,7 +21,8 @@ Breaking changes:
 - not yet
 
 Enhancements/fixes:
-- [hex2dec] fixed conversion errors, added support for float. 
+- [hex2dec] fixed conversion errors, added support for lists and anythings. 
+- [dec2hex] added support for lists. 
 - [note.in]/[note.out] fixed dealing with note off messages. 
 - [bangdiv] fixed reset message. 
-- 2 new objects for a total of 395: [note2pitch] and [pitch2note]. 
+- 4 new objects for a total of 397: [note2pitch], [pitch2note], [take] and [preset]. 
