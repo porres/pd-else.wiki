@@ -18,7 +18,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- not yet
+- [router]: outlets are now indexed from 0 (negative values sets none)
 
 Enhancements/fixes:
 - [hex2dec] fixed conversion errors, added support for lists and anythings. 
