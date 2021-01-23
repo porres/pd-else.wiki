@@ -1,7 +1,7 @@
 **Thirtieth seventh Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 393 (236 signal and 157 control objects)! 
+Objects count: total of 400 (236 signal and 164 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -25,4 +25,4 @@ Enhancements/fixes:
 - [dec2hex] added support for lists. 
 - [note.in]/[note.out] fixed dealing with note off messages. 
 - [bangdiv] fixed reset message. 
-- 7 new objects for a total of 399: [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
+- 7 new objects for a total of 400: [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
