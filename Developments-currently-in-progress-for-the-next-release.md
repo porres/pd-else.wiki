@@ -25,4 +25,4 @@ Enhancements/fixes:
 - [dec2hex] added support for lists. 
 - [note.in]/[note.out] fixed dealing with note off messages. 
 - [bangdiv] fixed reset message. 
-- 6 new objects for a total of 399: [note2pitch], [pitch2note], [take], [interpolate], [morph] and [preset]. 
+- 7 new objects for a total of 399: [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
