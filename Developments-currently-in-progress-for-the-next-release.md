@@ -26,4 +26,4 @@ Enhancements/fixes:
 - [note.in]/[note.out] fixed dealing with note off messages. 
 - [bangdiv] fixed reset message. 
 - [tempo] fixed many messages. 
-- 8 new objects for a total of 401: [lcm], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
+- 9 new objects for a total of 402: [lcm], [gcd], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
