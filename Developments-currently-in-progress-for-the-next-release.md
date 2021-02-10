@@ -18,7 +18,8 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- [router]: outlets are now indexed from 0 (negative values sets none)
+- [router]: outlets are now indexed from 0 (negative values sets none) - NOT YET!!!
+- [sequencer]: new 'barline' outlet is now inserted as 3rd outlet instead of "end of sequencer".
 
 Enhancements/fixes:
 - [hex2dec] fixed conversion errors, added support for lists and anythings. 
@@ -26,4 +27,5 @@ Enhancements/fixes:
 - [note.in]/[note.out] fixed dealing with note off messages. 
 - [bangdiv] fixed reset message. 
 - [tempo] fixed many messages. 
+- [sequencer] added a "barline" syntax/outlet. 
 - 9 new objects for a total of 402: [lcm], [gcd], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
