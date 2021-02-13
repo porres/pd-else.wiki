@@ -33,4 +33,5 @@ Enhancements/fixes:
 - [count] fixed resetting issues. 
 - [receiver] now you can set up to 2 receive symbols
 - [pulsecount~] fixed default argument
+- [routeall] fixed matching a "1 element anything" ("a")
 - 9 new objects for a total of 402: [lcm], [gcd], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
