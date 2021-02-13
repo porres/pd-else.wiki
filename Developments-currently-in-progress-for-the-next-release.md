@@ -28,6 +28,7 @@ Enhancements/fixes:
 - [note.in]/[note.out] fixed dealing with note off messages. 
 - [bangdiv] fixed reset message. 
 - [tempo] fixed many messages. 
+- [bangdiv] added 2nd inlet to set division. 
 - [sequencer] added a "barline" syntax/outlet. 
 - [receiver] now you can set up to 2 receive symbols
 - [pulsecount~] fixed default argument
