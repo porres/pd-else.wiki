@@ -20,6 +20,7 @@ CHANGELOG:
 Breaking changes:
 - [router]: outlets are now indexed from 0 (negative values sets none) - NOT YET!!!
 - [sequencer]: new 'barline' outlet is now inserted as 3rd outlet instead of "end of sequencer".
+- [receiver]: now it can't expand dollar symbols anymore (use [dollsym] if you have to).
 
 Enhancements/fixes:
 - [hex2dec] fixed conversion errors, added support for lists and anythings. 
@@ -28,4 +29,5 @@ Enhancements/fixes:
 - [bangdiv] fixed reset message. 
 - [tempo] fixed many messages. 
 - [sequencer] added a "barline" syntax/outlet. 
+- [receiver] now you can set up to 2 receive symbols
 - 9 new objects for a total of 402: [lcm], [gcd], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
