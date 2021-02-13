@@ -30,6 +30,7 @@ Enhancements/fixes:
 - [tempo] fixed many messages. 
 - [bangdiv] added 2nd inlet to set division. 
 - [sequencer] added a "barline" syntax/outlet. 
+- [count] fixed resetting issues. 
 - [receiver] now you can set up to 2 receive symbols
 - [pulsecount~] fixed default argument
 - 9 new objects for a total of 402: [lcm], [gcd], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
