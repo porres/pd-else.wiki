@@ -25,7 +25,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [gcd] (old common.div) has an argument to set right inlet value. 
-- [hex2dec] fixed conversion errors, added support for lists and anythings. 
+- [hex2dec] fixed conversion errors, added support for lists. 
 - [dec2hex] added support for lists. 
 - [note.in]/[note.out] fixed dealing with note off messages. 
 - [bangdiv] fixed reset message. 
