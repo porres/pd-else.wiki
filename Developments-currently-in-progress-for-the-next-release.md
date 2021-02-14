@@ -1,7 +1,7 @@
 **Thirtieth seventh Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 402 (236 signal and 166 control objects)! 
+Objects count: total of 401 (236 signal and 165 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -21,6 +21,7 @@ Breaking changes:
 - [router]: outlets are now indexed from 0 (negative values sets none) - NOT YET!!!
 - [sequencer]: new 'barline' outlet is now inserted as 3rd outlet instead of "end of sequencer".
 - [receiver]: now it can't expand dollar symbols anymore (use [dollsym] if you have to).
+- [common.div] renamed to [gcd].
 
 Enhancements/fixes:
 - [hex2dec] fixed conversion errors, added support for lists and anythings. 
@@ -34,4 +35,4 @@ Enhancements/fixes:
 - [receiver] now you can set up to 2 receive symbols
 - [pulsecount~] fixed default argument
 - [routeall] fixed matching a "1 element anything" ("a")
-- 9 new objects for a total of 402: [lcm], [gcd], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
+- 8 new objects for a total of 401: [lcm], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
