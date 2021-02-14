@@ -24,6 +24,7 @@ Breaking changes:
 - [common.div] renamed to [gcd].
 
 Enhancements/fixes:
+- [gcd] (old common.div) has an argument to set right inlet value. 
 - [hex2dec] fixed conversion errors, added support for lists and anythings. 
 - [dec2hex] added support for lists. 
 - [note.in]/[note.out] fixed dealing with note off messages. 
