@@ -22,6 +22,7 @@ Breaking changes:
 - [sequencer]: new 'barline' outlet is now inserted as 3rd outlet instead of "end of sequencer".
 - [receiver]: now it can't expand dollar symbols anymore (use [dollsym] if you have to).
 - [common.div] renamed to [gcd].
+- [dec2hex]: changed format output to preceed "0x"
 
 Enhancements/fixes:
 - [gcd] (old common.div) has an argument to set right inlet value. 
