@@ -1,7 +1,7 @@
 **Thirtieth seventh Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 401 (236 signal and 165 control objects)! 
+Objects count: total of 402 (236 signal and 166 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -38,4 +38,4 @@ Enhancements/fixes:
 - [receiver] now you can set up to 2 receive symbols
 - [pulsecount~] fixed default argument
 - [routeall] fixed matching a "1 element anything" ("a")
-- 8 new objects for a total of 401: [lcm], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph] and [preset]. 
+- 9 new objects for a total of 402: [lcm], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph], [mslider] and [preset]. 
