@@ -24,6 +24,7 @@ Breaking changes:
 - [common.div] renamed to [gcd].
 - [frac2ratio]: renamed to [frac2dec]
 - [dec2hex]: changed format output to preceed "0x" and use upper case letters
+- [slice]: 'rev' mode removed, now use negative 'n' points
 
 Enhancements/fixes:
 - [gcd] (old common.div) has an argument to set right inlet value. 
