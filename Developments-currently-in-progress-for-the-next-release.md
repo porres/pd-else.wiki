@@ -25,6 +25,7 @@ Breaking changes:
 - [frac2ratio]: renamed to [frac2dec]
 - [dec2hex]: changed format output to preceed "0x" and use upper case letters
 - [slice]: 'rev' mode removed, now use negative 'n' points
+- [stack]: Now right inlets outputs number of elements instead of bangs when empty.
 
 Enhancements/fixes:
 - [gcd] (old common.div) has an argument to set right inlet value. 
@@ -39,4 +40,5 @@ Enhancements/fixes:
 - [receiver] now you can set up to 2 receive symbols
 - [pulsecount~] fixed default argument
 - [routeall] fixed matching a "1 element anything" ("a")
+- [stack] fixed documentation and added 'n' method
 - 9 new objects for a total of 402: [lcm], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph], [mslider] and [presets]. 
