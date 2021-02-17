@@ -26,6 +26,7 @@ Breaking changes:
 - [dec2hex]: changed format output to preceed "0x" and use upper case letters
 - [slice]: 'rev' mode removed, now use negative 'n' points
 - [stack]: Now right inlets outputs number of elements instead of bangs when empty.
+- [drum.seq]: import/export messages' syntax changed.
 
 Enhancements/fixes:
 - [gcd] (old common.div) has an argument to set right inlet value. 
@@ -41,4 +42,5 @@ Enhancements/fixes:
 - [pulsecount~] fixed default argument
 - [routeall] fixed matching a "1 element anything" ("a")
 - [stack] fixed documentation and added 'n' method
+- [drum.seq] now export/import messages also encodes the number of tracks/slots so you can set it when importing data 
 - 9 new objects for a total of 402: [lcm], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph], [mslider] and [presets]. 
