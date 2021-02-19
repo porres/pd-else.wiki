@@ -18,7 +18,8 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- [router]: outlets are now indexed from 0 (negative values sets none) - NOT YET!!!
+- [router]: outlets are now indexed from 0 
+- [selector]: inlets are now indexed from 0
 - [sequencer]: new 'barline' outlet is now inserted as 3rd outlet instead of "end of sequencer". Now a rest is "_" instead of "."
 - [receiver]: now it can't expand dollar symbols anymore (use [dollsym] if you have to).
 - [common.div] renamed to [gcd].
