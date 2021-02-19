@@ -40,6 +40,7 @@ Enhancements/fixes:
 - [sequencer] added a "barline" syntax/outlet. 
 - [count] fixed resetting issues. 
 - [receiver] now you can set up to 2 receive symbols
+- [rotate] fixed rotating for "0" and anything input
 - [pulsecount~] fixed default argument
 - [routeall] fixed matching a "1 element anything" ("a")
 - [stack] fixed documentation and added 'n' method
