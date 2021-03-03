@@ -30,6 +30,7 @@ Breaking changes:
 - [drum.seq]: import/export messages' syntax changed.
 
 Enhancements/fixes:
+- [ffdelay~] and [fbdelay~] added a new "freeze" method. 
 - [gcd] (old common.div) has an argument to set right inlet value. 
 - [hex2dec] fixed conversion errors, added support for lists. 
 - [dec2hex] added support for lists. 
