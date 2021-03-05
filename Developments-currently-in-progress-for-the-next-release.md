@@ -46,4 +46,4 @@ Enhancements/fixes:
 - [routeall] fixed matching a "1 element anything" ("a")
 - [stack] fixed documentation and added 'n' method
 - [drum.seq] now export/import messages also encodes the number of tracks/slots so you can set it when importing data 
-- 9 new objects for a total of 402: [lcm], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph], [mslider] and [presets]. 
+- 10 new objects for a total of 403: [del~], [lcm], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph], [mslider] and [presets]. 
