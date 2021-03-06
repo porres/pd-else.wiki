@@ -47,4 +47,4 @@ Enhancements/fixes:
 - [stack] fixed documentation and added 'n' method
 - [stream] fixed bang method
 - [drum.seq] now export/import messages also encodes the number of tracks/slots so you can set it when importing data 
-- 10 new objects for a total of 403: [del~], [lcm], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph], [mslider] and [presets]. 
+- 11 new objects for a total of 404: [dec2frac], [del~], [lcm], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph], [mslider] and [presets]. 
