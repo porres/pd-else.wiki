@@ -18,6 +18,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
+- [tabwriter~]: bang outlet is now a new right outlet 
 - [router]: outlets are now indexed from 0 
 - [selector]: inlets are now indexed from 0
 - [sequencer]: new 'barline' outlet inserted as 3rd outlet instead of "end of sequencer". Now a rest is "_" instead of "."
@@ -31,6 +32,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [tabplayer~] fixed speed setting in "play" message
+- [tabwriter~] fixed star/end in ms, new signal outlet to provide sample index
 - [ffdelay~] and [fbdelay~] added a new "freeze" method. 
 - [gcd] (old common.div) has an argument to set right inlet value. 
 - [hex2dec] fixed conversion errors, added support for lists. 
