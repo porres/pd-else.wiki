@@ -1,7 +1,7 @@
 **Thirtieth seventh Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 404 (237 signal and 167 control objects)! 
+Objects count: total of 399 (237 signal and 162 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -50,4 +50,4 @@ Enhancements/fixes:
 - [stack] fixed documentation and added 'n' method
 - [stream] fixed bang method
 - [drum.seq] now export/import messages also encodes the number of tracks/slots so you can set it when importing data 
-- 11 new objects for a total of 404: [del~], [dec2frac], [lcm], [note2pitch], [pitch2note], [take], [buffer], [interpolate], [morph], [mslider] and [presets]. 
+- 6 new objects for a total of 399: [del~], [dec2frac], [lcm], [note2pitch], [pitch2note], [buffer].
