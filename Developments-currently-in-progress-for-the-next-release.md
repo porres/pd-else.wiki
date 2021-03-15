@@ -21,4 +21,4 @@ Breaking changes:
 - [int~] renamed to [trunc~]
 
 Enhancements/fixes:
-- 6 new objects for a total of 405: [interpolate], [morph], [presets], [mslider], [op] and [trunc].
+- 6 new objects for a total of 405: [op], [trunc], [interpolate], [morph], [presets] and [mslider].
