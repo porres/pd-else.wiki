@@ -19,6 +19,7 @@ CHANGELOG:
 
 Breaking changes:
 - [int~] renamed to [trunc~]
+- [buffer], "rename" method renamed to "name", set method works differently now and allows you to set just 1 or more values.
 
 Enhancements/fixes:
 - 6 new objects for a total of 405: [op], [trunc], [interpolate], [morph], [presets] and [mslider].
