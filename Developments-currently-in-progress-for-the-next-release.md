@@ -22,4 +22,6 @@ Breaking changes:
 - [buffer], "rename" method renamed to "name", set method works differently now and allows you to set just 1 or more values.
 
 Enhancements/fixes:
+- [slder2d]: regression bug from beta 37: fixed drawing when resizing
+- [circle]: regression bug from beta 37: fixed drawing altogether
 - 6 new objects for a total of 405: [op], [trunc], [interpolate], [morph], [presets] and [mslider].
