@@ -25,4 +25,4 @@ Enhancements/fixes:
 - [buffer]: new set method allows you to set just 1 or more values.
 - [slder2d]: regression bug from beta 37: fixed drawing when resizing
 - [circle]: regression bug from beta 37: fixed drawing altogether
-- 5 new objects for a total of 404: [op], [trunc], [multi.vsl], [interpolate] and [morph].
+- 5 new objects for a total of 404: [op], [trunc], [multi.vsl], [morph] and [interpolate].
