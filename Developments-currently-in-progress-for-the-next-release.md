@@ -18,6 +18,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
+- [nbang] removed 2nd argument, 'n' message is now a float message and this resets the object
 - [int~] renamed to [trunc~]
 - [buffer], "rename" method renamed to "name", set method works differently now and allows you to set just 1 or more values.
 
