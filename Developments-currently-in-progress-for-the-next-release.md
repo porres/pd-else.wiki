@@ -1,7 +1,7 @@
 **Thirtieth eighth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 404 (237 signal and 167 control objects)! 
+Objects count: total of 405 (237 signal and 168 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -26,4 +26,4 @@ Enhancements/fixes:
 - [slder2d]: regression bug from beta 37: fixed drawing when resizing
 - [circle]: regression bug from beta 37: fixed drawing altogether
 - [free.rev~]: fixed 'decay' message
-- 5 new objects for a total of 404: [op], [trunc], [multi.vsl], [morph] and [interpolate].
+- 6 new objects for a total of 404: [op], [trunc], [multi.vsl], [morph], [interpolate] and [retrieve].
