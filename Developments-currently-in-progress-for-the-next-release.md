@@ -18,7 +18,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- [nbang] removed 2nd argument, 'n' message is now a float message and this resets the object
+- [nbang] removed, use the new [nmess] object instead which is more powerful and works for any kind of messages.
 - [int~] renamed to [trunc~]
 - [buffer], "rename" method renamed to "name", set method works differently now and allows you to set just 1 or more values.
 
@@ -27,4 +27,4 @@ Enhancements/fixes:
 - [slder2d]: regression bug from beta 37: fixed drawing when resizing
 - [circle]: regression bug from beta 37: fixed drawing altogether
 - [free.rev~]: fixed 'decay' message
-- 6 new objects for a total of 404: [op], [trunc], [multi.vsl], [morph], [interpolate] and [retrieve].
+- 7 new objects for a total of 404: [nmess], [op], [trunc], [multi.vsl], [morph], [interpolate] and [retrieve].
