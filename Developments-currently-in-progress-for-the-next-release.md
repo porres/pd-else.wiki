@@ -25,6 +25,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [buffer]: new set method allows you to set just 1 or more values.
+- [loop]: fixed counting for list input.
 - [slder2d]: regression bug from beta 37: fixed drawing when resizing
 - [circle]: regression bug from beta 37: fixed drawing altogether
 - [free.rev~]: fixed 'decay' message
