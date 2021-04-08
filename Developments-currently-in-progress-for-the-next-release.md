@@ -19,7 +19,8 @@ CHANGELOG:
 
 Breaking changes:
 - [nbang] removed, use the new [nmess] object instead which is more powerful and works for any kind of messages.
-- [int~] renamed to [trunc~]
+- [int~] renamed to [trunc~].
+- [changed] right outlet now sends unchanged message instead of a bang 
 - [buffer], "rename" method renamed to "name", set method works differently now and allows you to set just 1 or more values.
 
 Enhancements/fixes:
