@@ -28,4 +28,4 @@ Enhancements/fixes:
 - [slder2d]: regression bug from beta 37: fixed drawing when resizing
 - [circle]: regression bug from beta 37: fixed drawing altogether
 - [free.rev~]: fixed 'decay' message
-- 7 new objects for a total of 404: [nmess], [op], [trunc], [multi.vsl], [morph], [interpolate] and [retrieve].
+- 8 new objects for a total of 406: [rand.list], [nmess], [op], [trunc], [multi.vsl], [morph], [interpolate] and [retrieve].
