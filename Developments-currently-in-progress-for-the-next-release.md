@@ -22,4 +22,5 @@ Breaking changes:
 
 Enhancements/fixes:
 - [pitch2note] / [note2pitch]: fixed the right value for B# / Cb
+- [pitch2note]: added support for list input
 - 0 new objects for a total of 410: 
