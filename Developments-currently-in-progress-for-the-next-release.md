@@ -21,5 +21,6 @@ Breaking changes:
 - [note2pitch]: -list flag now needs to be given for inputs like 'C 5'
 
 Enhancements/fixes:
+- [iterate] fixed symbol input.
 - [pitch2note] / [note2pitch]: fixed the right value for B# / Cb and added support for list.
 - 0 new objects for a total of 410: 
