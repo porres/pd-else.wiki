@@ -22,5 +22,6 @@ Breaking changes:
 
 Enhancements/fixes:
 - [iterate] fixed symbol input.
+- [keyboard] middle C color in 'flush' method
 - [pitch2note] / [note2pitch]: fixed the right value for B# / Cb and added support for list.
 - 0 new objects for a total of 410: 
