@@ -1,7 +1,7 @@
 **Thirtieth ninth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 410 (238 signal and 172 control objects)! 
+Objects count: total of 411 (238 signal and 173 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -24,4 +24,4 @@ Enhancements/fixes:
 - [iterate] fixed symbol input.
 - [keyboard] middle C color in 'flush' method
 - [pitch2note] / [note2pitch]: fixed the right value for B# / Cb and added support for list.
-- 0 new objects for a total of 410: 
+- 1 new object for a total of 411: [scales] 
