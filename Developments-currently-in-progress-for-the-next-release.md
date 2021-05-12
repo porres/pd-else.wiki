@@ -21,6 +21,7 @@ Breaking changes:
 - [note2pitch]: -list flag now needs to be given for inputs like 'C 5'
 
 Enhancements/fixes:
+- [conv~] it just wasn't working, fixed.
 - [iterate] fixed symbol input.
 - [keyboard] middle C color in 'flush' method
 - [pitch2note] / [note2pitch]: fixed the right value for B# / Cb and added support for list.
