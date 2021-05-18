@@ -23,4 +23,5 @@ Breaking changes:
 - none
 
 Enhancements/fixes:
+- slider2d bgcolor fixed
 - 0 new objects for a total of 411: 
