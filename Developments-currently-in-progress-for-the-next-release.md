@@ -29,4 +29,4 @@ Enhancements/fixes:
 - [keyboard]: new 'on'/'off' messages
 - [eqdiv]: addd new 'ratio' flag
 - [stack]: make it also store 'bang' message
-- 0 new objects for a total of 411: 
+- 1 new object for a total of 412: [pipe2]. 
