@@ -23,5 +23,6 @@ Breaking changes:
 - none
 
 Enhancements/fixes:
-- slider2d bgcolor fixed
+- [slider2d]: bgcolor fixed
+- [slice]: fixed float/symbol input
 - 0 new objects for a total of 411: 
