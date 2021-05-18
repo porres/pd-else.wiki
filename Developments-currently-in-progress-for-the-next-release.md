@@ -27,4 +27,5 @@ Enhancements/fixes:
 - [slice]: fixed float/symbol input
 - [play.file~]: fixed 'set' message
 - [keyboard]: new 'on'/'off' messages
+- [eqdiv]: addd new 'ratio' flag
 - 0 new objects for a total of 411: 
