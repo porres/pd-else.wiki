@@ -25,6 +25,6 @@ Breaking changes:
 Enhancements/fixes:
 - [slider2d]: bgcolor fixed
 - [slice]: fixed float/symbol input
-- [play.file~]: fix 'set' message
+- [play.file~]: fixed 'set' message
 - [keyboard]: new 'on'/'off' messages
 - 0 new objects for a total of 411: 
