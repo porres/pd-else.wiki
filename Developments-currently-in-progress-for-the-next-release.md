@@ -20,7 +20,7 @@ CHANGELOG:
 --------------------------------------
 
 Breaking changes:
-- [slider2d]/[circle]: xsyze/ysize messages renamed to 'width'/'height', -xsyze/-ysize flags replaced by -dim
+- [slider2d]: xsyze/ysize messages renamed to 'width'/'height', -xsyze/-ysize flags replaced by -dim
 
 Enhancements/fixes:
 - [slider2d]: bgcolor fixed
