@@ -21,6 +21,7 @@ CHANGELOG:
 
 Breaking changes:
 - [slider2d]: xsyze/ysize messages renamed to 'width'/'height', -xsyze/-ysize flags replaced by -dim
+- [store]: renamed to [default]
 
 Enhancements/fixes:
 - [slider2d]: bgcolor fixed
@@ -29,4 +30,5 @@ Enhancements/fixes:
 - [keyboard]: new 'on'/'off' messages
 - [eqdiv]: addd new 'ratio' flag
 - [stack]: make it also store 'bang' message
+- [retrieve] can now retrieve from buiilt-in receive names in compiled objects.
 - 8 new objects for a total of 419: [pipe2], [pimp], [slew], [slew~], [slew2], [slew2~], [frac2cents] and [cents2frac]. 
