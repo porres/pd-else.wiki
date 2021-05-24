@@ -31,7 +31,8 @@ Enhancements/fixes:
 - [eqdiv]: addd new 'ratio' flag
 - [stack]: make it also store 'bang' message
 - [retrieve] can now retrieve from built-in receive names in compiled objects.
+- [range.hsl]/[slder2d]/[circle]/[multi.vsl] abstraction now work with [retrieve] with built-in receive names.
+- [range.hsl]: fixed receive/send symbols
 - [messbox]: some usability improvements and now hitting enter outputs the message
 - [changed]: fixed bug with 'anythings' as input
-- [range.hsl]: fixed receive/send symbols
 - 8 new objects for a total of 419: [pipe2], [pimp], [slew], [slew~], [slew2], [slew2~], [frac2cents] and [cents2frac]. 
