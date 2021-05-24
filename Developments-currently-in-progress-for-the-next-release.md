@@ -35,4 +35,4 @@ Enhancements/fixes:
 - [range.hsl]: fixed receive/send symbols
 - [messbox]: some usability improvements and now hitting enter outputs the message
 - [changed]: fixed bug with 'anythings' as input
-- 10 new objects for a total of 421: [cents2scale], [scale2cents], [pipe2], [pimp], [slew], [slew~], [slew2], [slew2~], [frac2cents] and [cents2frac]. 
+- 10 new objects for a total of 421: [pipe2], [pimp], [slew], [slew~], [slew2], [slew2~], [cents2scale], [scale2cents], [frac2cents] and [cents2frac]. 
