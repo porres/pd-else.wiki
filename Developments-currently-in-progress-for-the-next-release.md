@@ -1,7 +1,7 @@
 **Fortieth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 419 (240 signal and 179 control objects)! 
+Objects count: total of 421 (240 signal and 181 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -35,4 +35,4 @@ Enhancements/fixes:
 - [range.hsl]: fixed receive/send symbols
 - [messbox]: some usability improvements and now hitting enter outputs the message
 - [changed]: fixed bug with 'anythings' as input
-- 8 new objects for a total of 419: [pipe2], [pimp], [slew], [slew~], [slew2], [slew2~], [frac2cents] and [cents2frac]. 
+- 10 new objects for a total of 421: [cents2scale], [scale2cents], [pipe2], [pimp], [slew], [slew~], [slew2], [slew2~], [frac2cents] and [cents2frac]. 
