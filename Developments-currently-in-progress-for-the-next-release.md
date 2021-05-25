@@ -33,7 +33,7 @@ Enhancements/fixes:
 - [retrieve] can now retrieve from built-in receive names in compiled objects.
 - [range.hsl]/[slder2d]/[circle]/[multi.vsl] abstraction now work with [retrieve] with built-in receive names.
 - [range.hsl]: fixed receive/send symbols
-- [messbox]: some usability improvements and now hitting enter outputs the message
+- [messbox]: some usability improvements and now hitting enter outputs the message instead of shift+click
 - [changed]: fixed bug with 'anythings' as input
 - [receiver]: new bang method outputs receive names
 - 10 new objects for a total of 421: [pipe2], [pimp], [slew], [slew~], [slew2], [slew2~], [cents2scale], [scale2cents], [frac2cents] and [cents2frac]. 
