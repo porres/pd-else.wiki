@@ -16,8 +16,10 @@ This download also contains the "Live Electronics Tutorial", in a version compat
 See also ELSE compiled to run inside Camomile so you can build VSTs: https://github.com/porres/Camomile-ELSE/releases/tag/beta40
 
 --------------------------------------
-ELSE's CHANGELOG (from last release):
+CHANGELOG:
 --------------------------------------
+
+**LIBRARY:**
 
 Breaking changes:
 - [slider2d]: xsyze/ysize messages renamed to 'width'/'height', -xsyze/-ysize flags replaced by -dim
@@ -38,3 +40,12 @@ Enhancements/fixes:
 - [changed]: fixed bug with 'anythings' as input
 - [receiver]: new bang method outputs receive names
 - 10 new objects for a total of 421: [pipe2], [pimp], [slew], [slew~], [slew2], [slew2~], [cents2scale], [scale2cents], [frac2cents] and [cents2frac]. 
+
+--------------------------------------
+
+**TUTORIAL:**
+- Major reorg, new chapter order, removed separation in volumes. Part 04-Control had chapters 16-Lines, 17-Envelopes and 18-MIDI-OSC revised, new examples added. A new chapter 20-Stochastic was included as such (these examples were first part of the 'sequencer' chapter).
+
+- New part Part.02-Basic-Processing came to be as a division from Part 1. New chapter just for fade.in/fade.out, new examples for [autofde~]/autofade2~] objects and new examples that reflect the new [slew~]/[slew2~] objects from ELSE beta 40.
+
+--------------------------------------
