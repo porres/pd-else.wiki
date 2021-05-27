@@ -25,7 +25,7 @@ Breaking changes:
 - 
 
 Enhancements/fixes:
-- [messbox] expands $0 and takes "$1".
+- [messbox] expands $0 and takes "$1", fixed regression bug with append message, handle displacement and other improvements.
 - 0 new objects for a total of 421:. 
 
 --------------------------------------
