@@ -26,7 +26,8 @@ Breaking changes:
 
 Enhancements/fixes:
 - [messbox] expands $0 and takes "$1", fixed regression bug with append message, handle displacement and other improvements.
-- 2 new objects for a total of 423:. 
+- [scales] added 3rd outlet for scale output in cents.
+- 2 new objects for a total of 423: [glide] and [glide2]. 
 
 --------------------------------------
 
