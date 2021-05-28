@@ -1,7 +1,7 @@
 **Fortieth first Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 421 (240 signal and 181 control objects)! 
+Objects count: total of 423 (240 signal and 183 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -26,7 +26,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [messbox] expands $0 and takes "$1", fixed regression bug with append message, handle displacement and other improvements.
-- 0 new objects for a total of 421:. 
+- 2 new objects for a total of 423:. 
 
 --------------------------------------
 
