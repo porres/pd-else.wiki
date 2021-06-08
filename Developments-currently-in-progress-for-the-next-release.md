@@ -34,4 +34,6 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-
+- incremented an example to include the new [glide/[glide2] object
+- incremented example on [eqdiv] to also include [gmean] and [amean] as means to generate scales
+- fixed some minor bugs .
