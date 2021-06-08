@@ -22,10 +22,11 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- 
+- [limit]: ignore mode behaviour changed, now the limit clock gets restarted when new messages come in before the time limit.
 
 Enhancements/fixes:
 - [messbox] expands $0 and takes "$1", fixed regression bug with append message, handle displacement and other improvements.
+- [morph] behaviour is now better thanks to the changes in [limit].
 - [scales] added 3rd outlet for scale output in cents.
 - [slider2d] fixed bug by removing unnecessary cnv.
 - 2 new objects for a total of 423: [glide] and [glide2]. 
