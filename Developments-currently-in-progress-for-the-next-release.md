@@ -29,7 +29,7 @@ Enhancements/fixes:
 - [morph] behaviour is now better thanks to the changes in [limit].
 - [scales] added 3rd outlet for scale output in cents.
 - [slider2d] fixed bug by removing unnecessary cnv.
-- 2 new objects for a total of 423: [glide] and [glide2]. 
+- 3 new objects for a total of 424: [glide], [glide2] and [presets]. 
 
 --------------------------------------
 
