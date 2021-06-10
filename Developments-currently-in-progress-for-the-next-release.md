@@ -1,4 +1,4 @@
-**Fortieth first Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
+**Fortieth second Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
 Objects count: total of 424 (240 signal and 184 control objects)! 
@@ -22,18 +22,13 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [limit]: ignore mode behaviour changed, now the limit clock gets restarted when new messages come in before the time limit.
+- none yet.
 
 Enhancements/fixes:
-- [messbox] expands $0 and takes "$1", fixed regression bug with append message, handle displacement and other improvements.
-- [morph] behaviour is now better thanks to the changes in [limit].
-- [scales] added 3rd outlet for scale output in cents.
-- [slider2d] fixed bug by removing unnecessary cnv.
-- 3 new objects for a total of 424: [glide], [glide2] and [presets]. 
+- [unmerge] fixed output for mixed (float/symbol) input.
+- 0 new objects for a total of 424:. 
 
 --------------------------------------
 
 **TUTORIAL:**
-- incremented an example to include the new [glide/[glide2] object
-- incremented example on [eqdiv] to also include [gmean] and [amean] as means to generate scales
-- fixed some minor bugs .
+- revised '01-Pd.Quickstart/2.syntax'
