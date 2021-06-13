@@ -22,12 +22,13 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- none yet.
+- [sequencer]: bar outlet now gives bar number instead of 'bang'
 
 Enhancements/fixes:
 - [unmerge] fixed output for mixed (float/symbol) input.
 - [break] now can break with symbols more than character that matches the argument.
 - [presets] fixed a bug where it didn't handle messages with a single '|' (as needed for [else/sequencer]).
+- [sequencer]: fixed float input not take into acccount barlines as elements in the sequence
 - 0 new objects for a total of 424:. 
 
 --------------------------------------
