@@ -1,7 +1,7 @@
 **Fortieth second Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 424 (240 signal and 184 control objects)! 
+Objects count: total of 425 (240 signal and 185 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -28,9 +28,9 @@ Enhancements/fixes:
 - [unmerge] fixed output for mixed (float/symbol) input.
 - [break] now can break with symbols more than character that matches the argument.
 - [presets] fixed a bug where it didn't handle messages with a single '|' (as needed for [else/sequencer]).
-- [sequencer]: fixed float input not take into acccount barlines as elements in the sequence. Fixed dealing with actual symbols thatr start with "-" (by not considering a symbol separator). Added 'clear' method.
+- [sequencer]: fixed float input not take into acccount barlines as elements in the sequence. Fixed dealing with actual symbols thatr start with "-" (by not considering a symbol separator). Added 'clear' method - plus other fixes.
 - [sample~]: fixed 'load' message.
-- 0 new objects for a total of 424:. 
+- 1 new object for a total of 425: [pattern]. 
 
 --------------------------------------
 
