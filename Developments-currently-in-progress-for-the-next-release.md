@@ -31,4 +31,4 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- nothing yet
+- added example for [freq2midi]
