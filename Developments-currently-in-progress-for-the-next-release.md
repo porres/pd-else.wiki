@@ -26,6 +26,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [midi2freq] can now convert lists.
+- [pattern] fixed crash.
 - [op]/[op~] add '%' (fmod) operator
 - 2 new objects for a total of 427: [freq2midi] and [pulse2~] 
 
