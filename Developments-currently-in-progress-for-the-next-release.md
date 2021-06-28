@@ -27,6 +27,8 @@ Breaking changes:
 Enhancements/fixes:
 - [midi2freq] can now convert lists.
 - [pattern] fixed crash.
+- [morph] added exponential factor to morph.
+- [presets] added exponential factor to morph too besides interpolation.
 - [op]/[op~] added '%' (fmod) operator
 - 2 new objects for a total of 427: [freq2midi] and [pulse2~] 
 
