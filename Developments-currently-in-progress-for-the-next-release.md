@@ -22,7 +22,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- none yet
+- range~: reset method replaced by a bang message
 
 Enhancements/fixes:
 - [midi2freq] can now convert lists.
