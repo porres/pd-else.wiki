@@ -31,6 +31,7 @@ Enhancements/fixes:
 - [presets] added exponential factor to morph too besides interpolation.
 - [op]/[op~] added '%' (fmod) operator
 - [drive~] added a 3rd new mode
+- [glide~]/[glide2~] fixed a bug when updating the target before reaching the last
 - 2 new objects for a total of 427: [freq2midi] and [gaussian~] 
 
 --------------------------------------
