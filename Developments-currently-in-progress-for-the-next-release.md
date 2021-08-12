@@ -11,7 +11,7 @@ When you download via Pd you also get else with the live electronics tutorial di
 
 Note that the ELSE library is still in a beta stage, this means some changes may occur to some of the objects and backwards compatibility is not guaranteed for future releases until the final stable release is made available.
 
-This download also contains the "Live Electronics Tutorial", in a version compatible to this version of ELSE - available in: https://github.com/porres/Live-Electronic-Music-Tutorial/releases/tag/v1.0-beta-41 - check the link for its changelog! This tutorial heavily uses the objects from the ELSE library and it's a nice counterpart to it.
+This download also contains the "Live Electronics Tutorial", in a version compatible to this version of ELSE - available in: https://github.com/porres/Live-Electronic-Music-Tutorial/releases/tag/v1.0-beta-43 - check the link for its changelog! This tutorial heavily uses the objects from the ELSE library and it's a nice counterpart to it.
 
 See also ELSE compiled to run inside Camomile so you can build VSTs: https://github.com/porres/Camomile-ELSE/releases/tag/beta43
 
