@@ -38,4 +38,4 @@ Enhancements/fixes:
 
 **TUTORIAL:**
 - added example for [freq2midi]
-- revised Filters-II section and fixed some bugs and translations
+- revised Filters-II section, fixed some bugs/translations and added a new section about Moving Average Filters.
