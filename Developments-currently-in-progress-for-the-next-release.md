@@ -1,7 +1,7 @@
 **Fortieth third Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 426 (240 signal and 186 control objects)! 
+Objects count: total of 428 (240 signal and 18 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.51-3 or above!
 
@@ -32,7 +32,7 @@ Enhancements/fixes:
 - [op]/[op~] added '%' (fmod) operator
 - [drive~] added a 3rd new mode
 - [glide~]/[glide2~] fixed a bug when updating the target before reaching the last target
-- 1 new object for a total of 426: [freq2midi]
+- 3 new objects for a total of 428: [freq2midi], [deg2rad] and [rad2deg]
 
 --------------------------------------
 
