@@ -9,6 +9,8 @@ These are objects that have the same name as old objects from Pd Extended that w
 - mapping/median
 - zexy/sort
 - zexy/sum
+- zexy/deg2rad
+- zexy/rad2deg
 
 **Conflicts (yeah, I've given this up):** 
 - mrpeach/op~ (not loaded automatically)
