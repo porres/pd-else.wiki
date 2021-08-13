@@ -23,6 +23,7 @@ CHANGELOG:
 
 Breaking changes:
 - range~: reset method replaced by a bang message
+- rad2hz~ and hz2rad~ have been removed... it was just too stupid...
 
 Enhancements/fixes:
 - [midi2freq] can now convert lists.
