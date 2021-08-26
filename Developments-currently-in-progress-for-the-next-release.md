@@ -22,10 +22,12 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- envelope~: phase argument removed, use a flag now
 - range~: reset method replaced by a bang message
 - rad2hz~ and hz2rad~ have been removed... it was just too stupid... others like that might go too...
 
 Enhancements/fixes:
+- [envelope~] added 3 new envelope types: vsaw (variable saw), gauss (gaussian) and trap (trapezoid).
 - [midi2freq] can now convert lists.
 - [pattern] fixed crash.
 - [morph] added exponential factor to morph.
