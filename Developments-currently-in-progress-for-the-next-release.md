@@ -28,6 +28,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [envelope~] added 3 new envelope types: vsaw (variable saw), gauss (gaussian) and trap (trapezoid).
+- [grain.synth~]/[grain.sampler~]/[grain.live~], added more envelope options (hann, tri and gaussian).
 - [midi2freq] can now convert lists.
 - [pattern] fixed crash.
 - [morph] added exponential factor to morph.
@@ -35,7 +36,7 @@ Enhancements/fixes:
 - [op]/[op~] added '%' (fmod) operator
 - [drive~] added a 3rd new mode
 - [glide~]/[glide2~] fixed a bug when updating the target before reaching the last target
-- 8 new objects for a total of 430: [gaussian~], [pimpmul~], [freq2midi], [deg2rad, [rad2deg], [pz2coeff], [coeff2pz] and [zbiplot]
+- 8 new objects for a total of 431: [gaussian~], [pimpmul~], [freq2midi], [deg2rad, [rad2deg], [pz2coeff], [coeff2pz] and [zbiplot]
 
 --------------------------------------
 
