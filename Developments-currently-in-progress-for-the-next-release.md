@@ -41,6 +41,6 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- added example for [freq2midi]
+- added examples for [freq2midi], [gaussian~] oscillator and gaussian envelope.
 - Filters-II section Revised/Rewrritten, fixed some bugs/translations, added a new section about Moving Average Filters, added new examples and now we're using new objects from the ELSE library [pz2coeff], [coeff2pz] and [zbiplot].
 - Total number of examples is now 434!
