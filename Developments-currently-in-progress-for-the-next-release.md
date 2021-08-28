@@ -36,7 +36,7 @@ Enhancements/fixes:
 - [op]/[op~] added '%' (fmod) operator
 - [drive~] added a 3rd new mode
 - [glide~]/[glide2~] fixed a bug when updating the target before reaching the last target
-- 8 new objects for a total of 431: [gaussian~], [pimpmul~], [freq2midi], [deg2rad, [rad2deg], [pz2coeff], [coeff2pz] and [zbiplot]
+- 8 new objects for a total of 431: [gaussian~], [pimpmul~], [freq2midi], [deg2rad], [rad2deg], [pz2coeff], [coeff2pz] and [zbiplot]
 
 --------------------------------------
 
