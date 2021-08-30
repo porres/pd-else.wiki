@@ -42,5 +42,7 @@ Enhancements/fixes:
 
 **TUTORIAL:**
 - added examples for [freq2midi], [gaussian~] oscillator and gaussian envelope.
+- revised 14-Triggers-LFO-LFNoise section, added more examples with more objects, including the new [pimpmul~] object.
+- added an example for [impseq~] in 19-Sequencing.
 - Filters-II section Revised/Rewrritten, fixed some bugs/translations, added a new section about Moving Average Filters, added new examples and now we're using new objects from the ELSE library [pz2coeff], [coeff2pz] and [zbiplot].
-- Total number of examples is now 438!
+- Total number of examples is now 440!
