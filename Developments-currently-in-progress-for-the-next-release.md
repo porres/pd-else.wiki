@@ -27,6 +27,7 @@ Enhancements/fixes:
 - [op] fixed "<<" and ">>" and symbol input to set the operator
 - [gain~]/[gain2~], fixed loading args correctly
 - minor fixes in [group] and [circle]
+- [midi]; added 'loop' method; 'read' message now warns when file is not found, same for file argument; [midi] now correctly finds "end of track"; opening files while reading an old one now restart from the beginning.
 - 0 new objects for a total of 431:
 
 --------------------------------------
