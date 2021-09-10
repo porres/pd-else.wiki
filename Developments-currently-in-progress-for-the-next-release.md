@@ -26,6 +26,7 @@ Breaking changes:
 Enhancements/fixes:
 - [op] fixed "<<" and ">>"
 - [gain~]/[gain2~], fixed loading args correctly
+- minor fixes in [group] and [circle]
 - 0 new objects for a total of 431:
 
 --------------------------------------
