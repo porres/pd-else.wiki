@@ -25,6 +25,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [nmess] fixed initialization, this fixes many abstractions ([samps2ms], [gran.player~], [pvoc.player~] and probably much more).
+- [keyboard]: new 'set' message and a new (considered better) color scheme.
 - [op] fixed "<<" and ">>" and symbol input to set the operator
 - [gain~]/[gain2~], fixed loading args correctly
 - minor fixes in [group] and [circle]
