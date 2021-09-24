@@ -25,12 +25,12 @@ Breaking changes:
 - midi: start message now only sets to slave mode. Added a new 'play' message that works a bit like the old start.
 
 Enhancements/fixes:
+- [midi]; added 'loop' method; 'read' message now warns when file is not found, same for file argument; [midi] now correctly finds "end of track"; opening files while reading an old one now restart from the beginning. Import/export to txt files; new clear message; fixed dump message; fix stop message when in 'clock' mode.
 - [nmess] fixed initialization, this fixes many abstractions ([samps2ms], [gran.player~], [pvoc.player~] and probably much more).
 - [keyboard]: new 'set' message and a new (considered better) color scheme.
 - [op] fixed "<<" and ">>" and symbol input to set the operator
 - [gain~]/[gain2~], fixed loading args correctly
 - minor fixes in [group] and [circle]
-- [midi]; added 'loop' method; 'read' message now warns when file is not found, same for file argument; [midi] now correctly finds "end of track"; opening files while reading an old one now restart from the beginning. Import/export to txt files; new clear message; fixed dump message; fix stop message when in 'clock' mode.
 - [tabplayer~]: fix arg loading.
 - 0 new objects for a total of 431:
 
