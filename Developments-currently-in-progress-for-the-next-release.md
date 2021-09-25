@@ -33,6 +33,7 @@ Enhancements/fixes:
 - minor fixes in [group] and [circle]
 - [tabplayer~]: fix arg loading.
 - [function]: fixed initialization.
+- [presets]: fixed asking to save.
 - 1 new object for a total of 432: [rec].
 
 --------------------------------------
