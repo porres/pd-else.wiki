@@ -32,6 +32,7 @@ Enhancements/fixes:
 - [gain~]/[gain2~], fixed loading args correctly
 - minor fixes in [group] and [circle]
 - [tabplayer~]: fix arg loading.
+- [function]: fixed initialization.
 - 1 new object for a total of 432: [rec].
 
 --------------------------------------
