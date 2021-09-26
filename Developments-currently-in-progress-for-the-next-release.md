@@ -34,7 +34,7 @@ Enhancements/fixes:
 - minor fixes in [group] and [circle]
 - [tabplayer~]: fix arg loading.
 - [function]: fixed initialization.
-- [presets]: fixed asking to save, addd click funcctionality to open edit window.
+- [presets]: fixed asking to save, addd click functionality to open edit window.
 - 2 new objects for a total of 433: [rec] and [store].
 
 --------------------------------------
