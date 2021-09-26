@@ -22,6 +22,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- stack: removes -store and export functionality in favor of a new [store] object
 - midi: start message now only sets to slave mode. Added a new 'play' message that works a bit like the old start.
 
 Enhancements/fixes:
@@ -34,7 +35,7 @@ Enhancements/fixes:
 - [tabplayer~]: fix arg loading.
 - [function]: fixed initialization.
 - [presets]: fixed asking to save, addd click funcctionality to open edit window.
-- 1 new object for a total of 432: [rec].
+- 2 new objects for a total of 433: [rec] and [store].
 
 --------------------------------------
 
