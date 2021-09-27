@@ -40,3 +40,4 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
+- Revised 19-Sequencing, added an example for [presets], added new examples to reflect new features and objects ([midi] / [rec] / [store]).
