@@ -22,7 +22,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- stack: removes -store and export functionality in favor of a new [store] object
+- stack: removed -store and export functionality in favor of a new [store] object
 - midi: start message now only sets to slave mode. Added a new 'play' message that works a bit like the old start.
 
 Enhancements/fixes:
