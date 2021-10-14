@@ -26,9 +26,10 @@ Breaking changes:
 
 Enhancements/fixes:
 - [sequencer]: fixed bug getting the right index.
+- [player~]: fixed sample rate compensation on 'open' message.
 - 0 new objects for a total of 433: 
 
 --------------------------------------
 
 **TUTORIAL:**
-- Revised 19-Sequencing, added an example for [presets], added new examples to reflect new features and objects ([midi] / [rec] / [store]).
+- 
