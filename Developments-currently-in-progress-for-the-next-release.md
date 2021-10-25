@@ -25,6 +25,7 @@ Breaking changes:
 - none yet
 
 Enhancements/fixes:
+- [else]: fixed minimum Pd version checking.
 - [sequencer]: fixed bug getting the right index.
 - [player~]: fixed sample rate compensation on 'open' message.
 - 0 new objects for a total of 433: 
