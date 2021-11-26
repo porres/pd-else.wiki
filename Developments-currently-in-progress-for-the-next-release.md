@@ -1,7 +1,7 @@
 **Fortieth fifth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 433 (242 signal and 191 control objects)! 
+Objects count: total of 434 (242 signal and 192 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-0 or above!
 
@@ -29,7 +29,7 @@ Enhancements/fixes:
 - [else]: fixed minimum Pd version checking.
 - [sequencer]: fixed bug getting the right index.
 - [player~]: fixed sample rate compensation on 'open' message.
-- 0 new objects for a total of 433: 
+- 1 new object for a total of 434: [metronome]. 
 
 --------------------------------------
 
