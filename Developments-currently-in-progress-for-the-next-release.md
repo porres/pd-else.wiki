@@ -26,6 +26,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [note]: support for italic variants of DejaVu Sans Mono thanks to Pd 0.52.
+- [sample~]: added support for .caf sound file thanks to Pd 0.52.
 - [else]: fixed minimum Pd version checking.
 - [sequencer]: fixed bug getting the right index.
 - [player~]: fixed sample rate compensation on 'open' message.
