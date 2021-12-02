@@ -25,6 +25,7 @@ Breaking changes:
 - nothing yet
 
 Enhancements/fixes:
+- [message] can now expand dollar signs;
 - 0 new objects for a total of 434:  
 
 --------------------------------------
