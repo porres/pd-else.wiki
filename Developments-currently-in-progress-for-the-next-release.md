@@ -25,7 +25,7 @@ Breaking changes:
 - removed [output~] object 
 
 Enhancements/fixes:
-- [message] can now expand dollar signs;
+- [message] can now expand dollar signs via inlet;
 - [median~] fixed it blowing up Pd;
 - [bin.shift~] fixed "divide by 0" warning;
 - 0 new objects for a total of 433:  
