@@ -22,10 +22,11 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- nothing yet
+- removed [output~] object 
 
 Enhancements/fixes:
 - [message] can now expand dollar signs;
+- [median~] fixed it blowing up Pd;
 - 0 new objects for a total of 434:  
 
 --------------------------------------
