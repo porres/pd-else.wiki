@@ -1,11 +1,11 @@
-**Fortieth sixth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
+**Fortieth fifth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
 Objects count: total of 433 (241 signal and 192 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-0 or above!
 
-See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-beta46/README.md for more details and an object list (separated into categories)! The readme is also available as a PDF in the download. You can also download else directly via Pd (in Help => Find Externals).
+See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-beta45/README.md for more details and an object list (separated into categories)! The readme is also available as a PDF in the download. You can also download else directly via Pd (in Help => Find Externals).
 
 When you download via Pd you also get else with the live electronics tutorial directly via Pd. Just find the 'live-electronics-tutorial' folder inside the 'else' folder! Check the tutorial's readme as well. The last experimental version of ELSE is always downloadable directly from within Pure Data. Other earlier experimental versions reside in this repository.
 
@@ -22,15 +22,22 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- removed [output~] object 
+- [sr~] removed functionality to set sample rate because it doesn't work any more in Pd 0.52 (will try to figure out how t bring this back).
+- [outlet~] object.
 
 Enhancements/fixes:
+- [note]: support for italic variants of DejaVu Sans Mono thanks to Pd 0.52.
+- [sample~]: added support for .caf sound file thanks to Pd 0.52.
+- [display]: improved efficiency in canvas label handling thanks to improvements in GUI labels in Pd 0.52.
+- [else]: fixed minimum Pd version checking.
+- [sequencer]: fixed bug getting the right index.
+- [player~]: fixed sample rate compensation on 'open' message.
 - [message] can now expand dollar signs via inlet;
 - [median~] fixed it blowing up Pd;
 - [bin.shift~] fixed "divide by 0" warning;
-- 0 new objects for a total of 433:  
+- 1 new object for a total of 434: [metronome]. 
 
 --------------------------------------
 
 **TUTORIAL:**
-- 
+- small fixes/improvements and a new example for [metronome]
