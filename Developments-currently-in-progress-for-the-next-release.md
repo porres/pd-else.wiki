@@ -1,7 +1,7 @@
 **Fortieth fifth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 433 (241 signal and 192 control objects)! 
+Objects count: total of 434 (241 signal and 193 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-0 or above!
 
@@ -23,7 +23,7 @@ CHANGELOG:
 
 Breaking changes:
 - [sr~] removed functionality to set sample rate because it doesn't work any more in Pd 0.52 (will try to figure out how t bring this back).
-- [outlet~] object.
+- [output~] object removed.
 
 Enhancements/fixes:
 - [note]: support for italic variants of DejaVu Sans Mono thanks to Pd 0.52.
@@ -35,7 +35,7 @@ Enhancements/fixes:
 - [message] can now expand dollar signs via inlet;
 - [median~] fixed it blowing up Pd;
 - [bin.shift~] fixed "divide by 0" warning;
-- 1 new object for a total of 434: [metronome]. 
+- 2 new objects for a total of 434: [metronome] and [midi.learn]. 
 
 --------------------------------------
 
