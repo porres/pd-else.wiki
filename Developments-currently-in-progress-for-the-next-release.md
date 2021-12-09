@@ -24,6 +24,7 @@ CHANGELOG:
 Breaking changes:
 - [sr~] removed functionality to set sample rate because it doesn't work any more in Pd 0.52 (will try to figure out how t bring this back).
 - [output~] object removed.
+- [ctl.in] added a new mid inlet for control number.
 
 Enhancements/fixes:
 - [note]: support for italic variants of DejaVu Sans Mono thanks to Pd 0.52.
@@ -35,6 +36,7 @@ Enhancements/fixes:
 - [message] can now expand dollar signs via inlet;
 - [median~] fixed it blowing up Pd;
 - [bin.shift~] fixed "divide by 0" warning;
+- [ctl.out] added arg to set control #;
 - 2 new objects for a total of 434: [metronome] and [midi.learn]. 
 
 --------------------------------------
