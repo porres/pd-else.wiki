@@ -42,4 +42,4 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- small fixes/improvements and a new example for [metronome]
+- small fixes/improvements; a mentioning of the new [midi.learn] object; and a new example for [metronome].
