@@ -31,6 +31,7 @@ Enhancements/fixes:
 - [sample~]: added support for .caf sound file thanks to Pd 0.52.
 - [display]: improved efficiency in canvas label handling thanks to improvements in GUI labels in Pd 0.52.
 - [else]: fixed minimum Pd version checking.
+- [loadbanger]/[lb]: now reacts to 'loadbang' message sent to subpatch/abstraction.
 - [sequencer]: fixed bug getting the right index.
 - [player~]: fixed sample rate compensation on 'open' message.
 - [message] can now expand dollar signs via inlet;
