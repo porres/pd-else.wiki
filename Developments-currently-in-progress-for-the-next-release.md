@@ -24,8 +24,9 @@ CHANGELOG:
 Breaking changes:
 - [sr~] removed functionality to set sample rate because it doesn't work any more in Pd 0.52 (will try to figure out how t bring this back).
 - [output~] object removed.
+- [canvas.wname] object removed, this functionality is now incorporated into [canvas.name].
 - [ctl.in] added a new mid inlet for control number.
-- [clock] renamed to [midi.clock].
+- [clock] renamed to [midi.clock] / [clock] is now a new object
 
 Enhancements/fixes:
 - [note]: support for italic variants of DejaVu Sans Mono thanks to Pd 0.52.
@@ -39,9 +40,10 @@ Enhancements/fixes:
 - [median~] fixed it blowing up Pd;
 - [bin.shift~] fixed "divide by 0" warning;
 - [ctl.out] added arg to set control #;
-- 2 new objects for a total of 434: [metronome] and [midi.learn]. 
+- [canvas.name] added -w and -env flag;
+- 3 new objects for a total of 434: [metronome], [clock] and [midi.learn]. 
 
 --------------------------------------
 
 **TUTORIAL:**
-- small fixes/improvements; a mentioning of the new [midi.learn] object; and a new example for [metronome].
+- small fixes/improvements; a mentioning of the new [midi.learn] object; and new examples for [metronome] and [clock].
