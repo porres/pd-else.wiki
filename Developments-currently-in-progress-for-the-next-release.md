@@ -46,4 +46,4 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- small fixes/improvements; a mentioning of the new [midi.learn] object; and new examples for [metronome] and [clock].
+- small fixes/improvements; a mentioning of the new [midi.learn] object; and new examples for [metronome] and [clock]. Total number of examples is now 449.
