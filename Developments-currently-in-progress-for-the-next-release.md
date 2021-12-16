@@ -23,7 +23,7 @@ CHANGELOG:
 
 Breaking changes:
 - [sr~] removed functionality to set sample rate because it doesn't work any more in Pd 0.52 (will try to figure out how t bring this back).
-- [output~] object removed.
+- [output~] object removed. I always hated it! Now Vanilla has one with the same name as of Pd 0.52, which also bad, but nothing justifies keeping this here now...
 - [canvas.wname] object removed, this functionality is now incorporated into [canvas.name].
 - [ctl.in] added a new mid inlet for control number.
 - [clock] renamed to [midi.clock] / [clock] is now a new object
