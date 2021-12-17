@@ -1,7 +1,7 @@
 **Fortieth fifth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 434 (241 signal and 193 control objects)! 
+Objects count: total of 435 (241 signal and 194 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-0 or above!
 
@@ -41,7 +41,7 @@ Enhancements/fixes:
 - [bin.shift~] fixed "divide by 0" warning;
 - [ctl.out] added arg to set control #;
 - [canvas.name] added -w and -env flag;
-- 3 new objects for a total of 434: [metronome], [clock] and [midi.learn]. 
+- 4 new objects for a total of 434: [metronome], [clock], [tap] and [midi.learn]. 
 
 --------------------------------------
 
