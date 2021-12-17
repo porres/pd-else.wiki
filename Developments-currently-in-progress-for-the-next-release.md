@@ -41,9 +41,10 @@ Enhancements/fixes:
 - [bin.shift~] fixed "divide by 0" warning;
 - [ctl.out] added arg to set control #;
 - [canvas.name] added -w and -env flag;
+- [pattern] added a 'i' flag to output index;
 - 4 new objects for a total of 434: [metronome], [clock], [tap] and [midi.learn]. 
 
 --------------------------------------
 
 **TUTORIAL:**
-- small fixes/improvements; a mentioning of the new [midi.learn] object; and new examples for [metronome] and [clock]. Total number of examples is now 449.
+- small fixes/improvements; a mentioning of the new [midi.learn]/[tap] objects; and new examples for [metronome] and [clock]. Total number of examples is now 452.
