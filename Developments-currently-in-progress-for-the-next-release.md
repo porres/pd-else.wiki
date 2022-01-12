@@ -26,7 +26,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [clock]: fixed loading args.
-- [metronome]: added 2 rightmost outlets for beat lenght and relative bpm plus support for crazier time signtures with other integer and non integer denominator values (including fractions).
+- [metronome]: added 2 rightmost outlets for beat lenght and relative bpm plus support for crazier time signatures with other integer and non integer denominator values (including fractions).
 - 0 new objects for a total of 435: . 
 
 --------------------------------------
