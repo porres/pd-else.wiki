@@ -22,11 +22,11 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- none.
+- [metronome]: new design with different outles.
 
 Enhancements/fixes:
 - [clock]: fixed loading args.
-- [metronome]: added 2 rightmost outlets for beat lenght and relative bpm plus support for crazier time signatures with other integer and non integer denominator values (including fractions). Also added beat lenght message/flag.
+- [metronome]: added output for actual beat length and bpm plus support for crazier time signatures with other integer and non integer denominator values (including fractions). Also added beat length message/flag.
 - 0 new objects for a total of 435: . 
 
 --------------------------------------
