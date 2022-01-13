@@ -22,7 +22,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [metronome]: new design with different outles.
+- [metronome]: new design with different outlets.
 
 Enhancements/fixes:
 - [clock]: fixed loading args.
