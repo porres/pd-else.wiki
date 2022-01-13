@@ -1,7 +1,7 @@
 **Fortieth Sixth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 435 (241 signal and 194 control objects)! 
+Objects count: total of 436 (242 signal and 194 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -27,7 +27,7 @@ Breaking changes:
 Enhancements/fixes:
 - [clock]: fixed loading args.
 - [metronome]: added output for actual beat length and bpm plus support for crazier time signatures with other integer and non integer denominator values (including fractions). Also added beat length message/flag and 'continue' message.
-- 0 new objects for a total of 435: . 
+- 1 new objects for a total of 436: [metronome~]. 
 
 --------------------------------------
 
