@@ -26,6 +26,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [pvoc.player~]: fixed some playing control issues.
+- [gran.player~]: fixed transposition.
 - [clock]: fixed loading args.
 - [metronome]: added output for actual beat length and bpm plus support for crazier time signatures with other integer and non integer denominator values (including fractions) and also alternating/aggreate signatures. Added beat length message/flag and 'pause'/'continue' messages.
 - 2 new objects for a total of 437: [metronome~] and [score]. 
