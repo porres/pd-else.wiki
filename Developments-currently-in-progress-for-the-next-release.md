@@ -1,7 +1,7 @@
 **Fortieth Sixth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 438 (242 signal and 196 control objects)! 
+Objects count: total of 441 (242 signal and 199 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -30,7 +30,7 @@ Enhancements/fixes:
 - [frac2dec]: allow 2nd fraction in parenthesis: 7/(3/4) or (8/3)/2.
 - [clock]: fixed loading args.
 - [metronome]: added output for actual beat length, actual bpm and bar duration. Added support for crazier time signatures with other integer and non integer denominator values (including fractions) and also alternating/aggregate signatures. Added beat length message/flag, sub message/flag and 'pause'/'continue' messages.
-- 4 new objects for a total of 438: [metronome~], [speed], [score] and [score2]. 
+- 7 new objects for a total of 441: [metronome~], [speed], [note2dur], [frac+], [frac*], [score] and [score2]. 
 
 --------------------------------------
 
