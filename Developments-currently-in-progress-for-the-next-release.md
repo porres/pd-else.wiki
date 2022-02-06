@@ -29,6 +29,7 @@ Enhancements/fixes:
 - [pvoc.player~]: fixed some playing control issues.
 - [gran.player~]: fixed transposition.
 - [frac2dec]: allow 2nd fraction in parenthesis: 7/(3/4) or (8/3)/2.
+- [dec2frac]/[cents2frac]: fixed resolution bug.
 - [clock]: fixed loading args.
 - [separate]: now takes anythings for input as well.
 - [metronome]: added output for actual beat length, actual bpm and bar duration. Added support for crazier time signatures with other integer and non integer denominator values (including fractions) and also alternating/aggregate signatures. Added beat length message/flag, sub message/flag and 'pause'/'continue' messages.
