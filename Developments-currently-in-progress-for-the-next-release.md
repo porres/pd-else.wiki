@@ -30,6 +30,7 @@ Enhancements/fixes:
 - [gran.player~]: fixed transposition.
 - [frac2dec]: allow 2nd fraction in parenthesis: 7/(3/4) or (8/3)/2.
 - [clock]: fixed loading args.
+- [separate]: now takes anythings for input as well.
 - [metronome]: added output for actual beat length, actual bpm and bar duration. Added support for crazier time signatures with other integer and non integer denominator values (including fractions) and also alternating/aggregate signatures. Added beat length message/flag, sub message/flag and 'pause'/'continue' messages.
 - 7 new objects for a total of 441: [metronome~], [speed], [note2dur], [frac+], [frac*], [score] and [score2]. 
 
