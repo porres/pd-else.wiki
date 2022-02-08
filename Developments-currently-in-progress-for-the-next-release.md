@@ -30,6 +30,7 @@ Enhancements/fixes:
 - [gran.player~]: fixed transposition.
 - [frac2dec]: allow 2nd fraction in parenthesis: 7/(3/4) or (8/3)/2.
 - [dec2frac]/[cents2frac]: fixed resolution bug.
+- [count]: fixed 'set'/'reset' message.
 - [clock]: fixed loading args.
 - [loop]: expanded 'set' message.
 - [separate]: now takes anythings for input as well.
