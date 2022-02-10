@@ -1,4 +1,4 @@
-no similar: anal / borax / buddy / capture / capture~ / avg~ / coll / cycle / decide / decode / delta~ / frameaccum~ / framedelta~ / funbuff / funnel / histo / kink~ / linedrive / prob / match / maximum / minimum / mousefilter / next / offer / peak / prob / pv / spray / substitute / teeth~ / trough / universal / vectral~
+no similar: anal / borax / buddy / capture / capture~ / coll / cycle / decide / decode / delta~ / frameaccum~ / framedelta~ / funbuff / funnel / histo / kink~ / linedrive / prob / match / maximum / minimum / mousefilter / next / offer / peak / prob / pv / spray / substitute / teeth~ / trough / universal / vectral~
 
 GUI:
 - comment => else/note
@@ -14,7 +14,7 @@ GUI:
 - append => [list append] 
 - atob/atodb~/dbtoa/dbtoa~ => db2lin/lin2db/db2lin~/lin2db/~
 - bangbang => else/loadbanger => trigger
-- average~ => else/mov.avg~
+- average~ / avg~ => else/mov.avg~
 - bondo => else/hot
 - buffer~ => else/sample~
 - buffir~ => else/conv~
