@@ -1,12 +1,13 @@
 no similar: anal / borax / buddy / capture / capture~ / avg~ / coll / cycle / decide / decode / delta~ / frameaccum~ / framedelta~ / funbuff / funnel / histo / kink~ / linedrive / prob / match / maximum / minimum / mousefilter / next / offer / peak / prob / pv / spray / substitute / teeth~ / trough / universal / vectral~
 
 GUI:
-comment => else/note
-scope~ => else/oscilloscope~
+- comment => else/note
+- scope~ => else/oscilloscope~
 
-[+=~] / [plusequals~] => else/add~
-operators (>~, <~, %~, etc) => else/op~ => [expr~]
-bitwise operators (bitand~ / bitor~, etc) = [expr~]
+- [+=~] / [plusequals~] => else/add~
+- operators (>~, <~, %~, etc) => else/op~ => [expr~]
+- bitwise operators (bitand~ / bitor~, etc) = [expr~]
+
 accum => else/add 
 acos/acosh/acos~/acos~/asin/asin~/atan~/atan2~/asin/asinh~/cosh/cosh~/cosx~/sinh/sinh~/sinx~/tanh/tanh~/tanx~ => [expr]/[expr~]
 active => else/canvas.active
