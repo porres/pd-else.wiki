@@ -4,7 +4,7 @@ GUI:
 - comment => else/note
 - scope~ => else/oscilloscope~
 
-- [+=~] / [plusequals~] => else/add~
+- +=~ / [plusequals~] => else/add~
 - operators (>~, <~, %~, etc) => else/op~ => [expr~]
 - bitwise operators (bitand~ / bitor~, etc) = [expr~]
 
