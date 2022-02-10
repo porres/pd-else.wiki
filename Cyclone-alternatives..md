@@ -5,7 +5,7 @@ GUI:
 - scope~ => else/oscilloscope~
 
 - +=~ / [plusequals~] => else/add~
-- operators >~, <~, %~, etc => else/op~ => [expr~]
+- operators >~ / <~ / %~ / etc => else/op~ => [expr~]
 - bitwise operators (bitand~ / bitor~, etc) = [expr~]
 
 accum => else/add 
