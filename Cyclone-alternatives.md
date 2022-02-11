@@ -1,4 +1,4 @@
-Objects that have no similar: anal / borax / buddy / capture / capture~ / coll / cycle / decide / decode / delta~ / frameaccum~ / framedelta~ / funbuff / funnel / histo / kink~ / linedrive / prob / match / maximum / minimum / mousefilter / next / offer / peak / prob / pv / spray / substitute / teeth~ / trough / universal / vectral~
+Objects that have no similar: anal / borax / buddy / capture / capture~ / coll / cycle / decide / decode / delta~ / frameaccum~ / framedelta~ / funbuff / funnel / flush / forward / histo / kink~ / linedrive / prob / match / maximum / minimum / mousefilter / next / offer / peak / prob / pv / spray / substitute / teeth~ / trough / universal / vectral~
 
 But, here are some considerations:
 - maximum/minimum => [array max] [array min] (you need to set an array with the list)
@@ -8,6 +8,8 @@ But, here are some considerations:
 - spike~ => else/status~ + else/detect~ => threshold + timer
 - anal is usually used with prob for markov chains, but you can use [else/markov] instead
 - teeth~ is just a comb reverberator wich can be constructed with else/ffdelay~ + else/fbdelay~
+- forward => just message boxes with ";"
+- flush => poly has a flush option, so does [else/voices]
 - for [coll], you can use [text] which miller considers is a better design, but it's simpler. 
 
 --------
@@ -44,8 +46,6 @@ Alternatives:
 - downsamp~ => else/downsample~
 - edge~ => else/status~ => threshold~
 - fromsymbol => else/symbol2any
-- flush => poly
-- forward => message boxes with ";"
 - grab => else/retrieve
 - gate => else/router
 - gate~ => else/xgate~
@@ -54,12 +54,12 @@ Alternatives:
 - join => else/merge
 - listfunnel => else/order
 - loadmess => else/initmess
-- line~ => else/envgen~ => 
+- line~ => else/envgen~ => vline~ 
 - lookup~ => else/shaper~
 - lores~ => else/lowpass~
 - mean => else/mov.avg
 - matrix~ => else/mtx~
-- maximum~/minimum~ => max~/min~/expr~
+- maximum~/minimum~ => max~/min~/expr~ (totally unnecessary external)
 - minmax~ => else/range~
 - mstosamps~/samps2ms~ => else/ms2samps ms2samps~ samps2ms samps2ms~
 - midiflush => else/panic
@@ -79,7 +79,7 @@ Alternatives:
 - play~ => else/tabplayer~
 - poke~ => else/tabwriter~
 - pong/pong~ => else/fold / else/wrap2 / else/fold~ / else/wrap2~
-- pow~ => pow~
+- pow~ => pow~ (totally unnecessary external)
 - prepend => else/insert => [list prepend]
 - round / round~ => else/quantizer / else/quantizer~
 - rand~ => else/rampnoise~
@@ -105,7 +105,7 @@ Alternatives:
 - trapezoid~ => else/envelope~
 - triangle~ => else/vsaw~
 - trunc~ => else/trunc~
-- thresh => combine
+- thresh => else/combine
 - togedge => else/status
 - tosymbol => else/any2symbol 
 - unjoin => else/unmerge
@@ -113,8 +113,8 @@ Alternatives:
 - uzi => else/loop
 - xbendin/sbendin2/xbendout/xbenout2 => else/bend.in / else/bend.out
 - xnotein/xnoteout => else/note.in / else/note.out
-- wave~ / else/wavetable~
-- zerox~ / else/zerocross~
+- wave~ => else/wavetable~
+- zerox~ => else/zerocross~
 - zl => several dedicated objects include functionalities from it, such as: else/group, else/scramble, else/sort, else/reverse, else/rotate, else/sum, else/slice and else/stream
 
 
