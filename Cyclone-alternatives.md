@@ -18,9 +18,9 @@ Alternatives:
 
 - +=~ / [plusequals~] => else/add~
 - operators >~ / <~ / %~ / etc => else/op~ => [expr~]
-- bitwise operators (bitand~ / bitor~, etc) = [expr~]
+- bitwise operators (bitand~ / bitor~, etc) => [expr~]
 - accum => else/add 
-- acos/acosh/acos~/acos~/asin/asin~/atan~/atan2~/asin/asinh~/cosh/cosh~/cosx~/sinh/sinh~/sinx~/tanh/tanh~/tanx~ => [expr]/[expr~]
+-acos/acosh/acos~/acos~/asin/asin~/atan~/atan2~/asin/asinh~/cosh/cosh~/cosx~/sinh/sinh~/sinx~/tanh/tanh~/tanx~ => [expr]/[expr~]
 - active => else/canvas.active
 - append => [list append] 
 - atob/atodb~/dbtoa/dbtoa~ => db2lin/lin2db/db2lin~/lin2db/~
