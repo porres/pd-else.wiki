@@ -1,4 +1,17 @@
-no similar: anal / borax / buddy / capture / capture~ / coll / cycle / decide / decode / delta~ / frameaccum~ / framedelta~ / funbuff / funnel / histo / kink~ / linedrive / prob / match / maximum / minimum / mousefilter / next / offer / peak / prob / pv / spray / substitute / teeth~ / trough / universal / vectral~
+Objects that have no similar: anal / borax / buddy / capture / capture~ / coll / cycle / decide / decode / delta~ / frameaccum~ / framedelta~ / funbuff / funnel / histo / kink~ / linedrive / prob / match / maximum / minimum / mousefilter / next / offer / peak / prob / pv / spray / substitute / teeth~ / trough / universal / vectral~
+
+But, here are some considerations:
+- maximum/minimum => [array max] [array min] (you need to set an array with the list)
+- for capture~ you can use print~ 
+- delta~ you can use [fexpr~ $x = $x[-1]]
+- kink~ you can use function + function~
+- spike~ => else/status~ + else/detect~ => threshold + timer
+- anal is usually used with prob for markov chains, but you can use [else/markov] instead
+- teeth~ is just a comb reverberator wich can be constructed with else/ffdelay~ + else/fbdelay~
+- for [coll], you can use [text] which miller considers is a better design, but it's simpler. 
+
+
+
 
 GUI:
 - comment => else/note
@@ -88,7 +101,6 @@ GUI:
 - selector~ => else/xselect~
 - slide~ => else/lag2~
 - snapshot~ => else/s2f~ => snapshot~
-- spike~ => else/status~ + else/detect~ => threshold + timer
 - svf~ => else/svfilter~
 - table => array
 - tanh~ (again) => else/drive~
