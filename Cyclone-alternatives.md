@@ -1,9 +1,8 @@
-Objects that have no similar: anal / borax / buddy / capture / capture~ / coll / cycle / decide / decode / delta~ / frameaccum~ / framedelta~ / funbuff / funnel / flush / forward / histo / kink~ / linedrive / prob / match / maximum / minimum / mousefilter / next / offer / peak / prob / pv / spray / substitute / teeth~ / trough / universal / vectral~
+Objects that have no similar: anal / borax / buddy / capture / capture~ / coll / cycle / decide / decode / frameaccum~ / framedelta~ / funbuff / funnel / flush / forward / histo / kink~ / linedrive / prob / match / maximum / minimum / mousefilter / next / offer / peak / prob / pv / spray / substitute / teeth~ / trough / universal / vectral~
 
 But, here are some considerations:
 - maximum/minimum => [array max] [array min] (you need to set an array with the list)
 - for capture~ you can use print~ 
-- delta~ you can use [fexpr~ $x = $x[-1]]
 - for kink~ you can use function~ (and function)
 - spike~ => else/status~ + else/detect~ => threshold + timer
 - anal is usually used with prob for markov chains, but you can use [else/markov] instead
@@ -42,6 +41,7 @@ Alternatives:
 - degrade~ => else/crusher~
 - drunk => else/drunkard
 - delay~ => else/ffdelay~
+- delta~ => [rzero~ 1]
 - deltaclip~ => else/slew~ => slop~
 - downsamp~ => else/downsample~
 - edge~ => else/status~ => threshold~
