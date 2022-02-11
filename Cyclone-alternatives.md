@@ -10,17 +10,13 @@ But, here are some considerations:
 - teeth~ is just a comb reverberator wich can be constructed with else/ffdelay~ + else/fbdelay~
 - for [coll], you can use [text] which miller considers is a better design, but it's simpler. 
 
+--------
 
-
-
-GUI:
-- comment => else/note
-- scope~ => else/oscilloscope~
+Alternatives:
 
 - +=~ / [plusequals~] => else/add~
 - operators >~ / <~ / %~ / etc => else/op~ => [expr~]
 - bitwise operators (bitand~ / bitor~, etc) = [expr~]
-
 - accum => else/add 
 - acos/acosh/acos~/acos~/asin/asin~/atan~/atan2~/asin/asinh~/cosh/cosh~/cosx~/sinh/sinh~/sinx~/tanh/tanh~/tanx~ => [expr]/[expr~]
 - active => else/canvas.active
@@ -121,3 +117,7 @@ GUI:
 - zerox~ / else/zerocross~
 - zl => several dedicated objects include functionalities from it, such as: else/group, else/scramble, else/sort, else/reverse, else/rotate, else/sum, else/slice and else/stream
 
+
+GUI:
+- comment => else/note
+- scope~ => else/oscilloscope~
