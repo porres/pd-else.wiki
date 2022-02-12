@@ -45,7 +45,7 @@ Alternatives:
 - deltaclip~ => else/slew~ => slop~
 - downsamp~ => else/downsample~
 - edge~ => else/status~ => threshold~
-- fromsymbol => else/symbol2any
+- fromsymbol => else/symbol2any / else/separate
 - grab => else/retrieve
 - gate => else/router
 - gate~ => else/xgate~
@@ -107,7 +107,7 @@ Alternatives:
 - trunc~ => else/trunc~
 - thresh => else/combine
 - togedge => else/status
-- tosymbol => else/any2symbol 
+- tosymbol => else/any2symbol / else/unite
 - unjoin => else/unmerge
 - urn => else/rand.seq
 - uzi => else/loop
