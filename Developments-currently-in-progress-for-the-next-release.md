@@ -27,6 +27,7 @@ Breaking changes:
 - [clock]: multipler parameter is now a divider parameter (so, the opposite, '2' is now twice as fast instead of twice as slow; this is better for tuplets/polyrhythms).
 
 Enhancements/fixes:
+- [pimpmul~]: fixed resolution issue.
 - [pvoc.player~]: fixed some playing control issues.
 - [gran.player~]: fixed transposition.
 - [frac2dec]: allow 2nd fraction in parenthesis: 7/(3/4) or (8/3)/2.
