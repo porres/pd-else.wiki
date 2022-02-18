@@ -45,3 +45,4 @@ Enhancements/fixes:
 
 **TUTORIAL:**
 - new section on metronomes and clocks in 14-Triggers-LFO-LFNoise
+- new objects contemplated in new examples as usual
