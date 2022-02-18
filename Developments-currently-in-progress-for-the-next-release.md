@@ -22,6 +22,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [tempo]/[tempo~]: 'div' parameter renamed to 'mul'.
 - [trigger2]: object removed.
 - [metronome]: new design with different outlets.
 - [clock]: multipler parameter is now a divider parameter (so, the opposite, '2' is now twice as fast instead of twice as slow; this is better for tuplets/polyrhythms).
