@@ -22,10 +22,10 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [tempo]/[tempo~]: 'div' parameter renamed to 'mul'. No more 'mode' settings in [tempo] and now the default mode is "immediate".
+- [tempo]/[tempo~]: 'div' parameter renamed to 'mul' (which does not affect immediately in [tempo~] anymore but waits the next bang as in [metro]. No more 'mode' settings in [tempo] and now the default mode is "immediate". These changes make the objects consistent to each other and to other objects in ELSE.
 - [trigger2]: object removed.
 - [metronome]: new design with different outlets.
-- [clock]: multipler parameter is now a divider parameter (so, the opposite, '2' is now twice as fast instead of twice as slow; this is better for tuplets/polyrhythms).
+- [clock]: multiplier parameter is an actual frequency multiplier instead of divider (so it's the opposite now, where '2' is twice as fast instead of twice as slow; this is better for tuplets/polyrhythms by the way).
 
 Enhancements/fixes:
 - [pulsediv~]: added 2nd outlet.
@@ -44,4 +44,4 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- .
+- new section on metronomes and clocks in 14-Triggers-LFO-LFNoise
