@@ -22,14 +22,15 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [tempo]/[tempo~]: 'div' parameter renamed to 'mul' (which does not affect immediately in [tempo~] anymore but waits the next bang as in [metro]). No more 'mode' settings in [tempo] and now the default mode is "immediate". These changes make the objects consistent to each other and to other objects in ELSE. The flags in [tempo~] now can only come first (this is a major issue in ELSE, where it allows flags after arguments and this is not how flags work in Pd Vanilla, so I'm fixing this). 
+- FLAGS can now only come first: this was a major issue in ELSE, where it allows flags after arguments and this is not how flags work in Pd Vanilla, so this has finally been fixed. Affected objects: tempo, tempo~ 
+- [tempo]/[tempo~]: 'div' parameter renamed to 'mul' (which does not affect immediately in [tempo~] anymore but waits the next bang as in [metro]). No more 'mode' settings in [tempo] and now the default mode is "immediate". These changes make the objects consistent to each other and to other objects in ELSE. 
 - [oscilloscope~]: renamed to [oscope~].
 - [trigger2]: object removed.
 - [metronome]: new design with different outlets.
 - [clock]: multiplier parameter is an actual frequency multiplier instead of divider (so it's the opposite now, where '2' is twice as fast instead of twice as slow; this is better for tuplets/polyrhythms by the way).
 
 Enhancements/fixes:
-- [tempo]: allows flags to come first now as it should.
+- [chance]: fixed loading -seed flag.
 - [pulsediv~]: added 2nd outlet.
 - [pimpmul~]: fixed resolution issue.
 - [pvoc.player~]: fixed some playing control issues.
