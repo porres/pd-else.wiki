@@ -40,6 +40,7 @@ Enhancements/fixes:
 - [count]: fixed 'set'/'reset' message.
 - [clock]: fixed loading args.
 - [loop]: expanded 'set' message.
+- [drive~]: fixed loading '-mode' flag.
 - [separate]: now takes anythings for input as well.
 - [metronome]: added output for actual beat length, actual bpm and bar duration. Added support for crazier time signatures with other integer and non integer denominator values (including fractions) and also alternating/aggregate signatures. Added beat length message/flag, sub message/flag and 'pause'/'continue' messages.
 - 11 new objects for a total of 445: [swap2], [metronome~], [speed], [note2dur], [frac+], [frac*], [polymetro], [noteinfo], [rec2], [score] and [score2]. 
