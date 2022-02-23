@@ -41,7 +41,7 @@ Enhancements/fixes:
 - [dec2frac]/[cents2frac]: fixed resolution bug.
 - [count]: fixed 'set'/'reset' message.
 - [clock]: fixed loading args.
-- [loop]: expanded 'set' message.
+- [loop]: expanded 'set' message, added 'range' message.
 - [drive~]: fixed loading '-mode' flag.
 - [separate]: now takes anythings for input as well.
 - [metronome]: added output for actual beat length, actual bpm and bar duration. Added support for crazier time signatures with other integer and non integer denominator values (including fractions) and also alternating/aggregate signatures. Added beat length message/flag, sub message/flag and 'pause'/'continue' messages.
