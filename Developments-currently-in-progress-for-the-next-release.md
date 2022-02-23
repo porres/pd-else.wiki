@@ -36,6 +36,7 @@ Enhancements/fixes:
 - [pimpmul~]: fixed resolution issue.
 - [pvoc.player~]: fixed some playing control issues.
 - [gran.player~]: fixed transposition.
+- [lincong~]: fixed rescaled output.
 - [frac2dec]: allow 2nd fraction in parenthesis: 7/(3/4) or (8/3)/2.
 - [dec2frac]/[cents2frac]: fixed resolution bug.
 - [count]: fixed 'set'/'reset' message.
