@@ -32,7 +32,9 @@ Breaking changes:
 Enhancements/fixes:
 - Lots of Code cleaning, got rid of warnings, fixed many many many small bugs, specially in oscillators.
 - [chance]: fixed loading -seed flag.
-- [pulsediv~]: added 2nd outlet.
+- [pulsediv~]: added 2nd outlet to send impulse for non divided pulses.
+- [impseq~]: added 2nd outlet to send impulse when reaching end of sequence.
+- [sequencer~]: added 2nd outlet to send impulse when reaching end of sequence.
 - [pimpmul~]: fixed resolution issue.
 - [pvoc.player~]: fixed some playing control issues.
 - [gran.player~]: fixed transposition.
