@@ -30,7 +30,7 @@ Breaking changes:
 - [clock]: multiplier parameter is an actual frequency multiplier instead of divider (so it's the opposite now, where '2' is twice as fast instead of twice as slow; this is better for tuplets/polyrhythms by the way).
 
 Enhancements/fixes:
-- Lots of Code cleaning, got rid of warnings, fixed many many many small bugs, specially in oscillators.
+- Lots of Code cleaning, got rid of all compilation warnings, fixed many many many small bugs, specially in oscillators.
 - [chance]: fixed loading -seed flag.
 - [pulsediv~]: added 2nd outlet to send impulse for non divided pulses.
 - [impseq~]: added 2nd outlet to send impulse when reaching end of sequence.
