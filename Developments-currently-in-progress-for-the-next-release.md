@@ -56,4 +56,5 @@ Enhancements/fixes:
 **TUTORIAL:**
 - new section on metronomes and clocks in 14-Triggers-LFO-LFNoise
 - new objects contemplated in new examples as usual
-- total number of examples is now 458
+- revision and new examples for chapter 37-Data.Structures
+- total number of examples is now 465
