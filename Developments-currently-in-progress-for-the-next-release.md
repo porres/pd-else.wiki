@@ -23,7 +23,7 @@ CHANGELOG:
 
 Breaking changes:
 - FLAGS can now only come first: this was a major issue in ELSE, where it allows flags after arguments and this is not how flags work in Pd Vanilla, so this has finally been fixed. Affected objects: 
-- [function~]: -exp flag/message is now different and a new expl message has the old behaviour.
+- [function~]/[envgen~]: -exp flag/message is now different and a new expl message has the old behaviour.
 - [tempo]/[tempo~]: 'div' parameter renamed to 'mul' (which does not affect immediately in [tempo~] anymore but waits the next bang as in [metro]). No more 'mode' settings in [tempo] and now the default mode is "immediate". These changes make the objects consistent to each other and to other objects in ELSE. 
 - [oscilloscope~]: renamed to [oscope~].
 - [trigger2]: object removed.
@@ -33,7 +33,7 @@ Breaking changes:
 Enhancements/fixes:
 - Lots of Code cleaning, got rid of all compilation warnings, fixed many many many small bugs, specially in oscillators.
 - [chance]: fixed loading -seed flag.
-- [function~]: new 'expi' message sets exponential factor for a single element.
+- [function~]/[envgen~]: new 'expi' message sets exponential factor for a single element.
 - [pulsediv~]: added 2nd outlet to send impulse for non divided pulses.
 - [impseq~]: added 2nd outlet to send impulse when reaching end of sequence.
 - [sequencer~]: added 2nd outlet to send impulse when reaching end of sequence.
