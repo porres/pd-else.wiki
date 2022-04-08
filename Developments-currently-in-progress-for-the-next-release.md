@@ -23,6 +23,7 @@ CHANGELOG:
 
 Breaking changes:
 - FLAGS can now only come first: this was a major issue in ELSE, where it allows flags after arguments and this is not how flags work in Pd Vanilla, so this has finally been fixed. Affected objects: 
+- [oscbank~] has an extra freq 2nd argument
 - [function~]/[envgen~]: -exp flag/message is now different and a new expl message has the old behaviour.
 - [tempo]/[tempo~]: 'div' parameter renamed to 'mul' (which does not affect immediately in [tempo~] anymore but waits the next bang as in [metro]). No more 'mode' settings in [tempo] and now the default mode is "immediate". These changes make the objects consistent to each other and to other objects in ELSE. 
 - [oscilloscope~]: renamed to [oscope~].
