@@ -1,4 +1,4 @@
-**Fortieth Sixth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
+**1st Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
 Objects count: total of 446 (241 signal and 205 control objects)! 
