@@ -31,6 +31,7 @@ Breaking changes:
 - [pimp]: no bang at loadtime, default grain is 5ms, resetting phase to 0/1 doesn't bang anymore.
 - [metronome]: new design with different outlets.
 - [clock]: multiplier parameter is an actual frequency multiplier instead of divider (so it's the opposite now, where '2' is twice as fast instead of twice as slow; this is better for tuplets/polyrhythms by the way).
+- [envgen~]: probably fixed some crashing bug, but reduced the number of maximum segments to 64!
 
 Enhancements/fixes:
 - Lots of Code cleaning, got rid of all compilation warnings, fixed many many many small bugs, specially in oscillators.
