@@ -1,7 +1,7 @@
 **Fortieth Sixth Beta Release of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 445 (240 signal and 205 control objects)! 
+Objects count: total of 446 (241 signal and 205 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
