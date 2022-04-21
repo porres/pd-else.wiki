@@ -24,7 +24,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [score]/[score2]: fixed "write" message.
-- 0 new objects for a total of 446: . 
+- 0 new objects for a total of 446: []. 
 
 --------------------------------------
 
