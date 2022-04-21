@@ -24,6 +24,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [score]/[score2]: fixed "write" message.
+- [drum.seq]: fixed "import" message.
 - 0 new objects for a total of 446: []. 
 
 --------------------------------------
