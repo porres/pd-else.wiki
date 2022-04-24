@@ -20,9 +20,10 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- none yet
+- [pluck~] swapped first two inlets
 
 Enhancements/fixes:
+- [pluck~] added float and bang method for control triggering
 - [score]/[score2]: fixed "write" message.
 - [drum.seq]: fixed "import" message.
 - 0 new objects for a total of 446: []. 
