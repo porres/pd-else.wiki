@@ -23,6 +23,7 @@ Breaking changes:
 - [pluck~] swapped first two inlets
 
 Enhancements/fixes:
+- [keyboard]: default low C is now '2' (3 seemed too high for me).
 - [pluck~] added float and bang method for control triggering
 - [score]/[score2]: fixed "write" message.
 - [drum.seq]: fixed "import" message.
