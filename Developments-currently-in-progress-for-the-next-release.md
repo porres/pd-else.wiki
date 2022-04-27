@@ -24,6 +24,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - fixed shaper~ freezing pd on windows.
+- improved efficiency for friendly 2nd order filters (highpass~/lowpass~, etc).
 - fixed memory leaks for a few objects ([chance~], [fdn.rev~], [match~], [rotate~], [spread~], [xgate~] & [xselect~])    
 - [keyboard]: default low C is now '2' (3 seemed too high for me).
 - [pluck~] added float and bang method for control triggering
