@@ -23,14 +23,14 @@ Breaking changes:
 - [pluck~] swapped first two inlets
 
 Enhancements/fixes:
-- fixed shaper~ freezing pd on windows.
+- fixed [shaper~] freezing pd on windows.
+- [pluck~] added float and bang method for control triggering. Changed internal filter to a 1 pole filter (like the new lop2~ object) and improved efficiency.
 - improved efficiency for friendly 2nd order filters (highpass~/lowpass~, etc).
 - fixed memory leaks for a few objects ([chance~], [fdn.rev~], [match~], [rotate~], [spread~], [xgate~] & [xselect~])    
-- [keyboard]: default low C is now '2' (3 seemed too high for me).
-- [pluck~] added float and bang method for control triggering
+- [keyboard]: default low C is now '2' (3 seemed too high for me and I consider this an improvement).
 - [score]/[score2]: fixed "write" message.
 - [drum.seq]: fixed "import" message.
-- 0 new objects for a total of 446: []. 
+- 1 new object for a total of 447: [lop2~]. 
 
 --------------------------------------
 
