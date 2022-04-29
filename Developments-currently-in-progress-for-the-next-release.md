@@ -35,4 +35,4 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- nothing yet
+- new examples for the lop2~ object, revision of Karplus-Strong section, total number of examples is now 467.
