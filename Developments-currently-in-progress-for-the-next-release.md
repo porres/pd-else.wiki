@@ -36,4 +36,4 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- new examples for the lop2~ object, revision of Karplus-Strong section, total number of examples is now 467.
+- new examples for the [lop2~] and [sfont~] objects, revision of Karplus-Strong section, total number of examples is now 468.
