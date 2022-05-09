@@ -1,7 +1,7 @@
 **2nd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 446 (241 signal and 205 control objects)! 
+Objects count: total of 448 (243 signal and 205 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -23,6 +23,7 @@ Breaking changes:
 - [pluck~] swapped first two inlets
 
 Enhancements/fixes:
+- fixed memory crash in [args].
 - fixed [shaper~] freezing pd on windows.
 - [pluck~] added float and bang method for control triggering. Changed internal filter to a 1 pole filter (like the new lop2~ object) and improved efficiency.
 - improved efficiency for friendly 2nd order filters (highpass~/lowpass~, etc).
@@ -30,7 +31,7 @@ Enhancements/fixes:
 - [keyboard]: default low C is now '2' (3 seemed too high for me and I consider this an improvement).
 - [score]/[score2]: fixed "write" message.
 - [drum.seq]: fixed "import" message.
-- 1 new object for a total of 447: [lop2~]. 
+- 2 new objects for a total of 448: [lop2~] and [sfont~]. 
 
 --------------------------------------
 
