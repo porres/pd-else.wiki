@@ -21,6 +21,7 @@ CHANGELOG:
 
 Breaking changes:
 - [pluck~] swapped first two inlets
+- [eqdiv] swapped the two inlets
 
 Enhancements/fixes:
 - fixed memory crash in [args].
@@ -31,6 +32,8 @@ Enhancements/fixes:
 - [keyboard]: valocity values are now clipped to maximum when mouse goes over bounds; default low C is now '2' (3 seemed too high for me and I consider this an improvement).
 - [score]/[score2]: fixed "write" message.
 - [drum.seq]: fixed "import" message.
+- [midi]: fixed crash when not opening files, fixed opening files by also searching paths.
+- [rec]: fixed opening files by also searching paths.
 - 2 new objects for a total of 448: [lop2~] and [sfont~]. 
 
 --------------------------------------
