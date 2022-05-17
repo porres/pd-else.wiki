@@ -22,7 +22,7 @@ CHANGELOG:
 Breaking changes:
 - [pluck~] swapped first two inlets
 - [eqdiv] swapped the two inlets
-- standardized messages: [sample~], [presets], [rec], [score] and [score2] now have "open"/"save" (like other objects in ELSE) instead of read/write and "load".
+- standardized messages: [sample~], [rec], [score] and [score2] now have "open"/"save" (like other objects in ELSE) instead of read/write and "load". Show/hide is now used instead of open/close in [presets], [score]/[score2], [stack]/[store].
 
 Enhancements/fixes:
 - fixed memory crash in [args].
