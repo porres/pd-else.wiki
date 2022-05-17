@@ -31,10 +31,10 @@ Enhancements/fixes:
 - improved efficiency for friendly 2nd order filters (highpass~/lowpass~, etc).
 - fixed memory leaks for a few objects ([chance~], [fdn.rev~], [match~], [rotate~], [spread~], [xgate~] & [xselect~])    
 - [keyboard]: valocity values are now clipped to maximum when mouse goes over bounds; default low C is now '2' (3 seemed too high for me and I consider this an improvement).
-- [score]/[score2]: fixed "write" message.
+- [score]/[score2]: fixed "write" message (actually, now it is "save" message).
 - [drum.seq]: fixed "import" message.
 - [midi]: fixed crash when not opening files, fixed opening files by also searching paths.
-- [rec]: fixed opening files by also searching paths. Clicking now opens file. Added rightmost outlet to bang when finishing playing recording.
+- [rec]: fixed opening files by also searching paths. Clicking now opens file. Added rightmost outlet to bang when finishing playing recording. An extra symbol argument sets text filename to open. Better help file. 
 - 2 new objects for a total of 448: [lop2~] and [sfont~]. 
 
 --------------------------------------
