@@ -33,7 +33,7 @@ Enhancements/fixes:
 - [score]/[score2]: fixed "write" message.
 - [drum.seq]: fixed "import" message.
 - [midi]: fixed crash when not opening files, fixed opening files by also searching paths.
-- [rec]: fixed opening files by also searching paths.
+- [rec]: fixed opening files by also searching paths. Clicking now opens file.
 - 2 new objects for a total of 448: [lop2~] and [sfont~]. 
 
 --------------------------------------
