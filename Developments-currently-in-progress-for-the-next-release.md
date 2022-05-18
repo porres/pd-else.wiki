@@ -1,7 +1,7 @@
 **2nd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 448 (243 signal and 205 control objects)! 
+Objects count: total of 449 (243 signal and 206 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -33,9 +33,10 @@ Enhancements/fixes:
 - [keyboard]: valocity values are now clipped to maximum when mouse goes over bounds; default low C is now '2' (3 seemed too high for me and I consider this an improvement).
 - [score]/[score2]: fixed "write" message (actually, now it is "save" message).
 - [drum.seq]: fixed "import" message.
-- [midi]: fixed crash when not opening files, fixed opening files by also searching paths.
-- [rec]: fixed opening files by also searching paths. Clicking now opens file. Added rightmost outlet to bang when finishing playing recording. An extra symbol argument sets text filename to open. Better help file. 
-- 2 new objects for a total of 448: [lop2~] and [sfont~]. 
+- [midi]: fixed crash when not opening files.
+- improved file opening mechanism to search paths and relative dir; affected objects: [pic], [midi], [rec], [sample~], [play.file~], [player~], [pvoc.player~], [gran.player~], [presets], [score] and [score2].
+- Clicking now opens file. Added rightmost outlet to bang when finishing playing recording. An extra symbol argument sets text filename to open. Better help file. 
+- 3 new objects for a total of 449: [canvas.file], [lop2~] and [sfont~]. 
 
 --------------------------------------
 
