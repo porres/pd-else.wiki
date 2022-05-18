@@ -25,6 +25,7 @@ Breaking changes:
 - standardized messages: [sample~], [rec], [score] and [score2] now have "open"/"save" (like other objects in ELSE) instead of read/write and "load". Show/hide is now used instead of open/close in [presets], [score]/[score2], [stack]/[store].
 
 Enhancements/fixes:
+- [eqdiv] fixed resolution issue.
 - fixed memory crash in [args].
 - fixed [shaper~] freezing pd on windows.
 - [pluck~] added float and bang method for control triggering. Changed internal filter to a 1 pole filter (like the new lop2~ object) and improved efficiency.
