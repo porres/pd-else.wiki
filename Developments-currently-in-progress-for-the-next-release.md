@@ -20,9 +20,10 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- nothing yet.
+- [sysrt.out] added new "tick" outlet.
 
 Enhancements/fixes:
+- added "tick" to sysrt.in / sysrt.out.
 - 0 new objects for a total of 449: 
 
 --------------------------------------
