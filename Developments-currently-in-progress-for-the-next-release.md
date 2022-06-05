@@ -20,7 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [sysrt.out] added new "tick" outlet.
+- [sysrt.out] added new 2nd "tick" outlet.
 
 Enhancements/fixes:
 - added "tick" to sysrt.in / sysrt.out.
