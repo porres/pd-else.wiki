@@ -23,6 +23,7 @@ Alternatives:
 - active => else/canvas.active
 - append => [list append] 
 - atob/atodb~/dbtoa/dbtoa~ => db2lin/lin2db/db2lin~/lin2db/~
+- bitsafe~ => bitnormal~
 - bangbang => else/loadbanger => trigger
 - borax / else/noteinfo
 - average~ / avg~ => else/mov.avg~
