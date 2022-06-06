@@ -24,7 +24,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - added "tick" to sysrt.in / sysrt.out.
-- 6 new objects for a total of 455: bitnormal~, delete, replace, makenote2, scala and route2. 
+- 6 new objects for a total of 455: [bitnormal~], [makenote2], [route2], [delete], [replace] and [scala]. 
 
 --------------------------------------
 
