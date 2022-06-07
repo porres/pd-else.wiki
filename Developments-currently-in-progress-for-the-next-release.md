@@ -1,7 +1,7 @@
 **3rd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 455 (243 signal and 212 control objects)! 
+Objects count: total of 456 (244 signal and 212 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -24,7 +24,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - added "tick" to sysrt.in / sysrt.out.
-- 6 new objects for a total of 455: [bitnormal~], [makenote2], [route2], [delete], [replace] and [scala]. 
+- 7 new objects for a total of 456: [bitnormal~], [gbuzz~], [makenote2], [route2], [delete], [replace] and [scala]. 
 
 --------------------------------------
 
