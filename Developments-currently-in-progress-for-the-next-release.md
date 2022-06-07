@@ -24,6 +24,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - added "tick" to sysrt.in / sysrt.out.
+- fixed [swap2] for list input.
 - 7 new objects for a total of 456: [bitnormal~], [gbuzz~], [makenote2], [route2], [delete], [replace] and [scala]. 
 
 --------------------------------------
