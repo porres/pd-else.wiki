@@ -21,6 +21,7 @@ CHANGELOG:
 
 Breaking changes:
 - [sysrt.out] added new 2nd "tick" outlet.
+- rint/floor/ceil: removed 2nd inlet and bang/set methods
 
 Enhancements/fixes:
 - added "tick" to sysrt.in / sysrt.out.
