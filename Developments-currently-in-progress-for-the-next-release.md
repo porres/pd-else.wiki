@@ -1,7 +1,7 @@
 **3rd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 456 (244 signal and 212 control objects)! 
+Objects count: total of 457 (244 signal and 213 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
