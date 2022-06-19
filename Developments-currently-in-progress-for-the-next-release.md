@@ -28,7 +28,7 @@ Enhancements/fixes:
 - fixed [swap2] for list input.
 - fixed behaviour for special list cases in all objects with list methods (like an empty list being a bang message).
 - fixed anything input for [merge].
-- 7 new objects for a total of 456: [bitnormal~], [gbuzz~], [makenote2], [route2], [delete], [replace] and [scala]. 
+- 8 new objects for a total of 457: [bitnormal~], [gbuzz~], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
 
