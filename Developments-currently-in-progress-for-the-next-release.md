@@ -1,7 +1,7 @@
 **3rd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 457 (244 signal and 213 control objects)! 
+Objects count: total of 458 (244 signal and 214 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -20,6 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [bicoeff] renamed to [bicoeff2] since [bicoeff] is now a new GUI object.
 - [sysrt.out] added new 2nd "tick" outlet.
 - rint/floor/ceil: removed 2nd inlet and bang/set methods
 
@@ -28,7 +29,7 @@ Enhancements/fixes:
 - fixed [swap2] for list input.
 - fixed behaviour for special list cases in all objects with list methods (like an empty list being a bang message).
 - fixed anything input for [merge].
-- 8 new objects for a total of 457: [bitnormal~], [gbuzz~], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
+- 8 new objects for a total of 458: [bicoeff], [bitnormal~], [gbuzz~], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
 
