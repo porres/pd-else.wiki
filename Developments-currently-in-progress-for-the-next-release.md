@@ -23,12 +23,14 @@ Breaking changes:
 - [bicoeff] renamed to [bicoeff2] since [bicoeff] is now a new GUI object.
 - [sysrt.out] added new 2nd "tick" outlet.
 - rint/floor/ceil: removed 2nd inlet and bang/set methods
+- free.rev~: decay parameter is now mapped differently internally
 
 Enhancements/fixes:
 - added "tick" to sysrt.in / sysrt.out.
 - fixed [swap2] for list input.
 - fixed behaviour for special list cases in all objects with list methods (like an empty list being a bang message).
 - fixed anything input for [merge].
+- [free.rev~]: an infinite decay time is now possible.
 - 9 new objects for a total of 458: [bicoeff], [bitnormal~], [gbuzz~], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
