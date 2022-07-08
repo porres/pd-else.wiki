@@ -37,4 +37,4 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- nothing yet
+- updates to include some of the new objects [bicoeff], [gbuzz~] and [scala]
