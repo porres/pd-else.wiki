@@ -32,6 +32,7 @@ Enhancements/fixes:
 - fixed anything input for [merge].
 - [free.rev~]: an infinite decay time is now possible.
 - [play.file~]: fixed arg loading.
+- [biplot]: now has a prettier red and thicket plot line.
 - 9 new objects for a total of 458: [bicoeff], [bitnormal~], [gbuzz~], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
