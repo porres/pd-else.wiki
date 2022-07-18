@@ -38,4 +38,7 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- updates to include some of the new objects [bicoeff], [gbuzz~], [makenote2] and [scala]
+- updates to include some of the new objects [bl.osc~], [bicoeff], [gbuzz~], [makenote2] and [scala]
+- Revision of bandlimited oscillators section
+- Revision of phase distortion example in waveshaping section
+- Total number of examples is now 473.
