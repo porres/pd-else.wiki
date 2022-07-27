@@ -20,6 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- replaced some band limited oscillators abstractions for compiled objects that are backwards compatible, more efficient, but hey, they sound different and produce different waveforms. They are: [bl.tri~], [bl.square~], [bl.saw~], [bl.saw2~] and [bl.vsaw~].
 - [bicoeff] renamed to [bicoeff2] since [bicoeff] is now a new GUI object.
 - [sysrt.out] added new 2nd "tick" outlet.
 - rint/floor/ceil: removed 2nd inlet and bang/set methods
@@ -33,7 +34,7 @@ Enhancements/fixes:
 - [free.rev~]: an infinite decay time is now possible.
 - [play.file~]: fixed arg loading.
 - [biplot]: now has a prettier red and thicket plot line.
-- 10 new objects for a total of 459: [bl.osc~], [gbuzz~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
+- 9 new objects for a total of 458: [gbuzz~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
 
