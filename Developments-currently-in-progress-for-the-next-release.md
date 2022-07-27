@@ -20,8 +20,8 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- replaced some band limited oscillators abstractions for compiled objects that are backwards compatible, more efficient, but hey, they sound different and produce different waveforms. They are: [bl.tri~], [bl.square~], [bl.saw~], [bl.saw2~] and [bl.vsaw~].
 - [bicoeff] renamed to [bicoeff2] since [bicoeff] is now a new GUI object.
+- Replaced some band limited oscillators abstractions for compiled objects that are backwards compatible, more efficient, but hey, they sound different and produce different waveforms. They are: [bl.tri~], [bl.square~], [bl.saw~], [bl.saw2~] and [bl.vsaw~].
 - [sysrt.out] added new 2nd "tick" outlet.
 - rint/floor/ceil: removed 2nd inlet and bang/set methods
 - free.rev~: decay parameter is now mapped differently internally
