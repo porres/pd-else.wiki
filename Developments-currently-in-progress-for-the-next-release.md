@@ -1,7 +1,7 @@
 **3rd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 458 (244 signal and 214 control objects)! 
+Objects count: total of 459 (245 signal and 214 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -34,12 +34,13 @@ Enhancements/fixes:
 - [free.rev~]: an infinite decay time is now possible.
 - [play.file~]: fixed arg loading.
 - [biplot]: now has a prettier red and thicket plot line.
-- 9 new objects for a total of 458: [gbuzz~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
+- 10 new objects for a total of 459: [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
 
 **TUTORIAL:**
-- updates to include some of the new objects:[bicoeff], [gbuzz~], [makenote2] and [scala]
+- updates to include some of the new objects:[bicoeff], [blip~], [bl.osc~], [makenote2] and [scala]
 - Revision of bandlimited oscillators section
+- Fixed major theoretical flaw where an impulse is a sum of cosines, not of sines.
 - Revision of phase distortion example in waveshaping section
-- Total number of examples is now 473.
+- Total number of examples is now 47x.
