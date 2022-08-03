@@ -1,7 +1,7 @@
 **3rd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 459 (245 signal and 214 control objects)! 
+Objects count: total of 460 (246 signal and 214 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -35,7 +35,7 @@ Enhancements/fixes:
 - [free.rev~]: an infinite decay time is now possible.
 - [play.file~]: fixed arg loading.
 - [biplot]: now has a prettier red and thicket plot line.
-- 10 new objects for a total of 459: [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
+- 11 new objects for a total of 460: [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
 
