@@ -26,6 +26,7 @@ Breaking changes:
 - [sysrt.out] added new 2nd "tick" outlet.
 - rint/floor/ceil: removed 2nd inlet and bang/set methods
 - free.rev~: decay parameter is now mapped differently internally
+- random objects now have a unique seed based on system time, this is more of an improvement than a breaking change.
 
 Enhancements/fixes:
 - [note]: many improvements/fixes, specially in resizing and justification.
@@ -36,6 +37,7 @@ Enhancements/fixes:
 - [free.rev~]: an infinite decay time is now possible.
 - [play.file~]: fixed arg loading.
 - [biplot]: now has a prettier red and thicket plot line.
+- Added seed to [rand.seq] and fixed seed for all the other random generating objects.
 - 11 new objects for a total of 459: [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
