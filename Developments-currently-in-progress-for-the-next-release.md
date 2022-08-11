@@ -1,7 +1,7 @@
 **3rd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 460 (246 signal and 214 control objects)! 
+Objects count: total of 469 (245 signal and 214 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -20,7 +20,8 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [display~] removed, use [numbox~] now.
+- [display~] removed, use [numbox~] now (new object).
+- [clipnoise~] removed, use [white~] now (new object) with the '-clip' flag.
 - [bicoeff] renamed to [bicoeff2] since [bicoeff] is now a new GUI object.
 - Replaced some band limited oscillators abstractions for compiled objects that are backwards compatible, more efficient, but hey, they sound different and produce different waveforms. They are: [bl.tri~], [bl.square~], [bl.saw~], [bl.saw2~] and [bl.vsaw~].
 - [sysrt.out] added new 2nd "tick" outlet.
@@ -39,7 +40,7 @@ Enhancements/fixes:
 - [play.file~]: fixed arg loading.
 - [biplot]: now has a prettier red and thicket plot line.
 - Added seed to [rand.seq] and improved seeding for all the other random generating objects.
-- 12 new objects for a total of 460: [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
+- 12 new objects for a total of 459: [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
 
