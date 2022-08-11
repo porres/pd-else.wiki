@@ -37,7 +37,7 @@ Enhancements/fixes:
 - [free.rev~]: an infinite decay time is now possible.
 - [play.file~]: fixed arg loading.
 - [biplot]: now has a prettier red and thicket plot line.
-- Added seed to [rand.seq] and fixed seed for all the other random generating objects.
+- Added seed to [rand.seq] and improved seeding for all the other random generating objects.
 - 12 new objects for a total of 460: [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
