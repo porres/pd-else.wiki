@@ -28,7 +28,7 @@ Breaking changes:
 - rint/floor/ceil: removed 2nd inlet and bang/set methods
 - free.rev~: decay parameter is now mapped differently internally
 - random objects now have a unique seed based on system time, this is more of an improvement than a breaking change. A 'seed' method has been added instead of a float method for [brown~], [gray~], [pinknoise~].
-- [pinknoise~] was actually renamed to [pink~].
+- [pinknoise~] was actually renamed to [pink~], design has also changed.
 
 Enhancements/fixes:
 - [note]: many improvements/fixes, specially in resizing and justification.
@@ -39,7 +39,7 @@ Enhancements/fixes:
 - [free.rev~]: an infinite decay time is now possible.
 - [play.file~]: fixed arg loading.
 - [biplot]: now has a prettier red and thicket plot line.
-- Added seed to [rand.seq] and improved seeding for all the other random generating objects.
+- Added seed to [rand.seq], [perlin~] and improved seeding for all the other random generating objects.
 - 12 new objects for a total of 459: [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
