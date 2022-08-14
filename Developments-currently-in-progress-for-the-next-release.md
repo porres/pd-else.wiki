@@ -36,6 +36,7 @@ Enhancements/fixes:
 - fixed [swap2] for list input.
 - fixed behaviour for special list cases in all objects with list methods (like an empty list being a bang message).
 - added inlet for last value in [lastvalue~]
+- [brown~]: added step value parameter.
 - [downsample~]: added bang input for sync.
 - [spread]: added new mode for "<=".
 - fixed anything input for [merge].
