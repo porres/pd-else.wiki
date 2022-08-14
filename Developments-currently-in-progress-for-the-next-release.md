@@ -48,7 +48,7 @@ Enhancements/fixes:
 
 **TUTORIAL:**
 - updates to include some of the new objects: [bicoeff], [white~], [blip~], [bl.osc~], [makenote2] and [scala]
-- Revision of bandlimited oscillators section
+- Revision of bandlimited oscillators and noise chapters (12 & 13)
 - Fixed major theoretical flaw where an impulse is a sum of cosines, not of sines.
 - Revision of phase distortion example in waveshaping section
-- Total number of examples is now 47x.
+- Total number of examples is now 4xx.
