@@ -29,6 +29,7 @@ Breaking changes:
 - free.rev~: decay parameter is now mapped differently internally
 - random objects now have a unique seed based on system time, this is more of an improvement than a breaking change. A 'seed' method has been added instead of a float method for [brown~], [gray~], [pinknoise~].
 - [pinknoise~] was actually renamed to [pink~], design has also changed.
+- [db2lin]: argument is now minimum value.
 
 Enhancements/fixes:
 - [note]: many improvements/fixes, specially in resizing and justification.
@@ -42,6 +43,7 @@ Enhancements/fixes:
 - fixed anything input for [merge].
 - [free.rev~]: an infinite decay time is now possible.
 - [play.file~]: fixed arg loading.
+- [db2lin]/[db2lin~]: added new minimum value to correspond do 0 amplitude.
 - [biplot]: now has a prettier red and thicket plot line.
 - Added seed to [rand.seq], [perlin~] and improved seeding for all the other random generating objects.
 - 12 new objects for a total of 459: [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
