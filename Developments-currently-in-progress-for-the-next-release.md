@@ -27,7 +27,7 @@ Breaking changes:
 - [sysrt.out] added new 2nd "tick" outlet.
 - rint/floor/ceil: removed 2nd inlet and bang/set methods
 - free.rev~: decay parameter is now mapped differently internally
-- random objects now have a unique seed based on system time, this is more of an improvement than a breaking change. A 'seed' method has been added instead of a float method for [brown~], [gray~], [pinknoise~].
+- random objects now have a unique seed based on system time, this is more of an improvement than a breaking change. A 'seed' method has been added instead of a float method for [brown~], [gray~], [pinknoise~] / all random generators now have a '-seed' flag instead of an argument.
 - [pinknoise~] was actually renamed to [pink~], design has also changed.
 - [db2lin]: argument is now minimum value.
 - [lin2db]: argument and bang method is now removed, minimum value is now -inf.
