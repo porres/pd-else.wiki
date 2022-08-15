@@ -30,6 +30,8 @@ Breaking changes:
 - random objects now have a unique seed based on system time, this is more of an improvement than a breaking change. A 'seed' method has been added instead of a float method for [brown~], [gray~], [pinknoise~].
 - [pinknoise~] was actually renamed to [pink~], design has also changed.
 - [db2lin]: argument is now minimum value.
+- [lin2db]: argument and bang method is now removed, minimum value is now -inf.
+- [lin2db~]: minimum value is now -inf.
 
 Enhancements/fixes:
 - [note]: many improvements/fixes, specially in resizing and justification.
