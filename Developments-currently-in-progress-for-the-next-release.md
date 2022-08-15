@@ -1,7 +1,7 @@
 **3rd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 469 (245 signal and 214 control objects)! 
+Objects count: total of 460 (245 signal and 215 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -48,7 +48,7 @@ Enhancements/fixes:
 - [db2lin]/[db2lin~]: added new minimum value to correspond do 0 amplitude.
 - [biplot]: now has a prettier red and thicker plot line.
 - Added seed to [rand.seq], [perlin~] and improved seeding for all the other random generating objects.
-- 12 new objects for a total of 459: [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
+- 13 new objects for a total of 460: [brown], [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
 
