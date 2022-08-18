@@ -48,6 +48,7 @@ Enhancements/fixes:
 - [db2lin]/[db2lin~]: added new minimum value to correspond do 0 amplitude.
 - [biplot]: now has a prettier red and thicker plot line.
 - Added seed to [rand.seq], [perlin~] and improved seeding for all the other random generating objects.
+- [trighold~]: added clear message.
 - 13 new objects for a total of 460: [brown], [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
