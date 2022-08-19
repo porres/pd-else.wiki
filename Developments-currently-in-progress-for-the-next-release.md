@@ -20,6 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [bl.sine~] and [bl.osc~] removed.
 - [display~] removed, use [numbox~] now (new object).
 - [clipnoise~] removed, use [white~] now (new object) with the '-clip' flag.
 - [bicoeff] renamed to [bicoeff2] since [bicoeff] is now a new GUI object.
