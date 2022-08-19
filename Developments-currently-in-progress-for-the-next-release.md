@@ -60,4 +60,4 @@ Enhancements/fixes:
 - Revision of bandlimited oscillators and noise chapters (12 & 13)
 - Fixed major theoretical flaw where an impulse is a sum of cosines, not of sines.
 - Revision of phase distortion example in waveshaping section
-- Total number of examples is now 479.
+- Total number of examples is now 477.
