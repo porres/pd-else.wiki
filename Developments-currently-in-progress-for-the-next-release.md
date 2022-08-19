@@ -52,7 +52,7 @@ Enhancements/fixes:
 - Added seed to [rand.seq], [perlin~] and improved seeding for all the other random generating objects.
 - [trighold~]: added clear message.
 - Objects with pseudo random number generators have been improved (see breaking changes above). The tempo, tempo~ and markov objects now also have a seed parameter.
-- 13 new objects for a total of 460: [brown], [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
+- 13 new objects for a total of 458: [brown], [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
 
