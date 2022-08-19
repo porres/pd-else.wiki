@@ -27,7 +27,8 @@ Breaking changes:
 - [sysrt.out] added new 2nd "tick" outlet.
 - rint/floor/ceil: removed 2nd inlet and bang/set methods
 - free.rev~: decay parameter is now mapped differently internally
-- random objects now have a unique seed based on system time, this is more of an improvement than a breaking change. A 'seed' method has been added instead of a float method for [brown~], [gray~], [pinknoise~] / all random generators now have a '-seed' flag instead of an argument.
+- Objects with random number generators now have a unique seed based on system time, this is more of an improvement than a breaking change. The pseudo random generator algorithm has also been unified. Now all objects have a 'seed' method and a seed flag. I lost track which objects break in this change. Some objects did not even have this and now have. These objects are: brown, brown~, chance, chance~, drunkard, drunkard~, dust~, dust2~, gray~, lfnoise, lfnoise~, markov, perlin, pink~, rampnoise, rampnoise~, rand.f, rand.f~, rand.i, rand.i~, rand.list, rand.seq, randpulse, randpulse~, randpulse2, randpulse~, stepnoise, stepnoise~, tempo, tempo~, white~
+- [pinknoise~] all random generators now have a '-seed' flag instead of an argument.
 - [pinknoise~] was actually renamed to [pink~], design has also changed.
 - [db2lin]: argument is now minimum value.
 - [lin2db]: argument and bang method is now removed, minimum value is now -inf.
@@ -49,6 +50,7 @@ Enhancements/fixes:
 - [biplot]: now has a prettier red and thicker plot line.
 - Added seed to [rand.seq], [perlin~] and improved seeding for all the other random generating objects.
 - [trighold~]: added clear message.
+- Objects with pseudo random number generators have been improved (see breaking changes above). The tempo, tempo~ and markov objects now also have a seed parameter.
 - 13 new objects for a total of 460: [brown], [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
 
 --------------------------------------
