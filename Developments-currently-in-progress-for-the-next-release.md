@@ -23,7 +23,7 @@ Breaking changes:
 - [bl.sine~] and [bl.osc~] removed.
 - [display~] removed, use [numbox~] now (new object).
 - [clipnoise~] removed, use [white~] now (new object) with the '-clip' flag.
-- [bicoeff] renamed to [bicoeff2] since [bicoeff] is now a new GUI object.
+- [bicoeff] renamed to [bicoeff2] since [bicoeff] is now a new GUI object. Bicoeff is based on the "filterview" external and it's still very experimental and not really quite acceptable yet, but functional.
 - Replaced some band limited oscillators abstractions for compiled objects that are backwards compatible, more efficient, but hey, they sound different and produce different waveforms. They are: [bl.tri~], [bl.square~], [bl.saw~], [bl.saw2~] and [bl.vsaw~].
 - [sysrt.out] added new 2nd "tick" outlet.
 - rint/floor/ceil: removed 2nd inlet and bang/set methods
