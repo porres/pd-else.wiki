@@ -1,7 +1,7 @@
 **3rd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 458 (243 signal and 215 control objects)! 
+Objects count: total of 459 (244 signal and 215 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -24,7 +24,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - fixed [rand.i] solo argument
-- 0 new objects for a total of 459: [brown], [white~], [numbox~], [bl.osc~], [blip~], [bitnormal~], [bicoeff], [makenote2], [route2], [delete], [replace], [chrono] and [scala]. 
+- 0 new objects for a total of 459:  
 
 --------------------------------------
 
