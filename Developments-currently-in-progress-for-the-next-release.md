@@ -20,7 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
--
+- 
 
 Enhancements/fixes:
 - fixed [rand.i] solo argument
