@@ -20,7 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- none
+- swapped rightmost inlets for [polymetro] and [polymetro~] (they were in a different order than the arguments)
 
 Enhancements/fixes:
 - fixed [rand.i] solo argument
