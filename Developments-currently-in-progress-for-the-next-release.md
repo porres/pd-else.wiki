@@ -1,4 +1,4 @@
-**4th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
+**3rd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial), Revision-1:**
 ---------------------------
 
 Objects count: total of 459 (244 signal and 215 control objects)! 
@@ -20,13 +20,14 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- 
+- none
 
 Enhancements/fixes:
 - fixed [rand.i] solo argument
+- fixed [limit] input for float and symbol (by consequence fixing granulator abstractions like [grain.synth~]).
 - 0 new objects for a total of 459:  
 
 --------------------------------------
 
 **TUTORIAL:**
-- 
+- nothing
