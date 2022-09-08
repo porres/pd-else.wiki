@@ -21,6 +21,7 @@ CHANGELOG:
 
 Breaking changes:
 - swapped rightmost inlets for [polymetro] and [polymetro~] (they were in a different order than the arguments)
+- [rand.f]/[rand.f~]/[rand.i]/[rand.i~] - changed and simplified arguments to just take min/max values (also fixed issues).
 
 Enhancements/fixes:
 - fixed [rand.i] solo argument
