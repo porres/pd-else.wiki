@@ -25,6 +25,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - fixed [limit] input for float and symbol (by consequence fixing granulator abstractions like [grain.synth~]).
+- [note]: we finally have a decent properties window.
 - 0 new objects for a total of 459:  
 
 --------------------------------------
