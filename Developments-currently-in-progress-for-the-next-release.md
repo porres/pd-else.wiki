@@ -25,7 +25,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - fixed [limit] input for float and symbol (by consequence fixing granulator abstractions like [grain.synth~]).
-- [note]: we finally have a decent properties window. Fixed some issues with zooming. Fixed flags. Fixed saving parameters. Added outline parameter.
+- [note]: We finally have a decent properties window!!! Fixed some issues with zooming. Fixed flags. Fixed saving parameters. Added outline parameter. Added width parameter (this was only set before via dragging the handle in edit mode). Improved drawing the handle. Fixed resizing when max width wasn't set.
 - 0 new objects for a total of 459:  
 
 --------------------------------------
