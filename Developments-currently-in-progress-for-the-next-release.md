@@ -22,6 +22,7 @@ CHANGELOG:
 Breaking changes:
 - swapped rightmost inlets for [polymetro] and [polymetro~] (they were in a different order than the arguments)
 - [rand.f]/[rand.f~]/[rand.i]/[rand.i~] - changed and simplified arguments to just take min/max values (also fixed issues/bugs in loading arguments in some of them).
+- [rand.seq] renamed to [rand.u], arguments and design also changed.
 
 Enhancements/fixes:
 - fixed [limit] input for float and symbol (by consequence fixing granulator abstractions like [grain.synth~]).
