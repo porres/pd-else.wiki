@@ -33,4 +33,5 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- nothing
+- new examples and updates for new objects ([rand.d], [histogram] and [tabgen]).
+- 20-Stochastic section revised
