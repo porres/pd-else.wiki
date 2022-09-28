@@ -1,7 +1,7 @@
 **3rd Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial), Revision-1:**
 ---------------------------
 
-Objects count: total of 459 (244 signal and 215 control objects)! 
+Objects count: total of 464 (244 signal and 220 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -22,13 +22,13 @@ CHANGELOG:
 Breaking changes:
 - swapped rightmost inlets for [polymetro] and [polymetro~] (they were in a different order than the arguments)
 - [rand.f]/[rand.f~]/[rand.i]/[rand.i~] - changed and simplified arguments to just take min/max values (also fixed issues/bugs in loading arguments in some of them).
-- [rand.seq] renamed to [rand.u], arguments and design also changed.
+- [rand.seq] removed, use now the new [rand.hist] object instead, which is quite similar (in a sense it's like the object has been renamed)
 
 Enhancements/fixes:
 - fixed [limit] input for float and symbol (by consequence fixing granulator abstractions like [grain.synth~]).
 - [stepnoise~] fixed loading frequency argument as a float (not an int).
 - [note]: We finally have a decent properties window!!! Fixed some issues with zooming. Fixed flags. Fixed saving parameters. Added outline parameter. Added width parameter (this was only set before via dragging the handle in edit mode). Improved drawing the handle. Fixed resizing when max width wasn't set. Added undo.
-- 4 new objects for a total of 463: [datetime], [rand.d], [histogram] and [tabgen].  
+- 6 new objects for a total of 464: [datetime], [rand.d], [rand.u], [rand.hist], [histogram] and [tabgen].  
 
 --------------------------------------
 
