@@ -23,6 +23,7 @@ Breaking changes:
 - swapped rightmost inlets for [polymetro] and [polymetro~] (they were in a different order than the arguments)
 - [rand.f]/[rand.f~]/[rand.i]/[rand.i~] - changed and simplified arguments to just take min/max values (also fixed issues/bugs in loading arguments in some of them).
 - [rand.seq] removed, use now the new [rand.hist] object instead, which is quite similar (in a sense it's like the object has been renamed)
+- [chance] removed index mode (use [rand.hist] instead).
 
 Enhancements/fixes:
 - [numbox~]: fixed zooming bugs.
