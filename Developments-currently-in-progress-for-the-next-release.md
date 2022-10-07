@@ -35,5 +35,5 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- new examples and updates for new objects ([rand.d], [histogram] and [tabgen]). Total number of examples is now 481!
+- new examples and updates for new objects: [rand.d], [rand.u], [rand.hist], [histogram] and [tabgen]. Total number of examples is now 481!
 - 20-Stochastic section revised
