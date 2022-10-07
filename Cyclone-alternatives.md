@@ -51,6 +51,7 @@ Alternatives:
 - grab => else/retrieve
 - gate => else/router
 - gate~ => else/xgate~
+- histo => else/histogram
 - index~ => else/ramp~
 - iter => else/iterate
 - join => else/merge
