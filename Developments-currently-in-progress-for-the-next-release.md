@@ -26,6 +26,7 @@ Breaking changes:
 - [chance] removed index mode (use [rand.hist] instead).
 
 Enhancements/fixes:
+- [button]: fixed drawing outlet when zoomed
 - [wrap2]/[fold]: fixed repeated output.
 - [swap2]: fixed left input.
 - [xmod~]: fixed '-pm' flag.
