@@ -26,7 +26,9 @@ Breaking changes:
 - [chance] removed index mode (use [rand.hist] instead).
 
 Enhancements/fixes:
-- [oscope~]: zooming issues.
+- [swap2]: fixed left input.
+- [xmod~]: fixed '-pm' flag.
+- [oscope~]: fixed zooming and resizing issues plus other minor details.
 - [numbox~]: fixed zooming bugs.
 - fixed [limit] input for float and symbol (by consequence fixing granulator abstractions like [grain.synth~]).
 - [stepnoise~] fixed loading frequency argument as a float (not an int).
