@@ -30,6 +30,7 @@ Enhancements/fixes:
 - [wrap2]/[fold]: fixed repeated output.
 - [swap2]: fixed left input.
 - [xmod~]: fixed '-pm' flag.
+- [canvas.file]: takes now anythings (this also fixes 'open' message to [play.file~])
 - [oscope~]: fixed zooming and resizing issues plus other minor details.
 - [numbox~]: fixed zooming bugs.
 - fixed [limit] input for float and symbol (by consequence fixing granulator abstractions like [grain.synth~]).
