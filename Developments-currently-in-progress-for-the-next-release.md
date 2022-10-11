@@ -1,4 +1,4 @@
-**4th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial), Revision-1:**
+**5th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial), Revision-1:**
 ---------------------------
 
 Objects count: total of 464 (244 signal and 220 control objects)! 
@@ -20,26 +20,15 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- swapped rightmost inlets for [polymetro] and [polymetro~] (they were in a different order than the arguments)
-- [rand.f]/[rand.f~]/[rand.i]/[rand.i~] - changed and simplified arguments to just take min/max values (also fixed issues/bugs in loading arguments in some of them).
-- [rand.seq] removed, use now the new [rand.hist] object instead, which is quite similar (in a sense it's like the object has been renamed)
-- [chance] removed index mode (use [rand.hist] instead).
+- nothing yet
 
 Enhancements/fixes:
-- [button]: fixed drawing outlet when zoomed
-- [wrap2]/[fold]: fixed repeated output.
-- [swap2]: fixed left input.
-- [xmod~]: fixed '-pm' flag.
-- [canvas.file]: takes now anythings (this also fixes 'open' message to [play.file~])
-- [oscope~]: fixed zooming and resizing issues plus other minor details.
-- [numbox~]: fixed zooming bugs.
-- fixed [limit] input for float and symbol (by consequence fixing granulator abstractions like [grain.synth~]).
-- [stepnoise~] fixed loading frequency argument as a float (not an int).
-- [note]: We finally have a decent properties window (thanks to Tim Schoen)!!! Fixed some issues with zooming. Fixed flags. Fixed saving parameters. Added outline parameter. Added width parameter (this was only set before via dragging the handle in edit mode). Improved drawing the handle. Fixed resizing when max width wasn't set. Added undo.
-- 6 new objects for a total of 464: [datetime], [rand.d], [rand.u], [rand.hist], [histogram] and [tabgen].  
+- [oscope~] added undo when resizing via handle, some cosmetic changes (like adding an outline)
+- [note]: added undo when resizing via handle
+
+- 0 new objects for a total of 464: .  
 
 --------------------------------------
 
 **TUTORIAL:**
-- new examples and updates for new objects: [rand.d], [rand.u], [rand.hist], [histogram] and [tabgen]. Total number of examples is now 481!
-- 20-Stochastic section revised
+- nothing yet
