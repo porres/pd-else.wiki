@@ -23,8 +23,7 @@ Breaking changes:
 - nothing yet
 
 Enhancements/fixes:
-- [oscope~] added undo when resizing via handle, fixed resizing via handle when zoomed, some cosmetic changes (like adding an outline)
-- [note]: added undo when resizing via handle
+- nothing.
 
 - 0 new objects for a total of 464: .  
 
