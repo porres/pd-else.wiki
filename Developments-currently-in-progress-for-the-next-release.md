@@ -23,7 +23,8 @@ Breaking changes:
 - Nothing yet
 
 Enhancements/fixes:
-- Fixed properties in [numbox~].
+- [numbox~] fixed loading properties window.
+- [oscope~] fixed resizing with handle.
 - 0 new objects for a total of 464: .  
 
 --------------------------------------
