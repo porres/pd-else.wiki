@@ -112,7 +112,7 @@ Alternatives:
 - togedge => else/status
 - tosymbol => else/any2symbol / else/unite
 - unjoin => else/unmerge
-- urn => else/rand.seq
+- urn => else/rand.u
 - uzi => else/loop
 - xbendin/sbendin2/xbendout/xbenout2 => else/bend.in / else/bend.out
 - xnotein/xnoteout => else/note.in / else/note.out
