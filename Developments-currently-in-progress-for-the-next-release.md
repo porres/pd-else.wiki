@@ -20,10 +20,10 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- nothing yet
+- Nothing yet
 
 Enhancements/fixes:
-- fixed properties in [numbox~].
+- Fixed properties in [numbox~].
 - 0 new objects for a total of 464: .  
 
 --------------------------------------
