@@ -29,4 +29,4 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- nothing yet
+- Nothing yet
