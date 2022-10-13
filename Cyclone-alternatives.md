@@ -123,4 +123,4 @@ Alternatives:
 
 GUI:
 - comment => else/note
-- scope~ => else/oscilloscope~
+- scope~ => else/oscope~
