@@ -23,8 +23,7 @@ Breaking changes:
 - nothing yet
 
 Enhancements/fixes:
-- nothing.
-
+- fixed properties in [numbox~].
 - 0 new objects for a total of 464: .  
 
 --------------------------------------
