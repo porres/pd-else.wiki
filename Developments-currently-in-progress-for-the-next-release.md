@@ -25,7 +25,7 @@ Breaking changes:
 Enhancements/fixes:
 - [numbox~] fixed loading properties window.
 - [oscope~] fixed resizing with handle.
-- [pic]/[pad]/[button] fixed zooming issues.
+- [pic]/[pad]/[button]/[keyboard] fixed zooming issues.
 - 0 new objects for a total of 464: .  
 
 --------------------------------------
