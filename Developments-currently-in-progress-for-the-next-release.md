@@ -20,12 +20,13 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- Nothing yet
+- [messbox] renamed 'size' message to 'dim', removed undocumented resizing handle (wasn't working well either)
 
 Enhancements/fixes:
 - [numbox~] fixed loading properties window.
 - [oscope~] fixed resizing with handle.
 - [pic]/[pad]/[button]/[keyboard] fixed zooming issues.
+- [messbox] added zoom.
 - 0 new objects for a total of 464: .  
 
 --------------------------------------
