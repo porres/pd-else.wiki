@@ -25,7 +25,7 @@ Breaking changes:
 Enhancements/fixes:
 - [numbox~] fixed loading properties window.
 - [oscope~] fixed resizing with handle.
-- [pic] fixed tcl/tk error when opening patch in a zoomed window.
+- [pic]/[pad]/[button] fixed zooming issues.
 - 0 new objects for a total of 464: .  
 
 --------------------------------------
