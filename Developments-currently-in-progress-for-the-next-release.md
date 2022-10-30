@@ -27,6 +27,7 @@ Enhancements/fixes:
 - [oscope~] fixed resizing with handle.
 - [pic]/[pad]/[button]/[keyboard] fixed zooming issues.
 - [messbox]/[bicoeff] added zoom.
+- [tabgen] removed stupid cyclone dependency.
 - 0 new objects for a total of 464: .  
 
 --------------------------------------
