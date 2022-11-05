@@ -20,6 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [oscope~]: removed 'drawstyle' mode
 - [messbox] renamed 'size' message to 'dim', removed undocumented resizing handle (wasn't working well either)
 
 Enhancements/fixes:
