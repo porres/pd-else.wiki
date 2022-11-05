@@ -1,7 +1,7 @@
 **5th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial), Revision-1:**
 ---------------------------
 
-Objects count: total of 464 (244 signal and 220 control objects)! 
+Objects count: total of 465 (245 signal and 220 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.52-1 or above!
 
@@ -29,7 +29,7 @@ Enhancements/fixes:
 - [pic]/[pad]/[button]/[keyboard] fixed zooming issues.
 - [messbox]/[bicoeff] added zoom.
 - [tabgen] removed stupid cyclone dependency.
-- 0 new objects for a total of 464: .  
+- 1 new objects for a total of 465: [gendyn~].  
 
 --------------------------------------
 
