@@ -1,9 +1,9 @@
-**5th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial), Revision-1:**
+**5th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
 Objects count: total of 466 (245 signal and 221 control objects)! 
 
-This library/tutorial pack version needs at least Pd version 0.52-1 or above!
+This library/tutorial pack version needs at least Pd version 0.53-0 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-rc5/README.md for more details and an object list (separated into categories)! The readme is also available as a PDF in the download. You can also download ELSE directly via Pd (in Help => Find Externals).
 
