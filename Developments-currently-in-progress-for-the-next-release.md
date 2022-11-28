@@ -37,4 +37,4 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- Nothing yet
+- new examples for newly added objects and a rewritten section with more interpolation modes from tabreader/tabreader~
