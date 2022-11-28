@@ -31,6 +31,7 @@ Enhancements/fixes:
 - [pic]/[pad]/[button]/[keyboard] fixed zooming issues.
 - [messbox]/[bicoeff] added zoom.
 - [tabgen] removed stupid cyclone dependency.
+- [wavetable~] new interpolation modes.
 - 3 new objects for a total of 466: [tabreader], [tabreader~] and [gendyn~].  
 
 --------------------------------------
