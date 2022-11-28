@@ -26,6 +26,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [numbox~] fixed loading properties window.
+- [rand.i]/[rand.i~] fixed range for negative values.
 - [oscope~] fixed resizing with handle.
 - [pic]/[pad]/[button]/[keyboard] fixed zooming issues.
 - [messbox]/[bicoeff] added zoom.
