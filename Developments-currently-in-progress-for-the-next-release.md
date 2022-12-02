@@ -27,7 +27,7 @@ Breaking changes:
 Enhancements/fixes:
 - [numbox~] fixed loading properties window.
 - [rand.i]/[rand.i~] fixed range for negative values.
-- [rand.hist] fixed list input when not in unrepeated mode.
+- [rand.hist] fixed list input when not in unrepeated mode and clear message.
 - [oscope~] fixed resizing with handle.
 - [pic]/[pad]/[button]/[keyboard] fixed zooming issues.
 - [messbox]/[bicoeff] added zoom.
