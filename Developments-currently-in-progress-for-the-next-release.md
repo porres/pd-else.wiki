@@ -40,3 +40,4 @@ Enhancements/fixes:
 **TUTORIAL:**
 - new examples for newly added objects and a rewritten section with more interpolation modes from tabreader/tabreader~
 - new chapter (21) on "Basic-Signal-Analysis"
+- new chapter (38) for "stochastic synthesis"
