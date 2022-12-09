@@ -42,4 +42,5 @@ Enhancements/fixes:
 **TUTORIAL:**
 - new examples for newly added objects and a rewritten section with more interpolation modes from tabreader/tabreader~
 - new chapter (21) on "Basic-Signal-Analysis"
-- new chapter (38) for "stochastic synthesis"
+- new chapter (38) for "stochastic synthesis" (this one is basically nothing now but the plan is to improve it with a patch implementation of gendyn~ not to mention add other chapters in this part of "advanced synthesis")
+- Total number of examples is now 491
