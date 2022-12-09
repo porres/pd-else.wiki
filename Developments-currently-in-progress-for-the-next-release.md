@@ -26,13 +26,15 @@ Breaking changes:
 
 Enhancements/fixes:
 - [numbox~] fixed loading properties window.
-- [rand.i]/[rand.i~] fixed range for negative values.
-- [rand.hist] fixed list input when not in unrepeated mode and clear message.
+- [keyboard] fixed display in GOP.
 - [oscope~] fixed resizing with handle.
 - [pic]/[pad]/[button]/[keyboard] fixed zooming issues.
 - [messbox]/[bicoeff] added zoom.
+- [rand.i]/[rand.i~] fixed range for negative values.
+- [rand.hist] fixed list input when not in unrepeated mode and clear message.
 - [tabgen] removed stupid cyclone dependency.
 - [wavetable~] new interpolation modes.
+- [scala] fix loading certain files.
 - 3 new objects for a total of 466: [tabreader], [tabreader~] and [gendyn~].  
 
 --------------------------------------
