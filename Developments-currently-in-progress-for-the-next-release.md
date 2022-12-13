@@ -25,6 +25,7 @@ Breaking changes:
 - [messbox] renamed 'size' message to 'dim', removed undocumented resizing handle (wasn't working well either)
 - [table~] object removed, use [tabreader~] instead which is basically the same thing.
 - [tabplayer~]/[wavetable~] changed default interpolator to spline.
+- [del~] changed interpolation mode to 'spline'.
 
 Enhancements/fixes:
 - [numbox~] fixed loading properties window.
