@@ -24,7 +24,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [eqdiv] fixed loading arguments.
-- 1 new objects for a total of 466: [sclae2freq].  
+- 1 new objects for a total of 467: [sclae2freq].  
 
 --------------------------------------
 
