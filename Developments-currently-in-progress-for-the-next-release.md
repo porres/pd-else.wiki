@@ -1,7 +1,7 @@
-**5th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
+**6th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 466 (245 signal and 221 control objects)! 
+Objects count: total of 467 (245 signal and 222 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.53-1 or above!
 
@@ -20,30 +20,13 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- newly included [rand.d] renamed to [rand.dist]
-- [oscope~]: removed 'drawstyle' mode.
-- [messbox] renamed 'size' message to 'dim', removed undocumented resizing handle (wasn't working well either)
-- [table~] object removed, use [tabreader~] instead which is basically the same thing.
-- [tabplayer~]/[wavetable~]/[del~]/[ffdelay~]/[fbdelay~]/[shaper~] changed default interpolator to spline.
+- nothing yet.
 
 Enhancements/fixes:
-- [numbox~] fixed loading properties window.
-- [keyboard] fixed display in GOP.
-- [oscope~] fixed resizing with handle.
-- [pic]/[pad]/[button]/[keyboard] fixed zooming issues.
-- [messbox]/[bicoeff] added zoom.
-- [rand.i]/[rand.i~] fixed range for negative values.
-- [rand.hist] fixed list input when not in unrepeated mode and clear message.
-- [tabgen] removed stupid cyclone dependency & allow commands as args.
-- [wavetable~] new interpolation modes.
-- [scala] fix loading certain files.
-- [spread] now takes lists, which allows 'keyboard split'.
-- 3 new objects for a total of 466: [tabreader], [tabreader~] and [gendyn~].  
+- [eqdiv] fixed loading arguments.
+- 1 new objects for a total of 466: [sclae2freq].  
 
 --------------------------------------
 
 **TUTORIAL:**
-- new examples for newly added objects and a rewritten section with more interpolation modes from tabreader/tabreader~
-- new chapter (21) on "Basic-Signal-Analysis"
-- new chapter (38) for "stochastic synthesis" (this one is basically nothing now but the plan is to improve it with a patch implementation of gendyn~ not to mention add other chapters in this part of "advanced synthesis")
-- Total number of examples is now 492
+- nothing yet.
