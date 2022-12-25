@@ -20,7 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- nothing yet.
+- [scales] - removed 3rd outlet.
 
 Enhancements/fixes:
 - [eqdiv] fixed loading arguments.
