@@ -20,7 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [scales] - removed 3rd outlet.
+- [scales] - removed 3rd outlet (no more 'cents' output), 2nd outlet also removed (a new message changes the mode to output midi pitches instead).
 
 Enhancements/fixes:
 - [eqdiv] fixed loading arguments.
