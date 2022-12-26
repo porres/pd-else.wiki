@@ -24,6 +24,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [eqdiv] fixed loading arguments.
+- [resonbank~]: added 'decayall'/'ampall' messages/flags.
 - 1 new objects for a total of 467: [sclae2freq].  
 
 --------------------------------------
