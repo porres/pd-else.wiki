@@ -1,7 +1,7 @@
 **6th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 472 (245 signal and 227 control objects)! 
+Objects count: total of 474 (245 signal and 229 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.53-1 or above!
 
@@ -27,7 +27,7 @@ Enhancements/fixes:
 - [pipe2] fixed time management.
 - [eqdiv] fixed loading arguments.
 - [resonbank~]: added 'decayall'/'ampall' messages/flags.
-- 6 new objects for a total of 472: [sclae2freq], [osc.route], [osc.parse], [osc.format], [osc.send] and [osc.receive].  
+- 6 new objects for a total of 472: [sclae2freq], [osc.route], [osc.parse], [osc.format], [osc.send], [osc.receive], [pdlua] and [pdluax].  
 
 --------------------------------------
 
