@@ -21,8 +21,10 @@ CHANGELOG:
 
 Breaking changes:
 - [scales] - removed 3rd outlet (no more 'cents' output), 2nd outlet also removed (a new message changes the mode to output midi pitches instead).
+- [pipe2], this is now a compiled object and you there's no more 'clear'/'flush' messages.
 
 Enhancements/fixes:
+- [pipe2] fixed time management.
 - [eqdiv] fixed loading arguments.
 - [resonbank~]: added 'decayall'/'ampall' messages/flags.
 - 6 new objects for a total of 472: [sclae2freq], [osc.route], [osc.parse], [osc.format], [osc.send] and [osc.receive].  
