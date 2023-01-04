@@ -24,10 +24,10 @@ Breaking changes:
 - [pipe2], this is now a compiled object and you there's no more 'clear'/'flush' messages.
 
 Enhancements/fixes:
-- [pipe2] fixed time management.
+- [pipe2] fixed time management bug.
 - [eqdiv] fixed loading arguments.
 - [resonbank~]: added 'decayall'/'ampall' messages/flags.
-- 6 new objects for a total of 472: [sclae2freq], [osc.route], [osc.parse], [osc.format], [osc.send], [osc.receive], [pdlua] and [pdluax].  
+- 8 new objects for a total of 472: [sclae2freq], [osc.route], [osc.parse], [osc.format], [osc.send], [osc.receive], [pdlua] and [pdluax].  
 
 --------------------------------------
 
