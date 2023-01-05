@@ -27,7 +27,7 @@ Enhancements/fixes:
 - [pipe2] fixed time management bug.
 - [eqdiv] fixed loading arguments.
 - [resonbank~]: added 'decayall'/'ampall' messages/flags.
-- 8 new objects for a total of 472: [sclae2freq], [osc.route], [osc.parse], [osc.format], [osc.send], [osc.receive], [pdlua] and [pdluax].  
+- 8 new objects for a total of 474: [sclae2freq], [osc.route], [osc.parse], [osc.format], [osc.send], [osc.receive], [pdlua] and [pdluax].  
 
 --------------------------------------
 
