@@ -33,4 +33,4 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- updated OSC section.
+- Updated OSC section, total number of examples is now 494.
