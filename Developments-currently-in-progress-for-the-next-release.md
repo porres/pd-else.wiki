@@ -1,4 +1,4 @@
-**6th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
+**7th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
 Objects count: total of 473 (245 signal and 228 control objects)! 
@@ -20,17 +20,13 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [scales] - removed 3rd outlet (no more 'cents' output), 2nd outlet also removed (a new message changes the mode to output midi pitches instead).
-- [pipe2], this is now a compiled object and you there's no more 'clear'/'flush' messages.
-- deleted [gui] object (never liked it and it was a request by someone who's not really using it)
+- 
 
 Enhancements/fixes:
-- [pipe2] fixed time management bug.
-- [eqdiv] fixed loading arguments.
-- [resonbank~]: added 'decayall'/'ampall' messages/flags.
-- 8 new objects for a total of 473: [sclae2freq], [osc.route], [osc.parse], [osc.format], [osc.send], [osc.receive], [pdlua] and [pdluax] (these aren't really part of ELSE but were included [version 0.11.1]).  
+- 
+- 0 new objects for a total of 473: 
 
 --------------------------------------
 
 **TUTORIAL:**
-- Updated OSC section, total number of examples is now 494.
+- 
