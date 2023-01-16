@@ -24,6 +24,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - fixed output range for rand.i / rand.i~
+- fixed linear interpolation in [wavetable~]
 - 0 new objects for a total of 473: 
 
 --------------------------------------
