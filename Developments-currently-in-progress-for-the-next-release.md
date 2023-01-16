@@ -23,7 +23,7 @@ Breaking changes:
 - x
 
 Enhancements/fixes:
-- x
+- fixed output range for rand.i / rand.i~
 - 0 new objects for a total of 473: 
 
 --------------------------------------
