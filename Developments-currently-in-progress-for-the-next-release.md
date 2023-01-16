@@ -20,13 +20,13 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- 
+- x
 
 Enhancements/fixes:
-- 
+- x
 - 0 new objects for a total of 473: 
 
 --------------------------------------
 
 **TUTORIAL:**
-- 
+- x
