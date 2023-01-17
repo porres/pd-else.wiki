@@ -26,6 +26,7 @@ Enhancements/fixes:
 - fixed output range for rand.i / rand.i~
 - fixed linear interpolation in [wavetable~]
 - [pdlua] updated to version 0.11.3
+- [wavetable~] added size/offset messages so you can select portions of a wavetable
 - 0 new objects for a total of 473: 
 
 --------------------------------------
