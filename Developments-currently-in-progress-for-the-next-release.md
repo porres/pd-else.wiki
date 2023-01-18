@@ -1,7 +1,7 @@
 **7th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 473 (245 signal and 228 control objects)! 
+Objects count: total of 474 (246 signal and 228 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.53-1 or above!
 
@@ -27,9 +27,9 @@ Enhancements/fixes:
 - fixed linear interpolation in [wavetable~]
 - [pdlua] updated to version 0.11.3
 - [wavetable~] added size/offset messages so you can select portions of a wavetable
-- 0 new objects for a total of 473: 
+- 1 new object for a total of 474: [nchs~]
 
 --------------------------------------
 
 **TUTORIAL:**
-- x
+- new examples and sections for multichannel support and externals.
