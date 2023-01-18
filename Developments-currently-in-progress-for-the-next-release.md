@@ -27,6 +27,7 @@ Enhancements/fixes:
 - fixed linear interpolation in [wavetable~]
 - [pdlua] updated to version 0.11.3
 - [wavetable~] added size/offset messages so you can select portions of a wavetable
+- [out~]/[out4~]/[out8~] abstractions are now multichannel aware.
 - 1 new object for a total of 474: [nchs~]
 
 --------------------------------------
