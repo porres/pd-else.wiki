@@ -20,7 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- x
+- [canvas.name] the '-w' flag has been removed as it is now the default and only output (the old default one was only useful for [else/gui] which got removed in the last version). 
 
 Enhancements/fixes:
 - fixed output range for rand.i / rand.i~
