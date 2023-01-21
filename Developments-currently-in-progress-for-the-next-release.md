@@ -1,7 +1,7 @@
 **7th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 474 (246 signal and 228 control objects)! 
+Objects count: total of 473 (246 signal and 227 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.53-1 or above!
 
@@ -20,7 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [canvas.name] the '-w' flag has been removed as it is now the default and only output (the old default one was only useful for [else/gui] which got removed in the last version). 
+- [canvas.name] deleted (it was mostly useful with the [gui] object that got deleted in rc6).
 
 Enhancements/fixes:
 - fixed output range for rand.i / rand.i~
@@ -29,7 +29,7 @@ Enhancements/fixes:
 - [canvas.active] a new -name now reports window name.
 - [wavetable~] added size/offset messages so you can select portions of a wavetable
 - [out~]/[out4~]/[out8~] abstractions are now multichannel aware.
-- 1 new object for a total of 474: [nchs~]
+- 1 new object for a total of 473: [nchs~]
 
 --------------------------------------
 
