@@ -27,7 +27,7 @@ Enhancements/fixes:
 - fixed linear interpolation in [wavetable~]
 - [pdlua] updated to version 0.11.3
 - [canvas.active] a new -name now reports window name.
-- [wavetable~] added size/offset messages so you can select portions of a wavetable
+- [wavetable~] added size/offset messages so you can select portions of a wavetable ([bl.wavetable~] by extension).
 - [out~]/[out4~]/[out8~] abstractions are now multichannel aware.
 - 1 new object for a total of 473: [nchs~]
 
