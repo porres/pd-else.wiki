@@ -30,7 +30,7 @@ Enhancements/fixes:
 - [canvas.active] a new -name now reports window name.
 - [wavetable~] added size/offset messages so you can select portions of a wavetable ([bl.wavetable~] by extension).
 - [out~]/[out4~]/[out8~] abstractions are now multichannel aware.
-- 1 new object for a total of 473: [nchs~]
+- 3 new objects for a total of 475: [nchs~], [keycode] and [keymap].
 
 --------------------------------------
 
