@@ -20,6 +20,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [adsr~] default values now are 10 10 1 10, default is now 'log', and log message flag now removed for a new 'lin' method. Float input is now in the MIDI velocity range.
 - [canvas.name] deleted (it was mostly useful with the [gui] object that got deleted in rc6).
 
 Enhancements/fixes:
