@@ -36,4 +36,5 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- new examples and sections for multichannel support and externals.
+- new examples and sections for multichannel support and externals. 
+- New subsection on 'CV' in chapter 18
