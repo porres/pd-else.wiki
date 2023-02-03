@@ -1,7 +1,7 @@
 **7th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 475 (246 signal and 229 control objects)! 
+Objects count: total of 474 (245 signal and 229 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.53-1 or above!
 
@@ -30,11 +30,14 @@ Enhancements/fixes:
 - [midi.learn] added 'teach' message
 - [canvas.active] a new -name now reports window name.
 - [wavetable~] added size/offset messages so you can select portions of a wavetable ([bl.wavetable~] by extension).
-- [out~]/[out4~]/[out8~] abstractions are now multichannel aware.
-- 3 new objects for a total of 475: [nchs~], [keycode] and [keymap].
+- 2 new objects for a total of 474: [keycode] and [keymap].
 
 --------------------------------------
 
 **TUTORIAL:**
-- new examples and sections for multichannel support and externals. 
+- new examples for multichannel support and Pd 0.54 features (not yet released, I know). 
 - New subsection on 'CV' in chapter 18
+
+--------------------------------------
+
+- [out~]/[out4~]/[out8~] abstractions are now multichannel aware.
