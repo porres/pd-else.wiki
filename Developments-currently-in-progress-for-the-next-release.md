@@ -29,7 +29,7 @@ Enhancements/fixes:
 - [midi.learn] added 'teach' message
 - [canvas.active] a new -name now reports window name.
 - [(bl.)wavetable~], fixed linear interpolation / added size/offset messages so you can select portions of a wavetable.
-- added midi frequency input and soft sync to: [sine~], [cosine~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [blip~], [blosc~], [wavetable~] and [bl.wavetable~].
+- added midi frequency input and soft sync to: [sine~], [cosine~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [blip~], [bl.osc~], [wavetable~] and [bl.wavetable~].
 - added only midi frequency input to [bl.imp~] and [bl.imp2~].
 - 2 new objects for a total of 474: [keycode] and [keymap].
 
