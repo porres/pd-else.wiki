@@ -1,7 +1,7 @@
 **7th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 475 (246 signal and 229 control objects)! 
+Objects count: total of 474 (245 signal and 229 control objects)! 
 
 This library/tutorial pack version needs at least Pd version 0.53-1 or above!
 
@@ -32,7 +32,7 @@ Enhancements/fixes:
 - added midi frequency input and soft sync to: [pimp~], [sine~], [cosine~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [blip~], [bl.osc~], [wavetable~] and [bl.wavetable~].
 - added only midi frequency input to [bl.imp~] and [bl.imp2~].
 - [else] 2nd outlet now tells us the Pd or Pd-fork version
-- 3 new objects for a total of 475: [dsp~], [keycode] and [keymap].
+- 2 new objects for a total of 474: [keycode] and [keymap].
 
 --------------------------------------
 
