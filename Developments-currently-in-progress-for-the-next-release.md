@@ -31,7 +31,8 @@ Enhancements/fixes:
 - [(bl.)wavetable~], fixed linear interpolation / added size/offset messages so you can select portions of a wavetable.
 - added midi frequency input and soft sync to: [pimp~], [sine~], [cosine~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [blip~], [bl.osc~], [wavetable~] and [bl.wavetable~].
 - added only midi frequency input to [bl.imp~] and [bl.imp2~].
-- [else] 2nd and 3rf outlet that tells us the Pd and Pd-fork version
+- [else] 2nd and 3rd outlet that tells us the Pd and Pd-fork version
+- [note2pitch] fixed symbol input for negative octaves
 - 2 new objects for a total of 474: [keycode] and [keymap].
 
 --------------------------------------
