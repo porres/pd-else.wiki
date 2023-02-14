@@ -25,13 +25,13 @@ Breaking changes:
 
 Enhancements/fixes:
 - fixed output range for rand.i / rand.i~
-- [pdlua] updated to version 0.11.3
+- [pdlua] updated to version 0.11.5
 - [midi.learn] added 'teach' message
 - [canvas.active] a new -name now reports window name.
 - [(bl.)wavetable~], fixed linear interpolation / added size/offset messages so you can select portions of a wavetable.
 - added midi frequency input and soft sync to: [pimp~], [sine~], [cosine~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [blip~], [bl.osc~], [wavetable~] and [bl.wavetable~].
 - added only midi frequency input to [bl.imp~] and [bl.imp2~].
-- [else] 2nd outlet now tells us the Pd or Pd-fork version
+- [else] 2nd and 3rf outlet that tells us the Pd and Pd-fork version
 - 2 new objects for a total of 474: [keycode] and [keymap].
 
 --------------------------------------
@@ -42,4 +42,4 @@ Enhancements/fixes:
 
 --------------------------------------
 
-- [out~]/[out4~]/[out8~] abstractions are now multichannel aware.
+- [out~]/[out4~]/[out8~] abstractions are now multichannel aware / not yet 
