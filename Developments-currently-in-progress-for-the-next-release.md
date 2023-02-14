@@ -38,9 +38,9 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- updates for new else stuff like soft sync in oscillators, also new pd 0.54 stuff like multichannel and other goodies features (not yet released, I know). 
+- updates for new else stuff like soft sync in oscillators, also new pd 0.54 stuff not yet released (I know), like [send~] being able to deal with block size of 1! 
 - New subsection on 'CV' in chapter 18
 
 --------------------------------------
 
-- [out~]/[out4~]/[out8~] abstractions are now multichannel aware / not yet 
+- [out~]/[out4~]/[out8~] abstractions are now multichannel aware (not yet)
