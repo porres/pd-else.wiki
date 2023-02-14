@@ -38,7 +38,7 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- new examples for multichannel support and Pd 0.54 features (not yet released, I know). 
+- updates for new else stuff like soft sync in oscillators, also new pd 0.54 stuff like multichannel and other goodies features (not yet released, I know). 
 - New subsection on 'CV' in chapter 18
 
 --------------------------------------
