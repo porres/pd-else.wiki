@@ -21,6 +21,7 @@ CHANGELOG:
 
 Breaking changes:
 - [adsr~]/[asr~] default values now are 10 10 1 10 for [adsr~] and '10 10' for [asr~], default is now 'log', and log message flag now removed for a new 'lin' method. Float input is now in the MIDI velocity range.
+- Removed [pdlua]/[pdluax], I couldn't do anything good with it or change its design, ideally I could include a new lua scripting object with a similar design than ofelia's 
 - [canvas.name] deleted (it was mostly useful with the [gui] object that got deleted in rc6).
 
 Enhancements/fixes:
@@ -33,7 +34,7 @@ Enhancements/fixes:
 - added only midi frequency input to [bl.imp~] and [bl.imp2~].
 - [else] 2nd and 3rd outlet that tells us the Pd and Pd-fork version
 - [note2pitch] fixed symbol input for negative octaves
-- 2 new objects for a total of 474: [keycode] and [keymap].
+- 4 new objects for a total of 474: [beat~], [plaits~], [keycode] and [keymap].
 
 --------------------------------------
 
