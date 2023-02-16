@@ -26,7 +26,6 @@ Breaking changes:
 
 Enhancements/fixes:
 - fixed output range for rand.i / rand.i~
-- [pdlua] updated to version 0.11.5
 - [midi.learn] added 'teach' message
 - [canvas.active] a new -name now reports window name.
 - [(bl.)wavetable~], fixed linear interpolation / added size/offset messages so you can select portions of a wavetable.
