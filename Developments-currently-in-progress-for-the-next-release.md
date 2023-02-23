@@ -40,7 +40,7 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- updates for new else stuff like soft sync in oscillators, also new pd 0.54 stuff not yet released (I know), like [send~] being able to deal with block size of 1! 
+- Updates for new else stuff like soft sync in oscillators, exponential FM using built in midi pitch in oscillators. Also, new pd 0.54 stuff not yet released (I know), like [send~] being able to deal with block size of 1! 
 - New subsection on 'CV' in chapter 18
 
 --------------------------------------
