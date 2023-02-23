@@ -34,6 +34,7 @@ Enhancements/fixes:
 - [else] 2nd and 3rd outlet that tells us the Pd and Pd-fork version
 - [note2pitch] fixed symbol input for negative octaves
 - [tabplayer~] fixed bang output
+- [mtx.ctl] fixed many thingies like arguments management and resizing
 - 4 new objects for a total of 474: [beat~], [plaits~], [keycode] and [keymap].
 
 --------------------------------------
