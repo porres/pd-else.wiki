@@ -3,7 +3,7 @@
 
 Objects count: total of 474 (247 signal and 227 control objects)! 
 
-This library/tutorial pack version needs at least Pd version 0.53-1 or above!
+This library/tutorial pack version needs at least Pd version 0.53-2 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-rc6/README.md for more details and an object list (separated into categories)! The readme is also available as a PDF in the download. You can also download ELSE directly via Pd (in Help => Find Externals).
 
@@ -35,6 +35,7 @@ Enhancements/fixes:
 - [note2pitch] fixed symbol input for negative octaves
 - [tabplayer~] fixed bang output
 - [mtx.ctl] fixed many thingies like arguments management and resizing
+- [numbox~] fixed bugs in handling calling properties windows and setting it via it
 - 4 new objects for a total of 474: [beat~], [plaits~], [keycode] and [keymap].
 
 --------------------------------------
