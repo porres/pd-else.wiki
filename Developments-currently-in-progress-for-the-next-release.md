@@ -29,8 +29,7 @@ Enhancements/fixes:
 - [midi.learn] added 'teach' message
 - [canvas.active] a new -name now reports window name.
 - [(bl.)wavetable~], fixed linear interpolation / added size/offset messages so you can select portions of a wavetable.
-- added midi frequency input and soft sync to: [pimp~], [sine~], [cosine~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [blip~], [bl.osc~], [wavetable~] and [bl.wavetable~].
-- added only midi frequency input to [bl.imp~] and [bl.imp2~].
+- added midi frequency input and soft sync to: [pimp~], [sine~], [cosine~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [blip~], [bl.osc~], [wavetable~] and [bl.wavetable~] - added only midi frequency input to [bl.imp~] and [bl.imp2~].
 - [else] 2nd and 3rd outlet that tells us the Pd and Pd-fork version
 - [note2pitch] fixed symbol input for negative octaves
 - [tabplayer~] fixed bang output
@@ -41,9 +40,9 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- Updates for new else stuff like soft sync in oscillators, exponential FM using built in midi pitch in oscillators. Also, new pd 0.54 stuff not yet released (I know), like [send~] being able to deal with block size of 1! 
+- Updates for new else stuff like soft sync in oscillators, exponential FM using built in midi pitch in oscillators, an example for the [beat~] object. Also, new pd 0.54 stuff not yet released (I know), like [send~] being able to deal with block size of 1! 
 - New subsection on 'CV' in chapter 18
-- Total number of examples is now 497
+- Total number of examples is now 498
 
 --------------------------------------
 
