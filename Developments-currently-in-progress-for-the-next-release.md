@@ -43,6 +43,7 @@ Enhancements/fixes:
 **TUTORIAL:**
 - Updates for new else stuff like soft sync in oscillators, exponential FM using built in midi pitch in oscillators. Also, new pd 0.54 stuff not yet released (I know), like [send~] being able to deal with block size of 1! 
 - New subsection on 'CV' in chapter 18
+- Total number of examples is now 497
 
 --------------------------------------
 
