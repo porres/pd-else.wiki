@@ -35,6 +35,7 @@ Enhancements/fixes:
 - [tabplayer~] fixed bang output
 - [mtx.ctl] fixed many thingies like arguments management and resizing
 - [numbox~] fixed bugs in handling settings via properties windows.
+- [detect~] bpm output.
 - 4 new objects for a total of 474: [beat~], [plaits~], [keycode] and [keymap].
 
 --------------------------------------
