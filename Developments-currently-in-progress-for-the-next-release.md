@@ -36,7 +36,7 @@ Enhancements/fixes:
 - [mtx.ctl] fixed many thingies like arguments management and resizing
 - [numbox~] fixed bugs in handling settings via properties windows.
 - [detect~] fixed bpm output.
-- [bicoeff] fixed initialization and dim message, allow saving changes and more improvements under the hood.
+- [bicoeff] fixed initialization and dim message/args; allow saving changes; plus more improvements under the hood.
 - 4 new objects for a total of 474: [beat~], [plaits~], [keycode] and [keymap].
 
 --------------------------------------
