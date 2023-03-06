@@ -27,6 +27,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [button]: added toggle/bang mode, bang/float/set messages.
+- [note]: fixed setting receive name from properties.
 - 1 new object for a total of 476: [var].
 
 --------------------------------------
