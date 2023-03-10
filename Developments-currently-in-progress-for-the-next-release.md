@@ -28,6 +28,7 @@ Breaking changes:
 Enhancements/fixes:
 - [button]: added toggle/bang mode, bang/float/set messages.
 - [note]: fixed setting receive name from properties.
+- [else]: now loads a browser tcl/tk plugin for browsing ELSE's object and adding them to your patch when right clicking anywhere on a patch. Also added a 'dir' message. Fixed the warning to say that the Live-Electronics-Tutorial is part of the downloaded package. 
 - 1 new object for a total of 476: [var].
 
 --------------------------------------
