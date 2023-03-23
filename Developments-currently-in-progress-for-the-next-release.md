@@ -31,13 +31,13 @@ Enhancements/fixes:
 - [else]: now loads a browser tcl/tk plugin for browsing ELSE's object and adding them to your patch when right clicking anywhere on a patch. Also added a 'dir' message. Fixed the warning to say that the Live-Electronics-Tutorial is part of the downloaded package. The object was also simplified to not print info all the time and the argument was removed.
 - [plaits~] fixed paraneter's out of range issues
 - [graph~]/[spectrograph~] do not allow mouse clicks on arrays no more...
-- 1 new object for a total of 476: [var].
+- 2 new objects for a total of 477: [var] and [clouds~].
 
 --------------------------------------
 
 **TUTORIAL:**
-- 
-- Total number of examples is now 498
+- new example to promote [clouds~]
+- Total number of examples is now 499
 
 --------------------------------------
 
