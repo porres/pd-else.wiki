@@ -26,12 +26,13 @@ Breaking changes:
 - [canvas.name] no more '-w' flag as it is now the default and only option.
 
 Enhancements/fixes:
+- [numbox] implemented a new double click feature that sets to the 'init' value.
 - [button]: added toggle/bang mode, bang/float/set messages.
 - [note]: fixed setting receive name from properties.
 - [else]: now loads a browser tcl/tk plugin for browsing ELSE's object and adding them to your patch when right clicking anywhere on a patch. Also added a 'dir' message. Fixed the warning to say that the Live-Electronics-Tutorial is part of the downloaded package. The object was also simplified to not print info all the time and the argument was removed.
-- [plaits~] fixed paraneter's out of range issues
+- [plaits~] fixed parameter's out of range issues
 - [graph~]/[spectrograph~] do not allow mouse clicks on arrays no more...
-- 2 new objects for a total of 477: [var] and [clouds~].
+- 3 new objects for a total of 478: [pot] (yay, finally a knob), [var] and [clouds~].
 
 --------------------------------------
 
