@@ -27,7 +27,7 @@ Breaking changes:
 - [numbox~] 'set' method renamed to 'init', input values are now clipped to min/max range
 
 Enhancements/fixes:
-- [fbdelay~] ... 
+- [fbdelay~] fixed regression bug from rc5 where this was blowing up
 - [numbox] implemented a new double click feature that sets to the 'init' value.
 - [button]: added toggle/bang mode, bang/float/set messages.
 - [note]: fixed setting receive name from properties.
