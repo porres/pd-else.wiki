@@ -27,8 +27,9 @@ Breaking changes:
 - [numbox~] 'set' method renamed to 'init', input values are now clipped to min/max range
 
 Enhancements/fixes:
+- [else]: now loads a browser tcl/tk plugin for browsing ELSE's object and adding them to your patch when right clicking anywhere on a patch. Fixed the warning to say that the Live-Electronics-Tutorial is part of the downloaded package. The object was also simplified to not print info all the time and the argument was removed.
+- [dir] open message without a symbol opens the directory where the binary resides
 - [fbdelay~] fixed regression bug from rc5 where this was blowing up
-- [else]: now loads a browser tcl/tk plugin for browsing ELSE's object and adding them to your patch when right clicking anywhere on a patch. Also added a 'dir' message. Fixed the warning to say that the Live-Electronics-Tutorial is part of the downloaded package. The object was also simplified to not print info all the time and the argument was removed.
 - [openfile] now opens files from search paths, not only in the patch's directory
 - [numbox~] implemented a new double click feature that sets to the 'init' value.
 - [button]: added toggle/bang mode, bang/float/set messages.
