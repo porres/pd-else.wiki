@@ -28,7 +28,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [fbdelay~] fixed regression bug from rc5 where this was blowing up
-- [numbox] implemented a new double click feature that sets to the 'init' value.
+- [numbox~] implemented a new double click feature that sets to the 'init' value.
 - [button]: added toggle/bang mode, bang/float/set messages.
 - [note]: fixed setting receive name from properties.
 - [else]: now loads a browser tcl/tk plugin for browsing ELSE's object and adding them to your patch when right clicking anywhere on a patch. Also added a 'dir' message. Fixed the warning to say that the Live-Electronics-Tutorial is part of the downloaded package. The object was also simplified to not print info all the time and the argument was removed.
