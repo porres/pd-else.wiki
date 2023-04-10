@@ -28,6 +28,8 @@ Breaking changes:
 
 Enhancements/fixes:
 - [fbdelay~] fixed regression bug from rc5 where this was blowing up
+
+- [oenfile] now opens files from search paths, not only in the patch's directory
 - [numbox~] implemented a new double click feature that sets to the 'init' value.
 - [button]: added toggle/bang mode, bang/float/set messages.
 - [note]: fixed setting receive name from properties.
