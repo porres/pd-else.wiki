@@ -33,12 +33,11 @@ Enhancements/fixes:
 - [openfile] now opens files from search paths, not only in the patch's directory
 - [numbox~] implemented a new double click feature that sets to the 'init' value.
 - [button]: added toggle/bang mode, bang/float/set messages.
-- [note]: fixed setting receive name from properties.
+- [note]: fixed setting receive name from properties and loading receive flag.
 - [plaits~] fixed parameter's out of range issues
 - [graph~]/[spectrograph~] do not allow mouse clicks on arrays no more...
 - [sfont~] fixed compilation for linux manjaro.
 - [keyboard] fixed zooming issues.
-- [note] fixed loading receive flag.
 - 3 new objects for a total of 478: [knob] (yay, finally a knob), [var] and [clouds~].
 
 --------------------------------------
