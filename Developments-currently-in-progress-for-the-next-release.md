@@ -38,6 +38,7 @@ Enhancements/fixes:
 - [graph~]/[spectrograph~] do not allow mouse clicks on arrays no more...
 - [sfont~] fixed compilation for linux manjaro.
 - [keyboard] fixed zooming issues.
+- [note] fixed loading receive flag.
 - 3 new objects for a total of 478: [knob] (yay, finally a knob), [var] and [clouds~].
 
 --------------------------------------
