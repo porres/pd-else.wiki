@@ -14,8 +14,6 @@ When you download via Pd you also get ELSE with the "Live Electronics Tutorial" 
 
 Note that the ELSE library is still in an experimental stage ("release candidate" stage at this point), this means some changes may occur to some of the objects and backwards compatibility is not guaranteed for future releases until the final stable release is made available.
 
-See also ELSE compiled to run inside Camomile so you can build VSTs: https://github.com/porres/Camomile-ELSE/releases
-
 --------------------------------------
 CHANGELOG:
 --------------------------------------
