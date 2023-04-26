@@ -38,12 +38,12 @@ Enhancements/fixes:
 - [graph~]/[spectrograph~] do not allow mouse clicks on arrays no more...
 - [sfont~] fixed compilation for linux manjaro.
 - [keyboard] fixed zooming issues.
-- 3 new objects for a total of 478: [knob] (yay, finally a knob), [var] and [clouds~].
+- 2 new objects for a total of 477: [knob] (yay, finally a knob) and [filterdelay~].
 
 --------------------------------------
 
 **TUTORIAL:**
-- new example to promote [clouds~]
+- new example about [filterdelay~]
 - Total number of examples is now 499
 
 --------------------------------------
