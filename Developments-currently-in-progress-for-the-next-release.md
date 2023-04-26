@@ -42,7 +42,7 @@ Enhancements/fixes:
 
 **TUTORIAL:**
 - new example about [filterdelay~]
-- Total number of examples is now 499
+- Total number of examples is now 500!!!
 
 --------------------------------------
 
