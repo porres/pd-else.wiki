@@ -21,13 +21,15 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [rescale]/[rescale~]  removed set method in.
+- [rescale]/[rescale~]  removed set and bang method.
+- [hz2rad]/[rad2hz] removed argument, set and bang method.
 - [canvas.name] no more '-w' flag as it is now the default and only option.
 - [numbox~] 'set' method renamed to 'init', input values are now clipped to min/max range
 
 Enhancements/fixes:
 - [else]: now loads a browser tcl/tk plugin for browsing ELSE's object and adding them to your patch when right clicking anywhere on a patch. Fixed the warning to say that the Live-Electronics-Tutorial is part of the downloaded package. The object was also simplified to not print info all the time and the argument was removed.
-- [rescale]/[rescale~] added 'log' mode.
+- [rad2hz] fixed output.
+- [rescale]/[rescale~]  removed set method in.
 - [dir] open message without a symbol opens the directory where the binary resides
 - [fbdelay~] fixed regression bug from rc5 where this was blowing up
 - [openfile] now opens files from search paths, not only in the patch's directory
