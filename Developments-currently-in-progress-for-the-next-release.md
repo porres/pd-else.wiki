@@ -21,7 +21,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [rescale]/[rescale~]  removed set and bang method.
+- [rescale]/[rescale~] drastic changes have been made to these objects, kind of a new one altogether, changed arguments, flags and now it always only has 2 inlets.
 - [hz2rad]/[rad2hz] removed argument, set and bang method.
 - [canvas.name] no more '-w' flag as it is now the default and only option.
 - [numbox~] 'set' method renamed to 'init', input values are now clipped to min/max range
