@@ -28,14 +28,15 @@ Breaking changes:
 
 Enhancements/fixes:
 - [else]: now loads a browser tcl/tk plugin for browsing ELSE's object and adding them to your patch when right clicking anywhere on a patch. Fixed the warning to say that the Live-Electronics-Tutorial is part of the downloaded package. The object was also simplified to not print info all the time and the argument was removed.
-- [rad2hz] fixed output.
-- [rescale]/[rescale~]  removed set method in.
+- [rad2hz] fixed result output.
+- [rescale]/[rescale~] fixed clip mode when range is inverted, added log mode.
 - [dir] open message without a symbol opens the directory where the binary resides
 - [fbdelay~] fixed regression bug from rc5 where this was blowing up
 - [openfile] now opens files from search paths, not only in the patch's directory
-- [numbox~] implemented a new double click feature that sets to the 'init' value.
-- [button]: added toggle/bang mode, bang/float/set messages.
-- [note]: fixed setting receive name from properties and loading receive flag.
+- [numbox~] implemented a new double click feature that sets to the 'init' value and fixed a zooming issue.
+- [keyboard] fixed a zooming issue.
+- [button] added toggle/bang mode, bang/float/set messages.
+- [note] fixed setting receive name from properties and loading receive flag.
 - [plaits~] fixed parameter's out of range issues
 - [graph~]/[spectrograph~] do not allow mouse clicks on arrays no more...
 - [sfont~] fixed compilation for linux manjaro.
