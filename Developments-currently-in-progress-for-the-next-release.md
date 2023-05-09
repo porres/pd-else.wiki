@@ -41,6 +41,7 @@ Enhancements/fixes:
 - [graph~]/[spectrograph~] do not allow mouse clicks on arrays no more...
 - [sfont~] fixed compilation for linux manjaro.
 - [canvas.mouse] A third argument allows output even in edit mode.
+- [ramp~] fixed crash when min is higher than max.
 - 2 new objects for a total of 477: [knob] (yay, finally a knob) and [filterdelay~].
 
 --------------------------------------
