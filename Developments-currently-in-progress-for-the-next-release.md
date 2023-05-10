@@ -21,6 +21,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [rdelay~] renamed to [revdelay~]
 - [rescale]/[rescale~] drastic changes have been made to these objects, kind of a new one altogether, changed arguments, flags and now it always only has 2 inlets.
 - [hz2rad]/[rad2hz] removed argument, set and bang method.
 - [canvas.name] no more '-w' flag as it is now the default and only option.
@@ -51,5 +52,3 @@ Enhancements/fixes:
 - Total number of examples is now 500!!!
 
 --------------------------------------
-
-- [out~]/[out4~]/[out8~] abstractions are now multichannel aware (not yet)
