@@ -24,7 +24,7 @@ Breaking changes:
 - nothing yet.
 
 Enhancements/fixes:
-- nothing yet.
+- [adsr~] and [asr~] fixed 2nd outlet in log mode.
 - 1 new object for a total of 478: [phaseseq~].
 
 --------------------------------------
