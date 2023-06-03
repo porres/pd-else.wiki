@@ -25,6 +25,7 @@ Breaking changes:
 
 Enhancements/fixes:
 - [adsr~] and [asr~] fixed 2nd outlet in log mode.
+- [stepnoise~] and [rampnoise~] fixed hz argument with 'seed' flag.
 - 2 new object for a total of 479: [phaseseq~] and [oscnoise~].
 
 --------------------------------------
