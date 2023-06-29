@@ -25,7 +25,7 @@ Breaking changes:
 - [sin~] doesn't take float input anymore.
 
 Enhancements/fixes:
-- Added MC (multichannel connection) support for [ceil~], [floor~], [rint~], [trunc~], [sin~], [cents2ratio~], [ratio2cents~], [db2lin~], [lin2db~], [gain~], [samps2ms~], [ms2samps~], [pol2car~], [car2pol~], sig2float~,
+- Added MC (multichannel connection) support for [ceil~], [floor~], [rint~], [trunc~], [sin~], [cents2ratio~], [ratio2cents~], [db2lin~], [lin2db~], [gain~], [samps2ms~], [ms2samps~], [pol2car~], [car2pol~] and [sig2float~]
 - [adsr~] and [asr~] fixed 2nd outlet in log mode.
 - [stepnoise~] and [rampnoise~] fixed hz argument with 'seed' flag.
 - 6 new objects for a total of 482: [nchs~], [mix~], [out.mc~], [osc.mc~], [phaseseq~] and [oscnoise~].
