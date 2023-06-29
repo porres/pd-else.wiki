@@ -6,7 +6,7 @@ Objects count: total of 480 (250 signal objects and 230 control objects)!
 - 270 coded objects (167 signal objects / 103 control objects)
 - 211 abstractions (84 signal objects / 127 control objects)
 
-This library/tutorial pack version needs at least Pd version 0.53-2 or above!
+This library/tutorial pack version needs at least Pd version 0.54-0 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-rc8/README.md for more details (also available as a PDF in the download). You can also download ELSE directly via Pd (in Help => Find Externals). You can also download the latest hardcode bleeding edge from github actions for the main platforms.
 
@@ -21,9 +21,11 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- out1~ removed, use out.mc~ instead now.
+- [out1~] removed, use out.mc~ instead now.
+- [sin~] doesn't take float input anymore.
 
 Enhancements/fixes:
+- added MC (multichannel connection) support for [ceil~], [floor~], [rint~], [trunc~], [sin~], [cents2ratio~], [ratio2cents~], [db2lin~], [lin2db~], [gain~], [samps2ms~], [ms2samps~], [pol2car~], [car2pol~] 
 - [adsr~] and [asr~] fixed 2nd outlet in log mode.
 - [stepnoise~] and [rampnoise~] fixed hz argument with 'seed' flag.
 - 4 new objects for a total of 480: [nchs~], [out.mc~], [phaseseq~] and [oscnoise~].
