@@ -33,7 +33,7 @@ Enhancements/fixes:
 --------------------------------------
 
 **TUTORIAL:**
-- nothing yet.
+- nothing yet... lop~
 - Total number of examples is 500
 
 --------------------------------------
