@@ -25,7 +25,7 @@ Breaking changes:
 - [sin~] doesn't take float input anymore.
 
 Enhancements/fixes:
-- Added MC (multichannel connection) support for some objects (very few gained it out of the box for being abstractions, lke [gain~]), they are: [ceil~], [floor~], [rint~], [trunc~], [sin~], [cents2ratio~], [ratio2cents~], [db2lin~], [lin2db~] (now a compiled object), [gain~], [samps2ms~], [ms2samps~], [mag~], [pol2car~], [car2pol~] (now a compiled object), [sig2float~], [flot2sig~],
+- Added MC (multichannel connection) support for some objects (very few gained it out of the box for being abstractions, lke [gain~]), they are: [ceil~], [floor~], [rint~], [trunc~], [sin~], [cents2ratio~], [ratio2cents~], [db2lin~], [lin2db~] (now a compiled object), [gain~], [samps2ms~], [ms2samps~], [mag~], [pol2car~], [car2pol~] (now a compiled object), [bitnormal~], [sig2float~], [flot2sig~],
 - [adsr~] and [asr~] fixed 2nd outlet in log mode.
 - [stepnoise~] and [rampnoise~] fixed hz argument with 'seed' flag.
 - 6 new objects for a total of 482: [nchs~], [mix~], [out.mc~], [osc.mc~], [phaseseq~] and [oscnoise~].
