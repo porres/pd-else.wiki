@@ -21,7 +21,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [out1~] removed, use out.mc~ instead now.
+- [out1~] removed, use [out.mc~] instead now.
 - [sin~] doesn't take float input anymore.
 
 Enhancements/fixes:
