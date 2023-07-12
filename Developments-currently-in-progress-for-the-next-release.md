@@ -29,7 +29,7 @@ Enhancements/fixes:
 - added "not" operation (!) to [op] and [op~].
 - [adsr~] and [asr~] fixed 2nd outlet in log mode.
 - [stepnoise~] and [rampnoise~] fixed hz argument with 'seed' flag.
-- 6 new objects for a total of 483: , [nchs~], [mix~], [out.mc~], [osc.mc~], [phaseseq~] and [oscnoise~].
+- 7 new objects for a total of 483: [nchs~], [mix~], [out.mc~], [osc.mc~], [phaseseq~], [oscnoise~] and [sfz~].
 
 --------------------------------------
 
