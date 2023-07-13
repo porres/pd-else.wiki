@@ -24,7 +24,7 @@ Enhancements/fixes:
 - added "not" operation (!) to [op] and [op~].
 - [adsr~] and [asr~] fixed 2nd outlet in log mode.
 - [stepnoise~] and [rampnoise~] fixed hz argument with 'seed' flag.
-- 6 new objects for a total of 482: [nchs~], [sum~], [out.mc~], [phaseseq~], [oscnoise~] and [sfz~].
+- 6 new objects: [nchs~], [sum~], [out.mc~], [phaseseq~], [oscnoise~] and [sfz~].
 
 Objects count: total of 482 (254 signal objects and 228 control objects)! 
 
