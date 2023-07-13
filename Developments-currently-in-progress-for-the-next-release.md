@@ -20,7 +20,7 @@ Breaking changes:
 - [sin~] doesn't take float input anymore.
 
 Enhancements/fixes:
-- Added MC (multichannel connection) support for some objects (very few gained it out of the box for being abstractions, lke [gain~]), they are: [ceil~], [floor~], [rint~], [trunc~], [sin~], [cents2ratio~], [ratio2cents~], [db2lin~], [lin2db~] (now a compiled object), [gain~], [samps2ms~], [ms2samps~], [mag~], [pol2car~]/[car2pol~] (now compiled objects), [bitnormal~], [op~], [sig2float~], 
+- Added MC (multichannel connection) support for some objects (very few gained it out of the box for being abstractions, lke [gain~]), they are: [ceil~], [floor~], [rint~], [trunc~], [sin~], [cents2ratio~], [ratio2cents~], [db2lin~], [lin2db~] (now a compiled object), [gain~], [samps2ms~], [ms2samps~], [mag~], [pol2car~]/[car2pol~] (now compiled objects), [bitnormal~], [op~], [sig2float~] and [float2sig~] (now an abstraction).
 - added "not" operation (!) to [op] and [op~].
 - [adsr~] and [asr~] fixed 2nd outlet in log mode.
 - [stepnoise~] and [rampnoise~] fixed hz argument with 'seed' flag.
@@ -28,8 +28,8 @@ Enhancements/fixes:
 
 Objects count: total of 482 (254 signal objects and 228 control objects)! 
 
-- 275 coded objects (174 signal objects / 101 control objects)
-- 207 abstractions (80 signal objects / 127 control objects)
+- 274 coded objects (173 signal objects / 101 control objects)
+- 208 abstractions (81 signal objects / 127 control objects)
 
 --------------------------------------
 
