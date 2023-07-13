@@ -1,11 +1,6 @@
 **9th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-Objects count: total of 482 (254 signal objects and 228 control objects)! 
-
-- 275 coded objects (174 signal objects / 101 control objects)
-- 207 abstractions (80 signal objects / 127 control objects)
-
 This library/tutorial pack version needs at least Pd version 0.54-0 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-rc8/README.md for more details (also available as a PDF in the download). You can also download ELSE directly via Pd (in Help => Find Externals). You can also download the latest hardcode bleeding edge from github actions for the main platforms.
@@ -30,6 +25,11 @@ Enhancements/fixes:
 - [adsr~] and [asr~] fixed 2nd outlet in log mode.
 - [stepnoise~] and [rampnoise~] fixed hz argument with 'seed' flag.
 - 6 new objects for a total of 482: [nchs~], [sum~], [out.mc~], [phaseseq~], [oscnoise~] and [sfz~].
+
+Objects count: total of 482 (254 signal objects and 228 control objects)! 
+
+- 275 coded objects (174 signal objects / 101 control objects)
+- 207 abstractions (80 signal objects / 127 control objects)
 
 --------------------------------------
 
