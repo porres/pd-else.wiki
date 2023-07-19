@@ -35,6 +35,6 @@ Objects count: total of 484 (256 signal objects and 228 control objects)!
 
 **TUTORIAL:**
 - revision of quickstart and new info on MC connections.
-- New examples for new objects in ESLSE. Total number of examples is 5xx
+- New examples for new objects in ELSE. Total number of examples is 5xx
 
 --------------------------------------
