@@ -25,7 +25,7 @@ Enhancements/fixes:
 - [adsr~] and [asr~] fixed 2nd outlet in log mode.
 - [stepnoise~] and [rampnoise~] fixed hz argument with 'seed' flag.
 - [rescale] and [rescale~] fixed bug when first argument is higher then the second
-- fix shipping [slider2d] and [circle] for macs.
+- [slider2d] and [circle], fixed "init" and shipping for macs.
 - 8 new objects: [nchs~], [sum~], [sigs~], [out.mc~], [osc.mc~] [phaseseq~], [oscnoise~] and [sfz~].
 
 Objects count: total of 484 (256 signal objects and 228 control objects)! 
