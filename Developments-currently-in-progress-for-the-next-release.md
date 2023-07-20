@@ -28,7 +28,7 @@ Enhancements/fixes/other changes:
 - [stepnoise~] and [rampnoise~] fixed hz argument with 'seed' flag.
 - [rescale] and [rescale~] fixed bug when first argument is higher then the second
 - [slider2d] and [circle], fixed "init" and shipping for macs.
-- 9 new objects: [nchs~], [sum~], [sigs~], [out.mc~], [osc.mc~], [rampnoise.mc~], [phaseseq~], [oscnoise~] and [sfz~].
+- 10 new objects: [nchs~], [sum~], [sigs~], [out.mc~], [osc.mc~], [rampnoise.mc~], [stepnoise.mc~],[phaseseq~], [oscnoise~] and [sfz~].
 
 Objects count: total of 484 (256 signal objects and 228 control objects)! 
 
