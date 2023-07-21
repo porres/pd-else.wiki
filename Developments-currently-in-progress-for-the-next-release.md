@@ -25,7 +25,8 @@ Enhancements/fixes/other changes:
 - Added MC (multichannel connection) support for some objects (very few gained it out of the box for being abstractions, lke [gain~]), they are: [ceil~], [floor~], [rint~], [trunc~], [sin~], [cents2ratio~], [ratio2cents~], [db2lin~], [lin2db~] (now a compiled object), [gain~], [samps2ms~], [ms2samps~], [mag~], [pol2car~]/[car2pol~] (now compiled objects), [bitnormal~], [op~], [sig2float~], [float2sig~] (now an abstraction), [rescale~], [fold~], [wrap2~] and [quantizer~].
 - added "not" operation (!) to [op] and [op~].
 - [adsr~] and [asr~] fixed 2nd outlet in log mode.
-- [stepnoise~] and [rampnoise~] fixed seed flag and also loading hz argument when there's a 'seed' flag.
+- [stepnoise~], [rampnoise~] and [lfnoise~] fixed seed flag
+- [stepnoise~] and [rampnoise~] fixed loading hz argument when there's a 'seed' flag.
 - [rescale] and [rescale~] fixed bug when first argument is higher then the second
 - [slider2d] and [circle], fixed "init" and shipping for macs.
 - 11 new objects: [nchs~], [sum~], [sigs~], [out.mc~], [osc.mc~], [imp.mc~], [rampnoise.mc~], [stepnoise.mc~],[phaseseq~], [oscnoise~] and [sfz~].
