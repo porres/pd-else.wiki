@@ -31,9 +31,9 @@ Enhancements/fixes/other changes:
 - [slider2d] and [circle], fixed "init" and shipping for macs.
 - 13 new objects: [nchs~], [get~], [pick~], [sum~], [sigs~], [out.mc~], [osc.mc~], [imp.mc~], [rampnoise.mc~], [stepnoise.mc~],[phaseseq~], [oscnoise~] and [sfz~].
 
-Objects count: total of 489 (261 signal objects and 228 control objects)! 
+Objects count: total of 490 (262 signal objects and 228 control objects)! 
 
-- 277 coded objects (176 signal objects / 101 control objects)
+- 278 coded objects (177 signal objects / 101 control objects)
 - 212 abstractions (85 signal objects / 127 control objects)
 
 --------------------------------------
