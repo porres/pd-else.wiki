@@ -19,6 +19,7 @@ Breaking changes:
 - [quantizer~], [rescale~], [fold~] and [wrap2~] no more signal inputs for secondary inlets, only floats.
 - [out1~] removed, use [out.mc~] instead now.
 - [sin~] doesn't take float input anymore.
+- [pluck~] float input is now in the 0-127 range.
 
 Enhancements/fixes/other changes:
 - [knob] and [numbox~], use alt+click instead of double click to restore initial value
