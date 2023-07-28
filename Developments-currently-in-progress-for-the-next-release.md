@@ -20,6 +20,7 @@ Breaking changes:
 - [out1~] removed, use [out.mc~] instead now.
 - [sin~] doesn't take float input anymore.
 - [pluck~] float input is now in the 0-127 range.
+- [voices] -list flag removed as this is now the default mode, use "-split" flag for the old default mode.
 
 Enhancements/fixes/other changes:
 - [knob] and [numbox~], use alt+click instead of double click to restore initial value
