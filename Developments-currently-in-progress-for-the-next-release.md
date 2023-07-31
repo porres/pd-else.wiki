@@ -45,3 +45,5 @@ Objects count: total of 492 (264 signal objects and 228 control objects)!
 - New examples for new objects in ELSE. Total number of examples is 506
 
 --------------------------------------
+[else-1.0rc9_armv6.zip](https://github.com/porres/pd-else/files/12211184/else-1.0rc9_armv6.zip)
+[else-1.0rc9_armv8.zip](https://github.com/porres/pd-else/files/12211185/else-1.0rc9_armv8.zip)
