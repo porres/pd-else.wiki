@@ -16,12 +16,12 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [quantizer~], [rescale~], [fold~] and [wrap2~] no more signal inputs for secondary inlets, only floats, [sin~] doesn't take float input anymore.
-- [out1~] removed, use [out.mc~] instead now.
-- [order] only takes list messages now (no more "anythings") and is a compiled object now (which doesn't break anything but hey, that changed).
-- [pluck~] float input is now in the 0-127 range.
 - [voices] "-list" flag removed as this is now the default mode, use "-split" flag for the old default mode.
+- [out1~] removed, use [out.mc~] instead now.
+- [pluck~] float input is now in the 0-127 range.
+- [order] only takes list messages now (no more "anythings") and is a compiled object now (which doesn't break anything but hey, that changed).
 - [bpbank~] and [resonbank~] removed args, use only flags now. List input sets number of filters currently.
+- [quantizer~], [rescale~], [fold~] and [wrap2~] no more signal inputs for secondary inlets, only floats, [sin~] doesn't take float input anymore.
 
 Enhancements/fixes/other changes:
 - The object browser has been fixed for Pd 0.54-0! There's also an extra object browser entry for Vanilla objects as well (hopefully this one gets integrated into Vanilla itself).
