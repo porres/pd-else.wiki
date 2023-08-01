@@ -18,6 +18,7 @@ CHANGELOG:
 Breaking changes:
 - [quantizer~], [rescale~], [fold~] and [wrap2~] no more signal inputs for secondary inlets, only floats, [sin~] doesn't take float input anymore.
 - [out1~] removed, use [out.mc~] instead now.
+- [order] only takes list messages now (no more "anythings") and is a compiled object now (which doesn't break anything but hey, that changed).
 - [pluck~] float input is now in the 0-127 range.
 - [voices] -list flag removed as this is now the default mode, use "-split" flag for the old default mode.
 
