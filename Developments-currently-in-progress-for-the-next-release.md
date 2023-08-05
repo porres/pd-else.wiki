@@ -21,7 +21,7 @@ Breaking changes:
 - [pluck~] float input is now in the 0-127 range.
 - [order] only takes list messages now (no more "anythings") and is a compiled object now (which doesn't break anything but hey, that changed).
 - [bpbank~], [resonbank~] and [resonbank2~] removed args, use only flags now. List input sets number of filters currently.
-- [crusher~], [quantizer~], [rescale~], [fold~] and [wrap2~] no more signal inputs for secondary inlets, only floats
+- [crusher~], [quantizer~], [fold~] and [wrap2~] no more signal inputs for secondary inlets, only floats
 - [sin~] doesn't take float input anymore.
 - [rand.i~] and [rand.f~] removed silly bang/control trigger.
 
