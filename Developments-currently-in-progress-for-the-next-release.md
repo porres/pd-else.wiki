@@ -23,7 +23,6 @@ Breaking changes:
 - [bpbank~], [resonbank~] and [resonbank2~] removed args, use only flags now. List input sets number of filters currently.
 - [crusher~], [quantizer~], [fold~] and [wrap2~] no more signal inputs for secondary inlets, only floats
 - [sin~] doesn't take float input anymore.
-- [rand.i~] and [rand.f~] removed silly bang/control trigger.
 
 Enhancements/fixes/other changes:
 - The object browser has been fixed for Pd 0.54-0! There's also an extra object browser entry for Vanilla objects as well (hopefully this one gets integrated into Vanilla itself).
