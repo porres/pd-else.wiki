@@ -19,7 +19,7 @@ Breaking changes:
 - [voices] "-list" flag removed as this is now the default mode, use "-split" flag for the old default mode.
 - [out1~] removed, use [out.mc~] instead now.
 - [pluck~] float input is now in the 0-127 range.
-- [bpbank~], [resonbank~] and [resonbank2~] removed args, use only flags now. List input sets number of filters currently.
+- [oscbank~], [oscbank2~], [bpbank~], [resonbank~] and [resonbank2~] removed args for setting the size, list input sets number of oscillators and filters currently.
 - [order] only takes list messages now (no more "anythings") and is a compiled object now (which doesn't break anything but hey, that changed).
 - [sin~] doesn't take float input anymore; [crusher~], [quantizer~], [fold~] and [wrap2~] no more signal inputs for secondary inlets, only floats.
 
