@@ -38,9 +38,9 @@ Enhancements/fixes/other changes:
 - [rand.f] and [rand.i] can now output lists as well.
 - 21 new objects: [nchs~], [get~], [pick~], [repeat~], [sum~], [merge~], [unmerge~], [slice~], [sigs~], [out.mc~], [osc.mc~], [imp.mc~], [rampnoise.mc~], [stepnoise.mc~], [rotate.mc~], [spread.mc~], [select~], [xselect.mc~],  [phaseseq~], [oscnoise~] and [sfz~].
 
-Objects count: total of 495 (267 signal objects and 228 control objects)! 
+Objects count: total of 497 (269 signal objects and 228 control objects)! 
 
-- 283 coded objects (182 signal objects / 101 control objects)
+- 285 coded objects (184 signal objects / 101 control objects)
 - 212 abstractions (85 signal objects / 127 control objects)
 
 --------------------------------------
