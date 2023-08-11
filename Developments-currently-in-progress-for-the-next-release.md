@@ -37,6 +37,7 @@ Enhancements/fixes/other changes:
 - [slider2d] and [circle], fixed "init", shipping for macs and "-range" flag.
 - [rand.f] and [rand.i] can now output lists as well.
 - [voices] fixed some issues with the "release time" and repeated or new notes.
+- [receiver] added a first optional depth argument to expand dollar signs in receive names according to the parent's dollar values. With this it makes it easier to send values to receive symbols in a parent patch.
 - 23 new objects: [nchs~], [get~], [pick~], [repeat~], [sum~], [merge~], [unmerge~], [slice~], [sigs~], [out.mc~], [osc.mc~], [imp.mc~], [rampnoise.mc~], [stepnoise.mc~], [rotate.mc~], [spread.mc~], [xfade.mc~], [select~], [xselect.mc~], [xgate.mc~], [phaseseq~], [oscnoise~], [synth~] and [sfz~].
 
 Objects count: total of 500 (272 signal objects and 228 control objects)! 
