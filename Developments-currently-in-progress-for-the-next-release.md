@@ -37,12 +37,12 @@ Enhancements/fixes/other changes:
 - [slider2d] and [circle], fixed "init", shipping for macs and "-range" flag.
 - [rand.f] and [rand.i] can now output lists as well.
 - [voices] fixed some issues with the "release time" and repeated or new notes.
-- 23 new objects: [nchs~], [get~], [pick~], [repeat~], [sum~], [merge~], [unmerge~], [slice~], [sigs~], [out.mc~], [osc.mc~], [imp.mc~], [rampnoise.mc~], [stepnoise.mc~], [rotate.mc~], [spread.mc~], [xfade.mc~], [select~], [xselect.mc~], [xgate.mc~], [phaseseq~], [oscnoise~] and [sfz~].
+- 23 new objects: [nchs~], [get~], [pick~], [repeat~], [sum~], [merge~], [unmerge~], [slice~], [sigs~], [out.mc~], [osc.mc~], [imp.mc~], [rampnoise.mc~], [stepnoise.mc~], [rotate.mc~], [spread.mc~], [xfade.mc~], [select~], [xselect.mc~], [xgate.mc~], [phaseseq~], [oscnoise~], [synth~] and [sfz~].
 
-Objects count: total of 499 (271 signal objects and 228 control objects)! 
+Objects count: total of 500 (272 signal objects and 228 control objects)! 
 
 - 287 coded objects (186 signal objects / 101 control objects)
-- 212 abstractions (85 signal objects / 127 control objects)
+- 213 abstractions (86 signal objects / 127 control objects)
 
 --------------------------------------
 
