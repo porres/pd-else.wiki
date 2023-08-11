@@ -16,7 +16,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [voices] "-list" flag removed as this is now the default mode, use "-split" flag for the old default mode.
+- [voices] "-list" flag removed as this is now the default mode, use "-split" flag for the old default mode. The retrigger modes were also swapped, the default now is the old "mode 1" (now mode 0). Old mode 0 is now mode 2!
 - [out1~] removed, use [out.mc~] instead now.
 - [pluck~] float input is now in the 0-127 range.
 - [oscbank~], [oscbank2~], [bpbank~], [resonbank~] and [resonbank2~] removed args for setting the size, list input sets number of oscillators and filters currently.
@@ -36,6 +36,7 @@ Enhancements/fixes/other changes:
 - [rescale] and [rescale~] fixed bug when first argument is higher then the second
 - [slider2d] and [circle], fixed "init", shipping for macs and "-range" flag.
 - [rand.f] and [rand.i] can now output lists as well.
+- [voices] fixed some issues with the "release time" and repeated or new notes.
 - 23 new objects: [nchs~], [get~], [pick~], [repeat~], [sum~], [merge~], [unmerge~], [slice~], [sigs~], [out.mc~], [osc.mc~], [imp.mc~], [rampnoise.mc~], [stepnoise.mc~], [rotate.mc~], [spread.mc~], [xfade.mc~], [select~], [xselect.mc~], [xgate.mc~], [phaseseq~], [oscnoise~] and [sfz~].
 
 Objects count: total of 499 (271 signal objects and 228 control objects)! 
