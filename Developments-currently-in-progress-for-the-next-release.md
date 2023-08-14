@@ -39,12 +39,12 @@ Enhancements/fixes/other changes:
 - [voices] fixed some issues with the "release time" and repeated or new notes.
 - [display]: added '-noflash' flag. 
 - [receiver] added a first optional depth argument to expand dollar signs in receive names according to the parent's dollar values. With this it makes it easier to send values to receive symbols in a parent patch.
-- 24 new objects: [nchs~], [get~], [pick~], [repeat~], [sum~], [merge~], [unmerge~], [slice~], [sigs~], [out.mc~], [osc.mc~], [imp.mc~], [rampnoise.mc~], [stepnoise.mc~], [rotate.mc~], [spread.mc~], [xfade.mc~], [select~], [xselect.mc~], [xgate.mc~], [phaseseq~], [oscnoise~], [sender], [synth~] and [sfz~].
+- 24 new objects: [nchs~], [get~], [pick~], [repeat~], [sum~], [merge~], [unmerge~], [slice~], [sigs~], [out.mc~], [osc.mc~], [imp.mc~], [rampnoise.mc~], [stepnoise.mc~], [rotate.mc~], [spread.mc~], [xfade.mc~], [select~], [xselect.mc~], [xgate.mc~], [phaseseq~], [oscnoise~], [sender], [midi.in], [midi.out], [synth~] and [sfz~].
 
-Objects count: total of 501 (272 signal objects and 229 control objects)! 
+Objects count: total of 503 (272 signal objects and 232 control objects)! 
 
 - 287 coded objects (186 signal objects / 102 control objects)
-- 213 abstractions (86 signal objects / 127 control objects)
+- 215 abstractions (86 signal objects / 129 control objects)
 
 --------------------------------------
 
