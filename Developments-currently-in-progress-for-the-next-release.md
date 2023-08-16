@@ -17,11 +17,12 @@ CHANGELOG:
 
 Breaking changes:
 - [voices] has been rather drastically redesigned! The "-list" flag was removed as this is now the default mode, use "-split" flag for the old default mode. The retrigger modes were also swapped (the default now is the old "mode 1" (now mode 0). Old mode 0 is now mode 2)! The secondary inlets were removed and it now takes only list messages.
-- [touch.in] and [touch.out], poly flag removed, use the new [ptouch.in] and [ptouch.out] objects now
-- [note.in] and [note.out], "-rel" flag now has a swapped order of output
 - [out1~] removed, use [out.mc~] instead now.
 - [pluck~] float input is now in the 0-127 range.
 - [oscbank~], [oscbank2~], [bpbank~], [resonbank~] and [resonbank2~] removed args for setting the size, list input sets number of oscillators and filters currently.
+- [touch.in] and [touch.out], poly flag removed, use the new [ptouch.in] and [ptouch.out] objects now
+- [note.in] and [note.out], "-rel" flag now has a swapped order of output
+- [makenote2] extra Note On parameters are now clipped and not output
 - [order] only takes list messages now (no more "anythings") and is a compiled object now (which doesn't break anything but hey, that changed).
 - [sin~] doesn't take float input anymore; [crusher~], [quantizer~], [fold~] and [wrap2~] no more signal inputs for secondary inlets, only floats.
 
