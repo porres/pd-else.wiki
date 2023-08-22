@@ -36,7 +36,7 @@ Enhancements/fixes/other changes:
 - [decay2~] and [resonant2~] fixed cases where NaN was output.
 - [resonbank2~], this was actually just like [resonbank~], damn... also added new methods.
 - added "not" operation (!) to [op] and [op~].
-- [adsr~] and [asr~] fixed 2nd outlet in log mode.
+- [adsr~] and [asr~] fixed 2nd outlet in log mode, added "gate" message.
 - [stepnoise~], [rampnoise~] and [lfnoise~] fixed seed flag
 - [stepnoise~] and [rampnoise~] fixed loading hz argument when there's a 'seed' flag.
 - [rescale] and [rescale~] fixed bug when first argument is higher then the second
@@ -46,7 +46,6 @@ Enhancements/fixes/other changes:
 - [voices] fixed some issues with the "release time" and repeated or new notes. The list input is now more flexible and can take arbitrary Note On and Note Off information lists as given by [makenote2]. Anything messages now allowed and routed to allocated voices if the pitch matches the first element.
 - [display]: added '-noflash' flag. 
 - [receiver] added a first optional depth argument to expand dollar signs in receive names according to the parent's dollar values. With this it makes it easier to send values to receive symbols in a parent patch.
-- [adsr~] added "gate" message.
 - fix [ctl.in] control number filtering
 - [giga.rev~] fixes a crash with room size  = 0
 - 24 new objects: [nchs~], [get~], [pick~], [repeat~], [sum~], [merge~], [unmerge~], [slice~], [sigs~], [out.mc~], [osc.mc~], [imp.mc~], [rampnoise.mc~], [stepnoise.mc~], [rotate.mc~], [spread.mc~], [xfade.mc~], [select~], [xselect.mc~], [xgate.mc~], [phaseseq~], [oscnoise~], [sender], [ptouch.in], [ptouch.out], [midi.in], [midi.out], [synth~] and [sfz~].
