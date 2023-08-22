@@ -37,6 +37,7 @@ Enhancements/fixes/other changes:
 - [resonbank2~], this was actually just like [resonbank~], damn... also added new methods.
 - added "not" operation (!) to [op] and [op~].
 - [adsr~] and [asr~] fixed 2nd outlet in log mode, added "gate" message.
+- [pluck~] added "gate" message.
 - [stepnoise~], [rampnoise~] and [lfnoise~] fixed seed flag
 - [stepnoise~] and [rampnoise~] fixed loading hz argument when there's a 'seed' flag.
 - [rescale] and [rescale~] fixed bug when first argument is higher then the second
