@@ -51,6 +51,7 @@ Enhancements/fixes/other changes:
 - fix [ctl.in] control number filtering
 - [giga.rev~] fixes a crash with room size  = 0
 - [plaits~] fixed some crashing bugs.
+- [keymap] fixed 'oct' message and added arg to set 'oct'
 - 33 new objects: [keypress], [remove], [equal], [nchs~], [get~], [pick~], [repeat~], [sum~], [merge~], [unmerge~], [slice~], [sigs~], [out.mc~], [osc.mc~], [imp.mc~], [rampnoise.mc~], [stepnoise.mc~], [rotate.mc~], [spread.mc~], [xfade.mc~], [select~], [xselect.mc~], [xgate.mc~], [phaseseq~], [oscnoise~], [sender], [ptouch.in], [ptouch.out], [midi.in], [midi.out], [synth~], [voices~] and [sfz~].
 
 Objects count: total of 509 (273 signal objects and 236 control objects)! 
