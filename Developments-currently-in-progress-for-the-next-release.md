@@ -25,8 +25,9 @@ Breaking changes:
 - [makenote2] extra Note On parameters are now clipped and not output
 - [order] only takes list messages now (no more "anythings") and is a compiled object now (which doesn't break anything but hey, that changed).
 - [sin~] doesn't take float input anymore; [crusher~], [quantizer~], [fold~] and [wrap2~] no more signal inputs for secondary inlets, only floats.
-- [knob] 'init' message renamed to 'load'... and now this value is not the 'arc start' anymore.
-- [numbox~] 'init' message renamed to 'load'.
+- [knob] 'init' message removed, now you have 'load' (a bit similar)... and now this value is not the 'arc start' anymore.
+- [numbox~] 'init' message removed, now you have 'load' (a bit similar).
+- [function], [slider2d], [circle], [gain~], [gain2~] and [multi.vsl] got 'init' removed and 'savestate' included instead (a bit similar).
 - [plaits~] removed "voct" setting.
 
 Enhancements/fixes/other changes:
