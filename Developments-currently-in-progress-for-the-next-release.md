@@ -28,7 +28,7 @@ Breaking changes:
 - [knob] 'init' message removed, now you have 'load' (a bit similar)... and now this value is not the 'arc start' anymore.
 - [numbox~] 'init' message removed, now you have 'load' (a bit similar).
 - [function], [slider2d], [circle], [gain~], [gain2~] and [multi.vsl] got 'init' removed and 'savestate' included instead (a bit similar).
-- [plaits~] removed "voct" setting.
+- [plaits~] removed "voct" setting, default for harmonics, timbre and morph is now 0.5.
 
 Enhancements/fixes/other changes:
 - Improved license by now offering a text with multiple licenses
