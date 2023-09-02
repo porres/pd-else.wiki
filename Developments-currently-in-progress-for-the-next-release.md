@@ -19,6 +19,7 @@ Breaking changes:
 - not yet
 
 Enhancements/fixes/other changes:
+- [adsr~] fixed 'lin' message 
 - 0 new objects: .
 
 Objects count: total of 509 (273 signal objects and 236 control objects)! 
