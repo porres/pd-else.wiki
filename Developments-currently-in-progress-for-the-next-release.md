@@ -20,6 +20,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [adsr~] fixed 'lin' message 
+- [loadbanger] added '-fin' flag 
 - 0 new objects: .
 
 Objects count: total of 509 (273 signal objects and 236 control objects)! 
