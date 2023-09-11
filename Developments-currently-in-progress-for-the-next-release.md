@@ -21,7 +21,7 @@ Breaking changes:
 Enhancements/fixes/other changes:
 - [adsr~] fixed 'lin' message 
 - [loadbanger] added '-fin' flag 
-- [knob] allow min value greater than max, renamed min/max to lower/upper
+- [knob] and [numbox~] allow min value greater than max, renamed min/max to lower/upper
 - 2 new objects: [list.inc] and [circuit~].
 
 Objects count: total of 511 (274 signal objects and 237 control objects)! 
