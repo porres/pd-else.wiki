@@ -22,6 +22,7 @@ Enhancements/fixes/other changes:
 - [adsr~] fixed 'lin' message 
 - [loadbanger] added '-fin' flag 
 - [knob] and [numbox~] allow min value greater than max, renamed min/max to lower/upper
+- Improved peak metering for [meter~], meter2~], [meter4~] and [meter8~]
 - 2 new objects: [list.inc] and [circuit~].
 
 Objects count: total of 511 (274 signal objects and 237 control objects)! 
