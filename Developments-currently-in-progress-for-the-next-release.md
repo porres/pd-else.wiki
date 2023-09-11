@@ -20,6 +20,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [adsr~] fixed 'lin' message 
+- [maxpeak~] added 'lin' method 
 - [loadbanger] added '-fin' flag 
 - [knob] and [numbox~] allow min value greater than max, renamed min/max to lower/upper
 - Improved peak metering for [meter~], meter2~], [meter4~] and [meter8~]
