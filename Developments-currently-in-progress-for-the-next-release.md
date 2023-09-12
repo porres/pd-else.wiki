@@ -16,7 +16,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- not yet
+- [rms~] and [peak~], new 'lin' method instead of old ones, -lin flag instead of -db and now default is 'db'
 
 Enhancements/fixes/other changes:
 - [adsr~] fixed 'lin' message 
