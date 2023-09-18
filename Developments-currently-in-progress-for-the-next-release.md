@@ -25,7 +25,7 @@ Enhancements/fixes/other changes:
 - [loadbanger] added '-fin' flag 
 - [knob] and [numbox~] allow min value greater than max, renamed min/max to lower/upper
 - Improved peak metering for [meter~], meter2~], [meter4~] and [meter8~]
-- Added MC support to [sine~] and [fbsine~].
+- Added MC support to [sine~], [fbsine~] and [adsr~].
 - Added internal wavetable lookup instead of trig functions for [sine~], [cosine~], [fbsine~], [sin~] nd more stuff (improves efficiency and accuracy).
 - Fixed [conv~] which had been ruined for way too long.
 - 2 new objects: [list.inc] and [circuit~].
