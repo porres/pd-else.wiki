@@ -17,6 +17,7 @@ CHANGELOG:
 
 Breaking changes:
 - [rms~] and [peak~], new 'lin' method instead of old ones, -lin flag instead of -db and now default is 'db'
+- [fbsine~] default now is filter on
 
 Enhancements/fixes/other changes:
 - [adsr~] fixed 'lin' message 
@@ -24,7 +25,7 @@ Enhancements/fixes/other changes:
 - [loadbanger] added '-fin' flag 
 - [knob] and [numbox~] allow min value greater than max, renamed min/max to lower/upper
 - Improved peak metering for [meter~], meter2~], [meter4~] and [meter8~]
-- Added MC support to [sine~].
+- Added MC support to [sine~] and [fbsine~].
 - Fixed [conv~] which had been ruined for way too long.
 - 2 new objects: [list.inc] and [circuit~].
 
