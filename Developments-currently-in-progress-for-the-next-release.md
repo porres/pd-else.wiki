@@ -28,6 +28,7 @@ Enhancements/fixes/other changes:
 - Added MC support to [sine~], [fbsine~] and [adsr~].
 - Added internal wavetable lookup instead of trig functions for [sine~], [cosine~], [fbsine~], [sin~] nd more stuff (improves efficiency and accuracy).
 - Fixed [conv~] which had been ruined for way too long.
+- [conv~] fixed flush and clear messages.
 - 2 new objects: [list.inc] and [circuit~].
 
 Objects count: total of 511 (274 signal objects and 237 control objects)! 
