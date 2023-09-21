@@ -18,6 +18,7 @@ CHANGELOG:
 Breaking changes:
 - [rms~] and [peak~], new 'lin' method instead of old ones, -lin flag instead of -db and now default is 'db'
 - [fbsine~] default now is filter on
+- [conv~] is now a compiled object that behaves differently (taking arrays instead of IR audio files)
 
 Enhancements/fixes/other changes:
 - [adsr~] fixed 'lin' message 
@@ -27,13 +28,13 @@ Enhancements/fixes/other changes:
 - Improved peak metering for [meter~], meter2~], [meter4~] and [meter8~]
 - Added MC support to [sine~], [cosine~], [fbsine~] and [adsr~].
 - Added internal wavetable lookup instead of trig functions for [sine~], [cosine~], [fbsine~], [sin~] and more stuff (improves efficiency and accuracy).
-- Fixed [conv~] which had been ruined for way too long.
-- [conv~] fixed flush and clear messages.
-- 2 new objects: [list.inc] and [circuit~].
+- [mono] fixed flush and clear messages.
+- [conv~] is now a compiled object, which is way more efficient.
+- 3 new objects: [list.inc], [op2~] and [circuit~].
 
-Objects count: total of 511 (274 signal objects and 237 control objects)! 
+Objects count: total of 512 (275 signal objects and 237 control objects)! 
 
-- 292 coded objects (187 signal objects / 105 control objects)
+- 293 coded objects (188 signal objects / 105 control objects)
 - 219 abstractions (87 signal objects / 132 control objects)
 
 --------------------------------------
