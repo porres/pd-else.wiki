@@ -30,11 +30,11 @@ Enhancements/fixes/other changes:
 - Added internal wavetable lookup instead of trig functions for [sine~], [cosine~], [fbsine~], [sin~] and more stuff (improves efficiency and accuracy).
 - [mono] fixed flush and clear messages.
 - [conv~] is now a compiled object, which is way more efficient.
-- 3 new objects: [list.inc], [op2~] and [circuit~].
+- 5 new objects: [list.inc], [op2~], [op4~], [op6~] and [circuit~].
 
-Objects count: total of 512 (275 signal objects and 237 control objects)! 
+Objects count: total of 514 (277 signal objects and 237 control objects)! 
 
-- 293 coded objects (188 signal objects / 105 control objects)
+- 295 coded objects (190 signal objects / 105 control objects)
 - 219 abstractions (87 signal objects / 132 control objects)
 
 --------------------------------------
