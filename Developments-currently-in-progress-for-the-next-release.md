@@ -30,7 +30,8 @@ Enhancements/fixes/other changes:
 - Added internal wavetable lookup instead of trig functions for [sine~], [cosine~], [fbsine~], [sin~] and more stuff (improves efficiency and accuracy).
 - [mono] fixed flush and clear messages.
 - [conv~] is now a compiled object, which is way more efficient.
-- [keypress] fixed toggle flag.
+- [gain~], [gain2~] added MIDI 'learn' and 'forget' features.
+- [keypress] fixed toggle flag and a bug where it zero the output if another key was pressed.
 - 5 new objects: [list.inc], [op2~], [op4~], [op6~] and [circuit~].
 
 Objects count: total of 514 (277 signal objects and 237 control objects)! 
