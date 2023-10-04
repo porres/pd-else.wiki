@@ -32,6 +32,7 @@ Enhancements/fixes/other changes:
 - [conv~] is now a compiled object, which is way more efficient.
 - [gain~], [gain2~] added MIDI 'learn' and 'forget' features.
 - [keypress] fixed toggle flag and a bug where it zero the output if another key was pressed.
+- [keymap] added toggle mode to deal with hardware restrictions for polyphony.
 - 5 new objects: [list.inc], [op2~], [op4~], [op6~] and [circuit~].
 
 Objects count: total of 514 (277 signal objects and 237 control objects)! 
