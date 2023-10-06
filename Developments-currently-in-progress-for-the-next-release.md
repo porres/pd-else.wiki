@@ -16,6 +16,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [pmosc~] renamed to [pm~]
 - [rms~] and [peak~], new 'lin' method instead of old ones, -lin flag instead of -db and now default is 'db'
 - [fbsine~] default now is filter on
 - [conv~] is now a compiled object that behaves differently (taking arrays instead of IR audio files)
@@ -33,7 +34,7 @@ Enhancements/fixes/other changes:
 - [gain~], [gain2~] added MIDI 'learn' and 'forget' features.
 - [keypress] fixed toggle flag and a bug where it'd zero the output if another key was pressed.
 - [keymap] added toggle mode to deal with hardware restrictions for polyphony.
-- 5 new objects: [list.inc], [op2~], [op4~], [op6~] and [circuit~].
+- 5 new objects: [list.inc], [pm2~], [pm4~], [pm6~] and [circuit~].
 
 Objects count: total of 514 (277 signal objects and 237 control objects)! 
 
