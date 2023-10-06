@@ -27,18 +27,19 @@ Enhancements/fixes/other changes:
 - [loadbanger] added '-fin' flag 
 - [knob] and [numbox~] allow min value greater than max, renamed min/max to lower/upper
 - Improved peak metering for [meter~], meter2~], [meter4~] and [meter8~]
-- Added MC support to [sine~], [cosine~], [fbsine~] and [adsr~].
+- Added MC support to [sine~], [cosine~], [fbsine~], [pm~] and [adsr~].
 - Added internal wavetable lookup instead of trig functions for [sine~], [cosine~], [fbsine~], [sin~] and more stuff (improves efficiency and accuracy).
 - [mono] fixed flush and clear messages.
+- [pm~] added a ratio flag.
 - [conv~] is now a compiled object, which is way more efficient, and the old version wasn't working at all for ages anyway.
 - [gain~], [gain2~] added MIDI 'learn' and 'forget' features.
 - [keypress] fixed toggle flag and a bug where it'd zero the output if another key was pressed.
 - [keymap] added toggle mode to deal with hardware restrictions for polyphony.
-- 5 new objects: [list.inc], [pm2~], [pm4~], [pm6~] and [circuit~].
+- 6 new objects: [list.inc], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
 
-Objects count: total of 514 (277 signal objects and 237 control objects)! 
+Objects count: total of 515 (278 signal objects and 237 control objects)! 
 
-- 295 coded objects (190 signal objects / 105 control objects)
+- 296 coded objects (191 signal objects / 105 control objects)
 - 219 abstractions (87 signal objects / 132 control objects)
 
 --------------------------------------
