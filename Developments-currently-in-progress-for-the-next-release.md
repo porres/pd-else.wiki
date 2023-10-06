@@ -28,7 +28,7 @@ Enhancements/fixes/other changes:
 - [knob] and [numbox~] allow min value greater than max, renamed min/max to lower/upper
 - Improved peak metering for [meter~], meter2~], [meter4~] and [meter8~]
 - Added MC support to [sine~], [cosine~], [fbsine~], [pm~] and [adsr~].
-- Added internal wavetable lookup instead of trig functions for [sine~], [cosine~], [fbsine~], [sin~] and more stuff (improves efficiency and accuracy).
+- Added internal wavetable lookup instead of trig functions for [sine~], [cosine~], [fbsine~], [pm~], [sin~] and more stuff (improves efficiency and accuracy).
 - [mono] fixed flush and clear messages.
 - [pm~] added a ratio flag.
 - [conv~] is now a compiled object, which is way more efficient, and the old version wasn't working at all for ages anyway.
