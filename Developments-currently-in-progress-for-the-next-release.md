@@ -33,6 +33,7 @@ Enhancements/fixes/other changes:
 - [pm~] added a ratio flag.
 - [conv~] is now a compiled object, which is way more efficient, and the old version wasn't working at all for ages anyway.
 - [gain~], [gain2~] added MIDI 'learn' and 'forget' features.
+- [out~] can now take mc input but sums it up.
 - [keypress] fixed toggle flag and a bug where it'd zero the output if another key was pressed.
 - [keymap] added toggle mode to deal with hardware restrictions for polyphony.
 - 9 new objects: [list.inc], [list.seq], [dispatch], [var], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
