@@ -35,12 +35,12 @@ Enhancements/fixes/other changes:
 - [gain~], [gain2~] added MIDI 'learn' and 'forget' features.
 - [keypress] fixed toggle flag and a bug where it'd zero the output if another key was pressed.
 - [keymap] added toggle mode to deal with hardware restrictions for polyphony.
-- 7 new objects: [list.inc], [var], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
+- 9 new objects: [list.inc], [list.seq], [dispatch], [var], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
 
-Objects count: total of 516 (278 signal objects and 238 control objects)! 
+Objects count: total of 518 (278 signal objects and 240 control objects)! 
 
 - 297 coded objects (191 signal objects / 106 control objects)
-- 219 abstractions (87 signal objects / 132 control objects)
+- 221 abstractions (87 signal objects / 134 control objects)
 
 --------------------------------------
 
