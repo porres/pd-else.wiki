@@ -20,6 +20,7 @@ Breaking changes:
 - [rms~] and [peak~], new 'lin' method instead of old ones, -lin flag instead of -db and now default is 'db'
 - [fbsine~] default now is filter on
 - [conv~] is now a compiled object that behaves differently (taking arrays instead of IR audio files)
+- [plaits~]: changed behaviour of trigger mode, now it needs to be active to get audio trigger impulses
 
 Enhancements/fixes/other changes:
 - [adsr~] fixed 'lin' message 
@@ -37,7 +38,6 @@ Enhancements/fixes/other changes:
 - [keypress] fixed toggle flag and a bug where it'd zero the output if another key was pressed.
 - [keymap] added toggle mode to deal with hardware restrictions for polyphony.
 - [note] fixed 'set' message at loadbang.
-- [plaits~]: added autolevel/autotrigger messages/flags.
 - 9 new objects: [list.inc], [list.seq], [dispatch], [var], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
 
 Objects count: total of 518 (278 signal objects and 240 control objects)! 
