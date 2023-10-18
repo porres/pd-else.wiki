@@ -38,6 +38,7 @@ Enhancements/fixes/other changes:
 - [keypress] fixed toggle flag and a bug where it'd zero the output if another key was pressed.
 - [keymap] added toggle mode to deal with hardware restrictions for polyphony.
 - [note] fixed 'set' message at loadbang.
+- [keymap] fixed initialization
 - 9 new objects: [list.inc], [list.seq], [dispatch], [var], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
 
 Objects count: total of 518 (278 signal objects and 240 control objects)! 
