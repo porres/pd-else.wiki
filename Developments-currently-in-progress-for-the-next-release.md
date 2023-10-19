@@ -21,6 +21,7 @@ Breaking changes:
 - [fbsine~] default now is filter on
 - [conv~] is now a compiled object that behaves differently (taking arrays instead of IR audio files)
 - [plaits~]: changed behaviour of trigger mode, now it needs to be active to get audio trigger impulses, there's not a bang input anymore.
+- [pluck~] first 2 inlets inlets swapped back again (yikes), bang trigger and 'gate' message removed, I hope I finally get this right, no other object wen theough so many braeaking changes. 
 
 Enhancements/fixes/other changes:
 - [adsr~] fixed 'lin' message 
@@ -38,6 +39,7 @@ Enhancements/fixes/other changes:
 - [keypress] fixed toggle flag and a bug where it'd zero the output if another key was pressed.
 - [keymap] fixed initializatio, added toggle mode to deal with hardware restrictions for polyphony.
 - [note] fixed 'set' message at loadbang.
+- [pluck~] added new list mode to connect directly to a note message
 - 9 new objects: [list.inc], [list.seq], [dispatch], [var], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
 
 Objects count: total of 518 (278 signal objects and 240 control objects)! 
