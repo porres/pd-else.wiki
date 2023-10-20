@@ -20,7 +20,7 @@ Breaking changes:
 - [rms~] and [peak~], new 'lin' method instead of old ones, -lin flag instead of -db and now default is 'db'
 - [fbsine~] default now is filter on
 - [conv~] is now a compiled object that behaves differently (taking arrays instead of IR audio files)
-- [plaits~]: changed behaviour of trigger mode, now it needs to be active to get audio trigger impulses, there's not a bang input anymore.
+- [plaits~]: changed behaviour of trigger mode, now it needs to be active to get audio trigger impulses, there's not a bang input anymore. Also, now you need to use a new 'vca' method or flag to activate the rightmost input.
 - [pluck~] first 2 inlets inlets swapped back again (yikes), bang trigger and 'gate' message removed, I hope I finally get this right, no other object wen theough so many braeaking changes. 
 
 Enhancements/fixes/other changes:
