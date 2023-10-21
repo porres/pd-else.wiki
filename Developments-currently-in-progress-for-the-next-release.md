@@ -41,12 +41,12 @@ Enhancements/fixes/other changes:
 - [note] fixed 'set' message at loadbang.
 - [pluck~] added new list mode to connect directly to a note on message and support for midi pitch input
 - [plaits~]: added new list mode to connect directly to a note on/off messages
-- 9 new objects: [list.inc], [list.seq], [dispatch], [var], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
+- 11 new objects: [list.inc], [list.seq], [dispatch], [var], [nop~], [send2~], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
 
-Objects count: total of 518 (278 signal objects and 240 control objects)! 
+Objects count: total of 520 (280 signal objects and 240 control objects)! 
 
 - 297 coded objects (191 signal objects / 106 control objects)
-- 221 abstractions (87 signal objects / 134 control objects)
+- 223 abstractions (89 signal objects / 134 control objects)
 
 --------------------------------------
 
