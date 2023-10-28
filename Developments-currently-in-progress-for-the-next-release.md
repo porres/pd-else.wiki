@@ -24,6 +24,7 @@ Breaking changes:
 - [pluck~] first 2 inlets inlets swapped back again (yikes), bang trigger and 'gate' message removed, I hope I finally get this right, no other object wen theough so many braeaking changes. 
 - [adsr~] and [envgen~]: added a new second inlet to retrigger the envelope with impulses. 
 - deleted [osc.mc~], [imp.mc~], [stepnoise.mc~] and [rampnoise.mc~]. 
+- [note.in]/[note.out] big redesign, changed behaviour of '-rel' flag and added '-both' flag
 
 Enhancements/fixes/other changes:
 - [adsr~] fixed 'lin' message 
