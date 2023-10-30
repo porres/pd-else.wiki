@@ -47,10 +47,10 @@ Enhancements/fixes/other changes:
 - [impulse~]: added 'midi' support and soft sync.
 - 11 new objects: [list.inc], [list.seq], [dispatch], [var], [nop~], [send2~], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
 
-Objects count: total of 516 (275 signal objects and 241 control objects)! 
+Objects count: total of 517 (276 signal objects and 241 control objects)! 
 
 - 299 coded objects (192 signal objects / 107 control objects)
-- 217 abstractions (83 signal objects / 134 control objects)
+- 218 abstractions (84 signal objects / 134 control objects)
 
 --------------------------------------
 
