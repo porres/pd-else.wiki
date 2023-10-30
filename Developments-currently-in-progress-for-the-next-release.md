@@ -16,7 +16,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [pmosc~] renamed to [pm~]
+- [pmosc~] renamed to [pm~], mod freq is now 'ratio' of carrier
 - [rms~], [mov.rms~] and [peak~], new 'lin' method instead of old ones, -lin flag instead of -db and now default is 'db'
 - [fbsine~] default now is filter on
 - [conv~] is now a compiled object that behaves differently (taking arrays instead of IR audio files)
