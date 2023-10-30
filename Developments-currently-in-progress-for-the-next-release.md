@@ -1,7 +1,7 @@
 **10th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-This library/tutorial pack version needs at least Pd version 0.54-0 or above!
+This library/tutorial pack version needs at least Pd version 0.54-1 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-rc10/README.md for more details (also available as a PDF in the download). You can also download ELSE directly via Pd (in Help => Find Externals). You can also download the latest hardcode bleeding edge from github actions for the main platforms.
 
@@ -57,6 +57,7 @@ Objects count: total of 517 (276 signal objects and 241 control objects)!
 --------------------------------------
 
 **TUTORIAL:**
-- New examples and revisions to add the new objects in ELSE. Total number of examples is now 507!
+- New examples and revisions to add the new objects and breaking changes in ELSE. 
+- Total number of examples is now 508!
 
 --------------------------------------
