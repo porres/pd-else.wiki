@@ -56,6 +56,6 @@ Objects count: total of 517 (276 signal objects and 241 control objects)!
 --------------------------------------
 
 **TUTORIAL:**
-- New examples and revisions to add the new objects in ELSE. Total number of examples is now 509!
+- New examples and revisions to add the new objects in ELSE. Total number of examples is now 507!
 
 --------------------------------------
