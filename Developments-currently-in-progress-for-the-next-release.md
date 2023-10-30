@@ -42,6 +42,7 @@ Enhancements/fixes/other changes:
 - [keypress] fixed toggle flag and a bug where it'd zero the output if another key was pressed.
 - [keymap] fixed initialization, added toggle mode to deal with hardware restrictions for polyphony.
 - [note] fixed 'set' message at loadbang.
+- [midi.in] and midi.out] added noteoff support 
 - [pluck~] added new list mode to connect directly to a note on message and support for midi pitch input
 - [plaits~]: added new list mode to connect directly to a note on/off messages
 - [impulse~]: added 'midi' support and soft sync.
