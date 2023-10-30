@@ -27,6 +27,7 @@ Breaking changes:
 - [note.in]/[note.out] big redesign, changed behaviour of '-rel' flag and added '-both' flag
 
 Enhancements/fixes/other changes:
+- fixed some errors in the object browser plugin
 - [adsr~] fixed 'lin' message 
 - [maxpeak~] added 'lin' method 
 - [loadbanger] added '-fin' flag 
