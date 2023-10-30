@@ -32,7 +32,7 @@ Enhancements/fixes/other changes:
 - [loadbanger] added '-fin' flag 
 - [knob] and [numbox~] allow min value greater than max, renamed min/max to lower/upper
 - Improved peak metering for [meter~], meter2~], [meter4~] and [meter8~]
-- Added MC support to [sine~], [cosine~], [fbsine~], [pm~] and [adsr~].
+- Added MC support to [sine~], [impulse~], [cosine~], [fbsine~], [pm~] and [adsr~].
 - Added internal wavetable lookup instead of trig functions for [sine~], [cosine~], [fbsine~], [pm~], [sin~] and more stuff (improves efficiency and accuracy).
 - [mono] fixed flush and clear messages.
 - [pm~] added a ratio flag.
@@ -44,6 +44,7 @@ Enhancements/fixes/other changes:
 - [note] fixed 'set' message at loadbang.
 - [pluck~] added new list mode to connect directly to a note on message and support for midi pitch input
 - [plaits~]: added new list mode to connect directly to a note on/off messages
+- [impulse~]: added 'midi' support and soft sync.
 - 11 new objects: [list.inc], [list.seq], [dispatch], [var], [nop~], [send2~], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
 
 Objects count: total of 516 (276 signal objects and 240 control objects)! 
