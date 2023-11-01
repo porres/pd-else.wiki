@@ -47,12 +47,12 @@ Enhancements/fixes/other changes:
 - [pluck~] added new list mode to connect directly to a note on message and support for midi pitch input
 - [plaits~]: added new list mode to connect directly to a note on/off messages
 - [impulse~]: added 'midi' support and soft sync.
-- 11 new objects: [list.inc], [list.seq], [dispatch], [var], [nop~], [send2~], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
+- 12 new objects: [list.inc], [list.seq], [dispatch], [var], [mono~], [nop~], [send2~], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
 
-Objects count: total of 517 (276 signal objects and 241 control objects)! 
+Objects count: total of 518 (277 signal objects and 241 control objects)! 
 
 - 299 coded objects (192 signal objects / 107 control objects)
-- 218 abstractions (84 signal objects / 134 control objects)
+- 219 abstractions (85 signal objects / 134 control objects)
 
 --------------------------------------
 
