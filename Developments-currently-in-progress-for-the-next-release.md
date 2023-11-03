@@ -24,7 +24,8 @@ Breaking changes:
 - [pluck~] first 2 inlets inlets swapped back again (yikes), bang trigger and 'gate' message removed, I hope I finally get this right, no other object wen theough so many braeaking changes. 
 - [adsr~] and [envgen~]: added a new second inlet to retrigger the envelope with impulses. 
 - deleted [osc.mc~], [imp.mc~], [stepnoise.mc~] and [rampnoise.mc~]. 
-- [note.in]/[note.out] big redesign, changed behaviour of '-rel' flag and added '-both' flag
+- [note.in]/[note.out] big redesign, changed behaviour of '-rel' flag and added '-both' flag, it now also listens to connected MIDI devices.
+- [touch.in], [ptouch.in], [bend.in], [pgm.in] now also listens to connected MIDI devices.
 
 Enhancements/fixes/other changes:
 - fixed some errors in the object browser plugin
@@ -47,6 +48,7 @@ Enhancements/fixes/other changes:
 - [pluck~] added new list mode to connect directly to a note on message and support for midi pitch input
 - [plaits~]: added new list mode to connect directly to a note on/off messages, fixed some wrong information and improved the documentation considerably
 - [impulse~]: added 'midi' support and soft sync.
+- [note.in]/[note.out], [touch.in], [ptouch.in], [bend.in], [pgm.in], [midi.in], added 'ext' message and flag to force only listening to external input. 
 - 12 new objects: [list.inc], [list.seq], [dispatch], [var], [mono~], [nop~], [send2~], [fm~], [pm2~], [pm4~], [pm6~] and [circuit~].
 
 Objects count: total of 518 (277 signal objects and 241 control objects)! 
