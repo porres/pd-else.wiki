@@ -16,15 +16,15 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [xagte2~] big redesign, almost a new object, changed inlet order, arguments and behavioureee
+- [xagte2~], [xselect2~] big redesign, almost new objects, changed inlet order, arguments and behaviour
 
 Enhancements/fixes/other changes:
-- [xagte2~] is now circular and has a new spread parameter.
-- 1 new object: [xgate2.mc~]
+- [xagte2~], [xselect2~] are now circular and have a new spread parameter.
+- 2 new objects: [xgate2.mc~] and [xselect2.mc~]
 
-Objects count: total of 519 (278 signal objects and 241 control objects)! 
+Objects count: total of 520 (279 signal objects and 241 control objects)! 
 
-- 300 coded objects (193 signal objects / 107 control objects)
+- 301 coded objects (194 signal objects / 107 control objects)
 - 219 abstractions (85 signal objects / 134 control objects)
 
 --------------------------------------
