@@ -16,10 +16,10 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- not yet
+- [xagte2~] big redesign, almost a new object.
 
 Enhancements/fixes/other changes:
-- no new objects yet.
+- [xagte2~] is now circular and has a new spread parameter.
 
 Objects count: total of 518 (277 signal objects and 241 control objects)! 
 
