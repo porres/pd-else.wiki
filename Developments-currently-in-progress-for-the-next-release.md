@@ -23,6 +23,7 @@ Enhancements/fixes/other changes:
 - [xgate.mc~] can now also route more than one channel
 - [xselect.mc~] can now also set -n flag as a message 
 - [xgate.mc~] can now set number of out channels as a message as well
+- [rand.f~] fixed range bug
 - 2 new objects: [xgate2.mc~] and [xselect2.mc~]
 
 Objects count: total of 520 (279 signal objects and 241 control objects)! 
