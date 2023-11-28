@@ -20,6 +20,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [xagte2~], [xselect2~] are now circular and have a new spread parameter.
+- [xgate.mc~] can now also route more than one channel
 - 2 new objects: [xgate2.mc~] and [xselect2.mc~]
 
 Objects count: total of 520 (279 signal objects and 241 control objects)! 
