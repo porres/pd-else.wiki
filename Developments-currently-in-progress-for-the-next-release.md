@@ -17,6 +17,8 @@ CHANGELOG:
 
 Breaking changes:
 - [xagte2~], [xselect2~] big redesign, almost new objects, changed inlet order, arguments and behaviour
+- [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
+- [note2dur] renamed to [notedur] 
 
 Enhancements/fixes/other changes:
 - [xagte2~], [xselect2~] are now circular and have a new spread parameter.
@@ -26,6 +28,7 @@ Enhancements/fixes/other changes:
 - [rand.f~] fixed range bug
 - [autotune] added support for lists
 - added MC awareness and caapbilities to [pan2~]
+- [note2midi] and [midi2note] added support for quarter tones
 - 2 new objects: [xgate2.mc~] and [xselect2.mc~]
 
 Objects count: total of 520 (279 signal objects and 241 control objects)! 
