@@ -26,7 +26,7 @@ Enhancements/fixes/other changes:
 - [xselect.mc~] can now also set -n flag as a message 
 - [xgate.mc~] can now set number of out channels as a message as well
 - [rand.f~] fixed range bug
-- [autotune] added support for lists
+- [autotune], [autotune2], [retune] -> added support for lists
 - added MC awareness and caapbilities to [pan2~]
 - [note2midi] and [midi2note] added support for quarter tones
 - 2 new objects: [xgate2.mc~] and [xselect2.mc~]
