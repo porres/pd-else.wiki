@@ -31,10 +31,10 @@ Enhancements/fixes/other changes:
 - [note2midi] and [midi2note] added support for quarter tones
 - 2 new objects: [xgate2.mc~] and [xselect2.mc~]
 
-Objects count: total of 520 (279 signal objects and 241 control objects)! 
+Objects count: total of 521 (279 signal objects and 242 control objects)! 
 
 - 301 coded objects (194 signal objects / 107 control objects)
-- 219 abstractions (85 signal objects / 134 control objects)
+- 220 abstractions (85 signal objects / 135 control objects)
 
 --------------------------------------
 
