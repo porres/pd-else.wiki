@@ -31,7 +31,7 @@ Enhancements/fixes/other changes:
 - [autotune], [autotune2], [retune] -> added support for lists
 - added MC awareness and caapbilities to [pan2~]
 - [note2midi] and [midi2note] added support for quarter tones
-- [mtx.ctl] fixed embed bug
+- [mtx.ctl] and [drum.seq] fixed embed bugs
 - 2 new objects: [xgate2.mc~] and [xselect2.mc~]
 
 Objects count: total of 521 (279 signal objects and 242 control objects)! 
