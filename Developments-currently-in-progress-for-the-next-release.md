@@ -32,7 +32,8 @@ Enhancements/fixes/other changes:
 - added MC awareness and caapbilities to [pan2~]
 - [note2midi] and [midi2note] added support for quarter tones
 - [mtx.ctl] and [drum.seq] fixed embed bugs
-- 2 new objects: [xgate2.mc~] and [xselect2.mc~]
+- [chance~] now has a list method and a 2nd inlet for 1 arg and it all works like [chance] now
+2 new objects: [xgate2.mc~] and [xselect2.mc~]
 
 Objects count: total of 521 (279 signal objects and 242 control objects)! 
 
