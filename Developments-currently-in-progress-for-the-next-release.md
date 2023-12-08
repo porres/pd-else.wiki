@@ -34,6 +34,7 @@ Enhancements/fixes/other changes:
 - [mtx.ctl] and [drum.seq] fixed embed bugs
 - [keyboard] added 'show' and 'play' methods
 - [chance~] now has a list method and a 2nd inlet for 1 arg and it all works like [chance] now
+- [wavetable~] fixed offset without interpolation
 2 new objects: [xgate2.mc~] and [xselect2.mc~]
 
 Objects count: total of 521 (279 signal objects and 242 control objects)! 
