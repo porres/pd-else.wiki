@@ -20,6 +20,7 @@ Breaking changes:
 - [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
 - [note2dur] renamed to [notedur] 
 - [noisegate~] added release time in ms
+- [wavetable~] removed 'offset' and 'size'
 
 Enhancements/fixes/other changes:
 - [xagte2~], [xselect2~] are now circular and have a new spread parameter.
@@ -34,8 +35,9 @@ Enhancements/fixes/other changes:
 - [mtx.ctl] and [drum.seq] fixed embed bugs
 - [keyboard] added 'show' and 'play' methods
 - [chance~] now has a list method and a 2nd inlet for 1 arg and it all works like [chance] now
-- [wavetable~] fixed offset without interpolation
-2 new objects: [xgate2.mc~] and [xselect2.mc~]
+- [wavetable~] added slice parameter and inlet for crossfading beteen slices. Also fixed offset without interpolation
+- [xfade~] and [xfade.mc~] added linear crossfading
+3 new objects: [xgate2.mc~], [xselect2.mc~] and [sendmidi]
 
 Objects count: total of 521 (279 signal objects and 242 control objects)! 
 
