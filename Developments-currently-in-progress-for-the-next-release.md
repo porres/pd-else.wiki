@@ -20,7 +20,7 @@ Breaking changes:
 - [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
 - [note2dur] renamed to [notedur] 
 - [noisegate~] added release time in ms
-- [wavetable~] removed 'offset' and 'size'
+- [wavetable~] and [bl.wavetable~] removed 'offset' and 'size'
 
 Enhancements/fixes/other changes:
 - [xagte2~], [xselect2~] are now circular and have a new spread parameter.
