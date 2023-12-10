@@ -39,6 +39,7 @@ Enhancements/fixes/other changes:
 - [wavetable~] added slice parameter and inlet for crossfading beteen slices. Also fixed offset without interpolation
 - [xfade~] and [xfade.mc~] added linear crossfading
 - [gendyn~] added signal input for center freq in hz, added 'bw' and 'cents' methods.
+- [op] added support for lists in 2nd inlet
 3 new objects: [xgate2.mc~], [xselect2.mc~] and [sendmidi]
 
 Objects count: total of 521 (279 signal objects and 242 control objects)! 
