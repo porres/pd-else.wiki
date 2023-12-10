@@ -22,6 +22,7 @@ Breaking changes:
 - [noisegate~] added release time in ms
 - [wavetable~] and [bl.wavetable~] removed 'offset' and 'size'
 - [canvas.file] renamed to [findfile]
+- [conv~] swapped args order
 
 Enhancements/fixes/other changes:
 - [xagte2~], [xselect2~] are now circular and have a new spread parameter.
