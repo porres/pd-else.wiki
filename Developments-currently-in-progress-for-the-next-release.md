@@ -21,6 +21,7 @@ Breaking changes:
 - [note2dur] renamed to [notedur] 
 - [noisegate~] added release time in ms
 - [wavetable~] and [bl.wavetable~] removed 'offset' and 'size'
+- [canvas.file] renamed to [findfile]
 
 Enhancements/fixes/other changes:
 - [xagte2~], [xselect2~] are now circular and have a new spread parameter.
