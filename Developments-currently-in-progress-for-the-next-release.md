@@ -41,7 +41,8 @@ Enhancements/fixes/other changes:
 - [xfade~] and [xfade.mc~] added linear crossfading
 - [gendyn~] added signal input for center freq in hz, added 'bw' and 'cents' methods.
 - [op] added support for lists in 2nd inlet
-- [fold~] and [wrap2~] added signal support (and also multichannel support) for 2nd inlets
+- [crusher~] added support for signal input in secondary inlets
+- [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
 - [knob] fixed flags issues
 3 new objects: [xgate2.mc~], [xselect2.mc~] and [sendmidi]
 
