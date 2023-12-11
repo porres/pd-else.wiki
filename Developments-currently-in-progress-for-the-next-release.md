@@ -41,6 +41,7 @@ Enhancements/fixes/other changes:
 - [xfade~] and [xfade.mc~] added linear crossfading
 - [gendyn~] added signal input for center freq in hz, added 'bw' and 'cents' methods.
 - [op] added support for lists in 2nd inlet
+- [fold~] added signal support (and also multichannel support) for 2nd inlets
 3 new objects: [xgate2.mc~], [xselect2.mc~] and [sendmidi]
 
 Objects count: total of 521 (279 signal objects and 242 control objects)! 
