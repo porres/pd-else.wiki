@@ -42,6 +42,7 @@ Enhancements/fixes/other changes:
 - [gendyn~] added signal input for center freq in hz, added 'bw' and 'cents' methods.
 - [op] added support for lists in 2nd inlet
 - [fold~] and [wrap2~] added signal support (and also multichannel support) for 2nd inlets
+- [knob] fixed flags issues
 3 new objects: [xgate2.mc~], [xselect2.mc~] and [sendmidi]
 
 Objects count: total of 521 (279 signal objects and 242 control objects)! 
