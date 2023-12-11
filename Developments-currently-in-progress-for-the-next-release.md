@@ -18,7 +18,7 @@ CHANGELOG:
 Breaking changes:
 - [xagte2~], [xselect2~] big redesign, almost new objects, changed inlet order, arguments and behaviour
 - [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
-- [note2dur] renamed to [notedur] 
+- [note2dur] renamed to [notedur2ratio] 
 - [noisegate~] added release time in ms
 - [wavetable~] and [bl.wavetable~] removed 'offset' and 'size'
 - [canvas.file] renamed to [findfile]
