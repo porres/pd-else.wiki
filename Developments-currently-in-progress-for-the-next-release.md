@@ -32,7 +32,7 @@ Enhancements/fixes/other changes:
 - [rand.f~] fixed range bug
 - [sine~], [impulse~], added 'set' message to set a single frequency channel
 - [autotune], [autotune2], [retune] -> added support for lists
-- added MC awareness and caapbilities to [pan2~], [mix2~] and [mix4~]
+- added MC awareness and caapbilities to [pan2~], [pan4~], [mix2~] and [mix4~]
 - [note2midi] and [midi2note] added support for quarter tones
 - [mtx.ctl] and [drum.seq] fixed embed bugs
 - [keyboard] added 'show' and 'play' methods
