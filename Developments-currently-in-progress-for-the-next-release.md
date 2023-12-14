@@ -16,7 +16,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [xagte2~], [xselect2~] big redesign, almost new objects, changed inlet order, arguments and behaviour
+- [xgate2~], [xselect2~] big redesign, almost new objects, changed inlet order and stuff
 - [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
 - [note2dur] renamed to [notedur2ratio] 
 - [noisegate~] added release time in ms
@@ -32,7 +32,7 @@ Enhancements/fixes/other changes:
 - [rand.f~] fixed range bug
 - [sine~], [impulse~], added 'set' message to set a single frequency channel
 - [autotune], [autotune2], [retune] -> added support for lists
-- added MC awareness and caapbilities to [pan2~], [pan4~], [mix2~] and [mix4~]
+- added MC awareness and capabilities to [pan2~], [pan4~], [mix2~] and [mix4~]
 - [note2midi] and [midi2note] added support for quarter tones
 - [mtx.ctl] and [drum.seq] fixed embed bugs
 - [keyboard] added 'show' and 'play' methods
@@ -44,6 +44,7 @@ Enhancements/fixes/other changes:
 - [crusher~] added support for signal input in secondary inlets
 - [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
 - [knob] fixed flags issues
+- [xgate2~] added spread parameter and allow crossfading to silence when out of range
 3 new objects: [xgate2.mc~], [xselect2.mc~] and [sendmidi]
 
 Objects count: total of 521 (279 signal objects and 242 control objects)! 
