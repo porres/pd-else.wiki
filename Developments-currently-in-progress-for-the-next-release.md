@@ -21,7 +21,7 @@ Breaking changes:
 - [note2dur] renamed to [notedur2ratio] 
 - [noisegate~] added release time in ms
 - [wavetable~] and [bl.wavetable~] removed 'offset' and 'size'
-- [canvas.file] renamed to [findfile]
+- [canvas.file] renamed to [findfile] (this object will be removed anyway as soon as Pd's [file which] is updated in Pd, so forget it...
 - [conv~] swapped args order
 
 Enhancements/fixes/other changes:
