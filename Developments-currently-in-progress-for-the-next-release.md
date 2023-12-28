@@ -23,6 +23,7 @@ Breaking changes:
 - [wavetable~] and [bl.wavetable~] removed 'offset' and 'size'
 - [canvas.file] renamed to [findfile] (this object will be removed anyway as soon as Pd's [file which] is updated in Pd, so forget it...
 - [conv~] swapped args order
+- [mtx~] 'fade' renamed to 'ramp'
 
 Enhancements/fixes/other changes:
 - [xagte2~], [xselect2~] are now circular and have a new spread parameter.
