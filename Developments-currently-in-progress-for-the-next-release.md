@@ -46,7 +46,7 @@ Enhancements/fixes/other changes:
 - [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
 - [knob] fixed flags issues
 - [xgate2~] added spread parameter and allow crossfading to silence when out of range
-- [mtx~] added gain value so you can connect knobs
+- [mtx~] added gain value so you can connect knobs, added print message, it now prints/dumps target values, not current
 - 5 new objects: [xgate2.mc~], [xselect2.mc~], [pan~], [pan.mc~] and [sendmidi]
 
 Objects count: total of 523 (281 signal objects and 242 control objects)! 
