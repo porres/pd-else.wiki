@@ -23,7 +23,7 @@ Breaking changes:
 - [wavetable~] and [bl.wavetable~] removed 'offset' and 'size'
 - [canvas.file] renamed to [findfile] (this object will be removed anyway as soon as Pd's [file which] is updated in Pd, so forget it...
 - [conv~] swapped args order
-- [mtx~] 'fade' renamed to 'ramp', gain input is now not just on <non zero> and off <zero>
+- [mtx~] removed dump outlet, 'fade' renamed to 'ramp', gain input is now not just on <non zero> and off <zero>
 
 Enhancements/fixes/other changes:
 - [xagte2~], [xselect2~] are now circular and have a new spread parameter.
@@ -46,7 +46,7 @@ Enhancements/fixes/other changes:
 - [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
 - [knob] fixed flags issues
 - [xgate2~] added spread parameter and allow crossfading to silence when out of range
-- [mtx~] added gain value so you can connect knobs, added print message, it now prints/dumps target values, not current
+- [mtx~] added gain value so you can connect knobs, added print message.
 - 5 new objects: [xgate2.mc~], [xselect2.mc~], [pan~], [pan.mc~] and [sendmidi]
 
 Objects count: total of 523 (281 signal objects and 242 control objects)! 
