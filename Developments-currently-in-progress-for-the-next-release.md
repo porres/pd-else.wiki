@@ -16,6 +16,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [pan8~] removed, use the new [pan~] object now
 - [xgate2~], [xselect2~] big redesign, almost new objects, changed inlet order and stuff
 - [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
 - [note2dur] renamed to [notedur2ratio] 
@@ -47,11 +48,11 @@ Enhancements/fixes/other changes:
 - [knob] fixed flags issues
 - [xgate2~] added spread parameter and allow crossfading to silence when out of range
 - [mtx~] added gain value so you can connect knobs, added print message.
-- 5 new objects: [xgate2.mc~], [xselect2.mc~], [pan~], [pan.mc~] and [sendmidi]
+- 6 new objects: [xgate2.mc~], [xselect2.mc~],  [mtx.mc~], [pan~], [pan.mc~] and [sendmidi]
 
-Objects count: total of 523 (281 signal objects and 242 control objects)! 
+Objects count: total of 524 (282 signal objects and 242 control objects)! 
 
-- 303 coded objects (197 signal objects / 107 control objects)
+- 303 coded objects (198 signal objects / 107 control objects)
 - 220 abstractions (85 signal objects / 135 control objects)
 
 --------------------------------------
