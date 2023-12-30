@@ -48,7 +48,7 @@ Enhancements/fixes/other changes:
 - [knob] fixed flags issues
 - [xgate2~] added spread parameter and allow crossfading to silence when out of range
 - [mtx~] added gain value so you can connect knobs, added print message.
-- 6 new objects: [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [pan~], [pan.mc~] and [sendmidi]
+- 5 new objects: [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [pan~] and [sendmidi]
 
 Objects count: total of 522 (281 signal objects and 242 control objects)! 
 
