@@ -50,10 +50,10 @@ Enhancements/fixes/other changes:
 - [mtx~] added gain value so you can connect knobs, added print message.
 - 5 new objects: [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [pan~] and [sendmidi]
 
-Objects count: total of 522 (281 signal objects and 242 control objects)! 
+Objects count: total of 522 (280 signal objects and 242 control objects)! 
 
 - 303 coded objects (196 signal objects / 107 control objects)
-- 220 abstractions (85 signal objects / 135 control objects)
+- 219 abstractions (84 signal objects / 135 control objects)
 
 --------------------------------------
 
