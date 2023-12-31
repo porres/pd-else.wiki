@@ -34,9 +34,8 @@ Enhancements/fixes/other changes:
 - [rand.f~] fixed range bug
 - [sine~], [impulse~], added 'set' message to set a single frequency channel
 - [autotune], [autotune2], [retune] -> added support for lists
-- added MC awareness and capabilities to [pan2~], [pan4~], [mix2~] and [mix4~]
+- added MC awareness and capabilities to [pan2~], [pan4~], [mix2~], [balance~] and [mix4~]
 - [note2midi] and [midi2note] added support for quarter tones
-- [mtx.ctl] and [drum.seq] fixed embed bugs
 - [keyboard] added 'show' and 'play' methods
 - [chance~] now has a list method and a 2nd inlet for 1 arg and it all works like [chance] now
 - [wavetable~] added slice parameter and inlet for crossfading beteen slices. Also fixed offset without interpolation
@@ -47,6 +46,7 @@ Enhancements/fixes/other changes:
 - [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
 - [knob] fixed flags issues
 - [xgate2~] added spread parameter and allow crossfading to silence when out of range
+- [mtx.ctl] and [drum.seq] fixed embed bugs
 - [mtx~] added gain value so you can connect knobs, added print message.
 - 5 new objects: [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [pan~] and [sendmidi]
 
