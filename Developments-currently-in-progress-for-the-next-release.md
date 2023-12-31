@@ -44,7 +44,7 @@ Enhancements/fixes/other changes:
 - [op] added support for lists in 2nd inlet
 - [crusher~] added support for signal input in secondary inlets
 - [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
-- [knob] fixed flags issues
+- [knob] fixed flags issues, outline is now on by defaulta
 - [xgate2~] added spread parameter and allow crossfading to silence when out of range
 - [mtx.ctl] and [drum.seq] fixed embed bugs
 - [mtx~] added gain value so you can connect knobs, added print message.
