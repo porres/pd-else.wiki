@@ -17,13 +17,13 @@ CHANGELOG:
 
 Breaking changes:
 - [pan8~] removed, use the new [pan~] object now
-- [xgate2~], [xselect2~] big redesign, almost new objects, changed inlet order and stuff
 - [autofade~] and [autofade2~], changed inlet order, gate is now the rightmost, for consistency
+- [xgate2~], [xselect2~] big redesign, almost new objects, also changed inlet order for consistency and stuff
 - [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
 - [note2dur] renamed to [notedur2ratio] 
+- [canvas.file] renamed to [findfile] (this object will quite likely be removed anyway as soon as Pd's [file which] is updated in Pd, so forget about it already...
 - [noisegate~] added release time in ms
 - [wavetable~] and [bl.wavetable~] removed 'offset' and 'size'
-- [canvas.file] renamed to [findfile] (this object will be removed anyway as soon as Pd's [file which] is updated in Pd, so forget it...
 - [conv~] swapped args order
 - [mtx~] removed dump outlet, 'fade' renamed to 'ramp', gain input is now not just on <non zero> and off <zero>
 
