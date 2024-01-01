@@ -18,6 +18,7 @@ CHANGELOG:
 Breaking changes:
 - [pan8~] removed, use the new [pan~] object now
 - [xgate2~], [xselect2~] big redesign, almost new objects, changed inlet order and stuff
+- [autofade~] and [autofade2~], changed inlet order, gate is now the rightmost, for consistency
 - [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
 - [note2dur] renamed to [notedur2ratio] 
 - [noisegate~] added release time in ms
