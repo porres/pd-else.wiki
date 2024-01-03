@@ -49,12 +49,12 @@ Enhancements/fixes/other changes:
 - [xgate2~] added spread parameter and allow crossfading to silence when out of range
 - [mtx.ctl] and [drum.seq] fixed embed bugs
 - [mtx~] added gain value so you can connect knobs, added print message.
-- 5 new objects: [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [pan~] and [sendmidi]
+- 6 new objects: [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [pan~], [abs.pd~] and [sendmidi]
 
-Objects count: total of 522 (280 signal objects and 242 control objects)! 
+Objects count: total of 523 (281 signal objects and 242 control objects)! 
 
 - 303 coded objects (196 signal objects / 107 control objects)
-- 219 abstractions (84 signal objects / 135 control objects)
+- 220 abstractions (85 signal objects / 135 control objects)
 
 --------------------------------------
 
