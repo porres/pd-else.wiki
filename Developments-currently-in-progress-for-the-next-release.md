@@ -26,6 +26,7 @@ Breaking changes:
 - [wavetable~] and [bl.wavetable~] removed 'offset' and 'size'
 - [conv~] swapped args order
 - [mtx~] removed dump outlet, 'fade' renamed to 'ramp', gain input is now not just on <non zero> and off <zero>
+- [mtx.ctl] changed output for export message 
 
 Enhancements/fixes/other changes:
 - [xagte2~], [xselect2~] are now circular and have a new spread parameter.
