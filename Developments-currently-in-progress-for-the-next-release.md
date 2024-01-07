@@ -17,7 +17,7 @@ CHANGELOG:
 
 Breaking changes:
 - [pan8~] removed, use the new [pan~] object now
-- [autofade~] and [autofade2~], changed inlet order, gate is now the rightmost, for consistency
+- [autofade~] and [autofade2~], changed inlet order, gate is now the rightmost, for consistency. Removed status output cause that was kinda really stupid. Fade-in/out work better now by the way.
 - [xgate2~], [xselect2~] big redesign, almost new objects, also changed inlet order for consistency and stuff
 - [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
 - [note2dur] renamed to [notedur2ratio] 
@@ -46,7 +46,7 @@ Enhancements/fixes/other changes:
 - [op] added support for lists in 2nd inlet
 - [crusher~] added support for signal input in secondary inlets
 - [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
-- [knob] fixed flags issues, outline is now on by defaulta
+- [knob] fixed flags issues, outline is now on by default
 - [xgate2~] added spread parameter and allow crossfading to silence when out of range
 - [mtx.ctl] and [drum.seq] fixed embed bugs
 - [mtx~] added gain value so you can connect knobs, added print message.
