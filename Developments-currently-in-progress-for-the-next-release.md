@@ -36,7 +36,7 @@ Enhancements/fixes/other changes:
 - [rand.f~] fixed range bug
 - [sine~], [impulse~], added 'set' message to set a single frequency channel
 - [autotune], [autotune2], [retune] -> added support for lists
-- added MC awareness and capabilities to [fader~], [pan2~], [pan4~], [mix2~], [balance~] and [mix4~]
+- added MC awareness and capabilities to [fader~], [autofade~], [autofade2~], [pan2~], [pan4~], [mix2~], [balance~] and [mix4~]
 - [note2midi] and [midi2note] added support for quarter tones
 - [keyboard] added 'show' and 'play' methods
 - [chance~] now has a list method and a 2nd inlet for 1 arg and it all works like [chance] now
