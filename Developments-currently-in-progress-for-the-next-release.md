@@ -30,26 +30,26 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [xagte2~], [xselect2~] are now circular and have a new spread parameter.
-- [xgate.mc~] can now also route more than one channel
+- [xgate.mc~] can now also route more than one channel and can now set number of out channels as a message as well
 - [xselect.mc~] can now also set -n flag as a message 
-- [xgate.mc~] can now set number of out channels as a message as well
+- [spread~] and [spread.mc~] added spread parameter
+- [xgate2~] added spread parameter and allow crossfading to silence when out of range
+- [mtx~] added gain value so you can connect knobs, added print message.
+- [xfade~] and [xfade.mc~] added linear crossfading
+- [mtx.ctl] and [drum.seq] fixed embed bugs
+- [knob] fixed flags issues, outline is now on by default
 - [rand.f~] fixed range bug
 - [sine~], [impulse~], added 'set' message to set a single frequency channel
 - [autotune], [autotune2], [retune] -> added support for lists
-- added MC awareness and capabilities to [fader~], [pan2~], [pan4~], [mix2~], [balance~] and [mix4~]
 - [note2midi] and [midi2note] added support for quarter tones
 - [keyboard] added 'show' and 'play' methods
 - [chance~] now has a list method and a 2nd inlet for 1 arg and it all works like [chance] now
 - [wavetable~] added slice parameter and inlet for crossfading beteen slices. Also fixed offset without interpolation
-- [xfade~] and [xfade.mc~] added linear crossfading
 - [gendyn~] added signal input for center freq in hz, added 'bw' and 'cents' methods.
 - [op] added support for lists in 2nd inlet
 - [crusher~] added support for signal input in secondary inlets
-- [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
-- [knob] fixed flags issues, outline is now on by default
-- [xgate2~] added spread parameter and allow crossfading to silence when out of range
-- [mtx.ctl] and [drum.seq] fixed embed bugs
-- [mtx~] added gain value so you can connect knobs, added print message.
+- [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets as well
+- added MC awareness and capabilities to [fader~], [pan2~], [pan4~], [mix2~], [balance~] and [mix4~]
 - 9 new objects: [pan~], [pan.mc~], [autofade.mc~], [autofade2.mc~], [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [abs.pd~] and [sendmidi]
 
 Objects count: total of 526 (284 signal objects and 242 control objects)! 
