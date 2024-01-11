@@ -29,11 +29,11 @@ Breaking changes:
 - [mtx.ctl] changed output for export message 
 
 Enhancements/fixes/other changes:
-- [xagte2~], [xselect2~] are now circular and have a new spread parameter.
+- [xgate2~] added spread parameter and allow crossfading to silence when out of range
 - [xgate.mc~] can now also route more than one channel and can now set number of out channels as a message as well
+- [xselect2~] has a new spread parameter and is now either circular or crossfades to silence when out of range.
 - [xselect.mc~] can now also set -n flag as a message 
 - [spread~] and [spread.mc~] added spread parameter
-- [xgate2~] added spread parameter and allow crossfading to silence when out of range
 - [mtx~] added gain value so you can connect knobs, added print message.
 - [xfade~] and [xfade.mc~] added linear crossfading
 - [mtx.ctl] and [drum.seq] fixed embed bugs
