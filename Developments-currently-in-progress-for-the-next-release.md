@@ -19,36 +19,36 @@ Breaking changes:
 - [pan8~] removed, use the new [pan~] object now
 - [autofade~] and [autofade2~], changed inlet order, gate is now the rightmost, for consistency. Removed status output cause that was kinda really stupid. Fade-in/out work better now by the way.
 - [xgate2~], [xselect2~] big redesign, almost new objects, also changed inlet order for consistency and stuff
+- [mtx~] removed dump outlet, 'fade' renamed to 'ramp', gain input is now not just on <non zero> and off <zero>
+- [mtx.ctl] changed output for export message 
 - [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
 - [note2dur] renamed to [notedur2ratio] 
 - [canvas.file] renamed to [findfile] (this object will quite likely be removed anyway as soon as Pd's [file which] is updated in Pd, so forget about it already...
 - [noisegate~] added release time in ms
 - [wavetable~] and [bl.wavetable~] removed 'offset' and 'size'
 - [conv~] swapped args order
-- [mtx~] removed dump outlet, 'fade' renamed to 'ramp', gain input is now not just on <non zero> and off <zero>
-- [mtx.ctl] changed output for export message 
 
 Enhancements/fixes/other changes:
+- [xfade~] and [xfade.mc~] added linear crossfading
 - [xgate2~] added spread parameter and allow crossfading to silence when out of range
-- [xgate.mc~] can now also route more than one channel and can now set number of out channels as a message as well
 - [xselect2~] has a new spread parameter and is now either circular or crossfades to silence when out of range.
+- [xgate.mc~] can now also route more than one channel and can now set number of out channels as a message as well
 - [xselect.mc~] can now also set -n flag as a message 
 - [spread~] and [spread.mc~] added spread parameter
 - [mtx~] added gain value so you can connect knobs, added print message.
-- [xfade~] and [xfade.mc~] added linear crossfading
 - [mtx.ctl] and [drum.seq] fixed embed bugs
 - [knob] fixed flags issues, outline is now on by default
 - [rand.f~] fixed range bug
 - [sine~], [impulse~], added 'set' message to set a single frequency channel
-- [autotune], [autotune2], [retune] -> added support for lists
+- [autotune], [autotune2], [retune], added support for lists
 - [note2midi] and [midi2note] added support for quarter tones
 - [keyboard] added 'show' and 'play' methods
 - [chance~] now has a list method and a 2nd inlet for 1 arg and it all works like [chance] now
-- [wavetable~] added slice parameter and inlet for crossfading beteen slices. Also fixed offset without interpolation
+- [wavetable~] added slice parameter and inlet for crossfading between slices.
 - [gendyn~] added signal input for center freq in hz, added 'bw' and 'cents' methods.
 - [op] added support for lists in 2nd inlet
 - [crusher~] added support for signal input in secondary inlets
-- [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets as well
+- [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
 - added MC awareness and capabilities to [fader~], [pan2~], [pan4~], [mix2~], [balance~] and [mix4~]
 - 9 new objects: [pan~], [pan.mc~], [autofade.mc~], [autofade2.mc~], [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [abs.pd~] and [sendmidi]
 
