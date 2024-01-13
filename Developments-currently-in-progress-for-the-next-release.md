@@ -54,11 +54,11 @@ Enhancements/fixes/other changes:
 - [crusher~] added support for signal input in secondary inlets
 - [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
 - added MC awareness and capabilities to [fader~], [pan2~], [pan4~], [mix2~], [balance~] and [mix4~]
-- 9 new objects: [pan~], [pan.mc~], [autofade.mc~], [autofade2.mc~], [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [abs.pd~] and [sendmidi]
+- 10 new objects: [wt2d~], [pan~], [pan.mc~], [autofade.mc~], [autofade2.mc~], [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [abs.pd~] and [sendmidi]
 
-Objects count: total of 526 (284 signal objects and 242 control objects)! 
+Objects count: total of 527 (285 signal objects and 242 control objects)! 
 
-- 306 coded objects (199 signal objects / 107 control objects)
+- 307 coded objects (200 signal objects / 107 control objects)
 - 220 abstractions (85 signal objects / 135 control objects)
 
 --------------------------------------
