@@ -29,6 +29,8 @@ Breaking changes:
 - [conv~] swapped args order
 
 Enhancements/fixes/other changes:
+- fix crash of some objects in arm mac: [lfnoise~], [dust~], [dust2~], [rand.f~], [rand.i~], [pgm.in] and [ptouch.in] (these last two got fix by unkown reasons).
+- [midi.learn] fixed (it wasn't working at all)
 - [xfade~] and [xfade.mc~] added linear crossfading
 - [xgate2~] added spread parameter and allow crossfading to silence when out of range
 - [xselect2~] has a new spread parameter and is now either circular or crossfades to silence when out of range.
