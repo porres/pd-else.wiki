@@ -49,6 +49,7 @@ Enhancements/fixes/other changes:
 - [wavetable~] added slice parameter and inlet for crossfading between slices.
 - [gendyn~] added signal input for center freq in hz, added 'bw' and 'cents' methods.
 - [op] added support for lists in 2nd inlet
+- [sequencer], set message now works when [sequencer] is initialized without arguments, and sequence defults to 0 now.
 - [crusher~] added support for signal input in secondary inlets
 - [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
 - added MC awareness and capabilities to [fader~], [pan2~], [pan4~], [mix2~], [balance~] and [mix4~]
