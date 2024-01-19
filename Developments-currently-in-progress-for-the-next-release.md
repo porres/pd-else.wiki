@@ -19,6 +19,7 @@ Breaking changes:
 - [pan8~] removed, use the new [pan~] object now
 - [autofade~] and [autofade2~], changed inlet order, gate is now the rightmost, for consistency. Removed status output cause that was kinda really stupid. Fade-in/out work better now by the way.
 - [xgate2~], [xselect2~] big redesign, almost new objects, also changed inlet order for consistency and stuff
+- [tabwriter~] changed inlet order, gate is now the rightmost, for consistency. Changed some flags. 
 - [mtx~] removed dump outlet, 'fade' renamed to 'ramp', gain input is now not just on <non zero> and off <zero>
 - [mtx.ctl] changed output for export message 
 - [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
@@ -53,6 +54,7 @@ Enhancements/fixes/other changes:
 - [sequencer], set message now works when [sequencer] is initialized without arguments, and sequence defults to 0 now.
 - [crusher~] added support for signal input in secondary inlets
 - [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
+- [tabwriter~] added index mode to set index to record to with a signal
 - added MC awareness and capabilities to [fader~], [pan2~], [pan4~], [mix2~], [balance~] and [mix4~]
 - 10 new objects: [wt2d~], [pan~], [pan.mc~], [autofade.mc~], [autofade2.mc~], [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [abs.pd~] and [sendmidi]
 
