@@ -67,8 +67,8 @@ Objects count: total of 527 (285 signal objects and 242 control objects)!
 
 **TUTORIAL:**
 - New examples and revisions to add the new objects, features and breaking changes in ELSE. 
-- New chapter on Wavetable Synthesis (with wavetable scanning, vector synthesis and stuff). 
-- Explanation about 'spread' in routing objects
-- Total number of examples is now 513!
+- New chapter on Wavetable Synthesis (with wavetable scanning, vector synthesis, wave terrain and stuff). 
+- Revision and improvement of panning/routing section. Explanation about 'spread' in routing objects.
+- Total number of examples is now 514!
 
 --------------------------------------
