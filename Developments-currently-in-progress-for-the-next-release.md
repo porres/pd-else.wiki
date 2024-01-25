@@ -19,6 +19,7 @@ Breaking changes:
 - [pan8~] removed, use the new [pan~] object now
 - [autofade~] and [autofade2~], changed inlet order, gate is now the rightmost, for consistency. Removed status output cause that was kinda really stupid. Fade-in/out work better now by the way.
 - [xgate2~], [xselect2~] big redesign, almost new objects, also changed inlet order for consistency and stuff
+- [rec.file~] also changed inlet order, removed 1st control input, for consistency and stuff as well
 - [tabwriter~] changed inlet order, gate is now the rightmost, for consistency. Changed some flags. 
 - [mtx~] removed dump outlet, 'fade' renamed to 'ramp', gain input is now not just on <non zero> and off <zero>
 - [mtx.ctl] changed output for export message 
