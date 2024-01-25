@@ -41,7 +41,7 @@ Enhancements/fixes/other changes:
 - [spread~] and [spread.mc~] added spread parameter
 - [mtx~] added gain value so you can connect knobs, added print message.
 - [mtx.ctl] and [drum.seq] fixed embed bugs
-- [knob] fixed flags issues, outline is now on by default
+- [knob] fixed flags issues, a tcl/tk error and outline is now on by default
 - [numbox~] fixed 'init' value in properties
 - [rand.f~] fixed range bug
 - [sine~], [impulse~], added 'set' message to set a single frequency channel
