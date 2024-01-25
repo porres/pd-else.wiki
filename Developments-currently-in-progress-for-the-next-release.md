@@ -41,6 +41,7 @@ Enhancements/fixes/other changes:
 - [mtx~] added gain value so you can connect knobs, added print message.
 - [mtx.ctl] and [drum.seq] fixed embed bugs
 - [knob] fixed flags issues, outline is now on by default
+- [numbox~] fixed 'init' value in properties
 - [rand.f~] fixed range bug
 - [sine~], [impulse~], added 'set' message to set a single frequency channel
 - [autotune], [autotune2], [retune], added support for lists
