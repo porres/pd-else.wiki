@@ -25,7 +25,7 @@ Breaking changes:
 - [mtx.ctl] changed output for export message 
 - [note2pitch] and [pitch2note] renamed to [note2midi] and [midi2note] 
 - [note2dur] renamed to [notedur2ratio] 
-- [canvas.file] renamed to [findfile] (this object will quite likely be removed anyway as soon as Pd's [file which] is updated in Pd, so forget about it already...
+- [canvas.file] renamed to [findfile] (this object will quite likely be removed anyway as soon as Pd's [file which] is updated in Pd, so forget about it already...)
 - [noisegate~] added release time in ms
 - [wavetable~] and [bl.wavetable~] removed 'offset' and 'size'
 - [conv~] swapped args order
