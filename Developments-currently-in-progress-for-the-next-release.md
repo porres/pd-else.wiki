@@ -57,6 +57,7 @@ Enhancements/fixes/other changes:
 - [crusher~] added support for signal input in secondary inlets
 - [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
 - [tabwriter~] added index mode to set index to record to with a signal
+- [bend.out], [ctl.out], [note.out], [pgm.out], [ptouch.out], [touch.out], added '-ext' flag/message 
 - added MC awareness and capabilities to [fader~], [pan2~], [pan4~], [mix2~], [balance~] and [mix4~]
 - 10 new objects: [wt2d~], [pan~], [pan.mc~], [autofade.mc~], [autofade2.mc~], [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [abs.pd~] and [sendmidi]
 
