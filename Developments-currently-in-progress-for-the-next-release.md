@@ -58,6 +58,7 @@ Enhancements/fixes/other changes:
 - [quantizer~], [fold~] and [wrap2~] added signal support (and also multichannel support) for secondary inlets
 - [tabwriter~] added index mode to set index to record to with a signal
 - [midi.in] fixed ext message/flag
+- fixed memory leak and allocation in several control objects that deal with lists and other stuff
 - [bend.out], [ctl.out], [note.out], [pgm.out], [ptouch.out], [touch.out], [midi.out], added '-ext' flag/message 
 - added MC awareness and capabilities to [fader~], [pan2~], [pan4~], [mix2~], [balance~] and [mix4~]
 - 10 new objects: [wt2d~], [pan~], [pan.mc~], [autofade.mc~], [autofade2.mc~], [xgate2.mc~], [xselect2.mc~], [mtx.mc~], [abs.pd~] and [sendmidi]
