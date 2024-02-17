@@ -24,8 +24,8 @@ Enhancements/fixes/other changes:
 
 Objects count: total of 529 (287 signal objects [82 of which are MC aware] and 242 control objects)! 
 
-- 307 coded objects (200 signal objects  / 107 control objects)
-- 222 abstractions (87 signal objects / 135 control objects)
+- 308 coded objects (201 signal objects  / 107 control objects)
+- 221 abstractions (86 signal objects / 135 control objects)
 
 --------------------------------------
 
