@@ -20,12 +20,12 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [knob] now prevents a tcl/tk error if lower and upper values are the same
-- 0 new objects: 
+- 1 new object: [damp.osc~] 
 
-Objects count: total of 527 (285 signal objects [82 of which are MC aware] and 242 control objects)! 
+Objects count: total of 528 (286 signal objects [82 of which are MC aware] and 242 control objects)! 
 
 - 307 coded objects (200 signal objects  / 107 control objects)
-- 220 abstractions (85 signal objects / 135 control objects)
+- 221 abstractions (86 signal objects / 135 control objects)
 
 --------------------------------------
 
