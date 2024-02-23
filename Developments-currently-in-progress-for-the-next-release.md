@@ -20,7 +20,8 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [knob] now prevents a tcl/tk error if lower and upper values are the same
-- 2 new objects: [vcf2~] and [damp.osc~] 
+- add "mc" awareness to: (nothing yet)
+- 2 new objects: [vcf2~] and [damp.osc~] (one needs mc awareness, but nothing yet)
 
 Objects count: total of 529 (287 signal objects [82 of which are MC aware] and 242 control objects)! 
 
