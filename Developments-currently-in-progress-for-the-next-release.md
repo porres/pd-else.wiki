@@ -17,6 +17,7 @@ CHANGELOG:
 
 Breaking changes:
 - [plaits~] changed inlet order of modulation inputs
+- [gbman~] changed signal output range, it is now filtered to remove DC and rescaled to a sane -1 to 1 audio range.
 
 Enhancements/fixes/other changes:
 - [knob] now prevents a tcl/tk error if lower and upper values are the same
