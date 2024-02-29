@@ -16,7 +16,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- nothing yet
+- [plaits~] changed inlet order of modulation inputs
 
 Enhancements/fixes/other changes:
 - [knob] now prevents a tcl/tk error if lower and upper values are the same
