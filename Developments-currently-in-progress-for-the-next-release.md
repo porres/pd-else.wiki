@@ -21,9 +21,10 @@ Breaking changes:
 Enhancements/fixes/other changes:
 - [knob] now prevents a tcl/tk error if lower and upper values are the same
 - add "mc" awareness to: (nothing yet)
+- The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
 - 2 new objects: [vcf2~] and [damp.osc~] (one needs mc awareness, but nothing yet)
 
-Objects count: total of 529 (287 signal objects [82 of which are MC aware] and 242 control objects)! 
+Objects count: total of 530 (287 signal objects [82 of which are MC aware] and 242 control objects)! 
 
 - 308 coded objects (201 signal objects  / 107 control objects)
 - 221 abstractions (86 signal objects / 135 control objects)
