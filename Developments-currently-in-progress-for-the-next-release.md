@@ -17,18 +17,17 @@ CHANGELOG:
 
 Breaking changes:
 - [plaits~] changed inlet order of modulation inputs
-- [gbman~] output is now filtered to remove DC and rescaled for a proper -1 to 1 audio output range
 
 Enhancements/fixes/other changes:
 - [knob] now prevents a tcl/tk error if lower and upper values are the same
-- add "mc" awareness to: (nothing yet)
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
-- 2 new objects: [vcf2~] and [damp.osc~] (one needs mc awareness, but nothing yet)
+- 2 new objects: [vcf2~], [damp.osc~] and [lua] (one needs mc awareness, but nothing yet)
+- 20 new abstractions from a newly included submodule called M.E.R.D.A! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
 
-Objects count: total of 530 (287 signal objects [82 of which are MC aware] and 242 control objects)! 
+Objects count: total of 550 (306 signal objects [88 of which are MC aware] and 243 control objects)! 
 
-- 308 coded objects (201 signal objects  / 107 control objects)
-- 221 abstractions (86 signal objects / 135 control objects)
+- 309 coded objects (201 signal objects  / 107 control objects and 1 for both? (lua))
+- 241 abstractions (105 signal objects / 135 control objects)
 
 --------------------------------------
 
