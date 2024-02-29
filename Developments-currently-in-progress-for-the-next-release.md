@@ -22,10 +22,11 @@ Breaking changes:
 Enhancements/fixes/other changes:
 - [knob] now prevents a tcl/tk error if lower and upper values are the same
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
+- added multichannel features to [cosine~] and fixed sync input.
 - 3 new objects: [vcf2~], [damp.osc~] and [lua].
 - 20 new abstractions from a newly included submodule called M.E.R.D.A! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
 
-Objects count: total of 550 (306 signal objects [88 of which are MC aware] and 243 control objects)! 
+Objects count: total of 550 (306 signal objects [89 of which are MC aware] and 243 control objects)! 
 
 - 309 coded objects (201 signal objects  / 107 control objects and 1 for both? (lua))
 - 241 abstractions (105 signal objects / 135 control objects)
