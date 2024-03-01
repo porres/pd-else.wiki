@@ -17,6 +17,7 @@ CHANGELOG:
 
 Breaking changes:
 - [plaits~] changed inlet order of modulation inputs
+- [cmul~] object removed (this was only used in the old conv~ abstraction to try and reduce a bit the terrible CPU load)
 - [gbman~] changed signal output range, it is now filtered to remove DC and rescaled to a sane -1 to 1 audio range.
 
 Enhancements/fixes/other changes:
