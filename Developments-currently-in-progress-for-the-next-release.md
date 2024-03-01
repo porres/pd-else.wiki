@@ -35,6 +35,6 @@ Objects count: total of 550 (306 signal objects [89 of which are MC aware] and 2
 
 **TUTORIAL:**
 - New examples and revisions to add the new objects, features and breaking changes in ELSE. 
-- Total number of examples is now 515!
+- Total number of examples is now 519!
 
 --------------------------------------
