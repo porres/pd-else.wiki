@@ -16,9 +16,10 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [oscope~] renamed to [scope~]
 - [plaits~] changed inlet order of modulation inputs
-- [cmul~] object removed (this was only used in the old conv~ abstraction to try and reduce a bit the terrible CPU load)
 - [gbman~] changed signal output range, it is now filtered to remove DC and rescaled to a sane -1 to 1 audio range.
+- [cmul~] object removed (this was only used in the old conv~ abstraction to try and reduce a bit the terrible CPU load)
 
 Enhancements/fixes/other changes:
 - [knob] now prevents a tcl/tk error if lower and upper values are the same
