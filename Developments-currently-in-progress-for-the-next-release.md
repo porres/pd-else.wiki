@@ -1,7 +1,7 @@
 **12th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-This library/tutorial pack version needs at least Pd version 0.54-1 or above!
+This library/tutorial pack version needs at least Pd version 0.55-0 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v1.0-rc12/README.md for more details (also available as a PDF in the download). You can also download ELSE directly via Pd (in Help => Find Externals). You can also download the latest hardcode bleeding edge from github actions for the main platforms.
 
@@ -20,6 +20,7 @@ Breaking changes:
 - [plaits~] changed inlet order of modulation inputs
 - [gbman~] changed signal output range, it is now filtered to remove DC and rescaled to a sane -1 to 1 audio range.
 - [cmul~] object removed (this was only used in the old conv~ abstraction to try and reduce a bit the terrible CPU load)
+- [findfile] object removed (use vanilla's [file which] now that it has been updated in Pd 0.55-0)
 
 Enhancements/fixes/other changes:
 - [knob] now prevents a tcl/tk error if lower and upper values are the same
@@ -29,9 +30,9 @@ Enhancements/fixes/other changes:
 - 4 new objects: [vcf2~], [damp.osc~], [scope3d~] and [lua] (this one very very experimental still).
 - 20 new abstractions from a newly included submodule called "Modular Euro Racks Dancing Along" (M.E.R.D.A)! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
 
-Objects count: total of 550 (305 signal objects [89 of which are MC aware] and 243 control objects)! 
+Objects count: total of 549 (305 signal objects [89 of which are MC aware] and 242 control objects)! 
 
-- 309 coded objects (201 signal objects  / 107 control objects and 1 for both? (lua))
+- 308 coded objects (201 signal objects  / 106 control objects and 1 for both? (lua))
 - 241 abstractions (105 signal objects / 135 control objects)
 
 --------------------------------------
