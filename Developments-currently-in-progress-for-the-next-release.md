@@ -17,13 +17,14 @@ CHANGELOG:
 
 Breaking changes:
 - [oscope~] renamed to [scope~]
-- [plaits~] changed inlet order of modulation inputs
+- [plaits~] changed inlet order of modulation inputs and some method/flags name. If a MIDI pitch of 0 or less input is given, it becomes a '0hz'.
 - [gbman~] changed signal output range, it is now filtered to remove DC and rescaled to a sane -1 to 1 audio range.
 - [cmul~] object removed (this was only used in the old conv~ abstraction to try and reduce a bit the terrible CPU load)
 - [findfile] object removed (use vanilla's [file which] now that it has been updated in Pd 0.55-0)
 
 Enhancements/fixes/other changes:
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
+- [plaits~] added a functioality to allow MIDI input to supersede signal connections (needed for the 'merda' version).
 - added multichannel features to [cosine~] and fixed sync input.
 - fixed [voices] consistency check bug in rightmost outlet
 - [knob] fixed sending messages to 'empty' when it shouldn't, ignore nan/inf, prevent a tcl/tk error if lower and upper values are the same
