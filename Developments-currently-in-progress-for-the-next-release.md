@@ -24,10 +24,10 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
-- [plaits~] added a functioality to allow MIDI input to supersede signal connections (needed for the 'merda' version).
 - added multichannel features to [cosine~] and fixed sync input.
 - fixed [voices] consistency check bug in rightmost outlet
 - [knob] fixed sending messages to 'empty' when it shouldn't, ignore nan/inf, prevent a tcl/tk error if lower and upper values are the same
+- [plaits~] added a functioality to allow MIDI input to supersede signal connections (needed for the 'merda' version).
 - 4 new objects: [vcf2~], [damp.osc~], [scope3d~] and [lua] (this one very very experimental still).
 - 20 new abstractions from a newly included submodule called "Modular Euro Racks Dancing Along" (M.E.R.D.A)! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
 
