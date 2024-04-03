@@ -27,7 +27,7 @@ Enhancements/fixes/other changes:
 - added multichannel features to [cosine~] and fixed sync input.
 - fixed [voices] consistency check bug in rightmost outlet
 - [knob] fixed sending messages to 'empty' when it shouldn't, ignore nan/inf, prevent a tcl/tk error if lower and upper values are the same
-- [plaits~] added a functionality to allow MIDI input to supersede signal connections (needed for the 'merda' version).
+- [plaits~] added a new 'transp' message and a functionality to allow MIDI input to supersede signal connections (needed for the 'merda' version).
 - [mpe.in] now outputs port number and you can select which port to listen to.
 - Other MIDI in objects now deal with port number encoded to channel as native Pd objects. Objects affected are [midi.learn], [midi.in], [note.in], [ctl.in], [bend.in], [pgm.in], [touch.in] and [ptouch.in].
 - 4 new objects: [vcf2~], [damp.osc~], [scope3d~] and [lua] (this one very very experimental still).
