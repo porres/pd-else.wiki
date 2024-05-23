@@ -24,6 +24,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
+- added signal to 2nd inlet of [rm~].
 - added multichannel features to [cosine~] and fixed sync input.
 - fixed [voices] consistency check bug in rightmost outlet
 - [gain~] and [gain2~] changed learn/forget shortcut
