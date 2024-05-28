@@ -25,16 +25,15 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
-- [voices] fixed minor bugs, added a flag for 'n' voices
 - added signal to 2nd inlet of [rm~].
-- added multichannel features to [cosine~] and fixed sync input.
-- fixed [voices] consistency check bug in rightmost outlet
+- fixed [voices] consistency check bug in rightmost outlet and other minor bugs, added flags for 'n', 'steal' and offset.
 - [gain~] and [gain2~] changed learn/forget shortcut
 - [knob] fixed sending messages to 'empty' when it shouldn't, ignore nan/inf, prevent a tcl/tk error if lower and upper values are the same; added "learn/forget" messages and shortcut for a midi learn mechanism.
 - [plaits~] added a new 'transp' message and a functionality to allow MIDI input to supersede signal connections (needed for the 'merda' version), fixed MIDI velocity.
 - [pluck~] added a new functionality to allow MIDI input to supersede signal connections (needed for the 'merda' version).
 - [mpe.in] now outputs port number and you can select which port to listen to.
 - Other MIDI in objects now deal with port number encoded to channel as native Pd objects. Objects affected are [midi.learn], [midi.in], [note.in], [ctl.in], [bend.in], [pgm.in], [touch.in] and [ptouch.in].
+- added multichannel features to [cosine~] and fixed sync input.
 - 4 new objects: [vcf2~], [damp.osc~], [scope3d~] and [lua] (this one very very experimental still).
 - 20 new abstractions from a newly included submodule called "Modular Euro Racks Dancing Along" (M.E.R.D.A)! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
 
