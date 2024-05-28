@@ -21,7 +21,7 @@ Breaking changes:
 - [gbman~] changed signal output range, it is now filtered to remove DC and rescaled to a sane -1 to 1 audio range.
 - [cmul~] object removed (this was only used in the old conv~ abstraction to try and reduce a bit the terrible CPU load)
 - [findfile] object removed (use vanilla's [file which] now that it has been updated in Pd 0.55-0)
-- [voices] swapped retrig modes 0 and 1, 'voices' renamed to 'n', now it always changes voice number by default as in [poly] (this was already happening unintentionally as a bug when one voice was already taken)
+- [voices] swapped retrig modes 0 and 1, 'voices' renamed to 'n', now it always changes voice number by default as in [poly] (this was already happening unintentionally as a bug when one voice was already taken). The 'split' mode was removed (just use [route], will you?)
 
 Enhancements/fixes/other changes:
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
