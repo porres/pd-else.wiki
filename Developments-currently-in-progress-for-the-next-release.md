@@ -25,6 +25,8 @@ Breaking changes:
 - [voices~] was also affected by changes in [voices] of course, such as 'voices' message being renamed to 'n'.
 
 Enhancements/fixes/other changes:
+- Compilation and binaries in double precision is now supported and provided
+- added support for 64-bit audio files in [sample~] (Pd 0.55 in double precision is required for this). Outlet now also outputs a 4th value for bits
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
 - added signal to 2nd inlet of [rm~].
 - fixed [voices] consistency check bug in rightmost outlet and other minor bugs, added flags for 'n', 'steal' and offset.
