@@ -29,6 +29,7 @@ Enhancements/fixes/other changes:
 - added support for 64-bit audio files in [sample~] (Pd 0.55 in double precision is required for this). Outlet now also outputs a 4th value for bits
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
 - added signal to 2nd inlet of [rm~].
+- fixed 'glide' message for [mono~].
 - fixed [voices] consistency check bug in rightmost outlet and other minor bugs, added flags for 'n', 'steal' and offset.
 - [gain~] and [gain2~] changed learn/forget shortcut
 - [knob] fixed sending messages to 'empty' when it shouldn't, ignore nan/inf, prevent a tcl/tk error if lower and upper values are the same; added "learn/forget" messages and shortcut for a midi learn mechanism.
