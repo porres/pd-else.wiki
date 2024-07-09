@@ -26,6 +26,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - Compilation and binaries in double precision is now supported and provided
+- [play.file~] is now a compiled object instead of an abstraction thanks to Tim Schoen, and it supports MP3, FLAC, WAV, AIF, AAC, OGG & OPUS file extensions.
 - added support for 64-bit audio files in [sample~] (Pd 0.55 in double precision is required for this). Outlet now also outputs a 4th value for bits
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
 - added signal to 2nd inlet of [rm~].
