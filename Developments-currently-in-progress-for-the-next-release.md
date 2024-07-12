@@ -39,12 +39,12 @@ Enhancements/fixes/other changes:
 - [mpe.in] now outputs port number and you can select which port to listen to.
 - Other MIDI in objects now deal with port number encoded to channel as native Pd objects. Objects affected are [midi.learn], [midi.in], [note.in], [ctl.in], [bend.in], [pgm.in], [touch.in] and [ptouch.in].
 - added multichannel features to [cosine~] and fixed sync input.
-- 4 new objects: [vcf2~], [damp.osc~], [scope3d~] and [lua] (this one very very experimental still).
+- 5 new objects: [vcf2~], [damp.osc~], [scope3d~] [sfload] and [lua] (this one very very experimental still).
 - 20 new abstractions from a newly included submodule called "Modular Euro Racks Dancing Along" (M.E.R.D.A)! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
 
-Objects count: total of 549 (305 signal objects [89 of which are MC aware] and 242 control objects)! 
+Objects count: total of 550 (305 signal objects [89 of which are MC aware] and 243 control objects)! 
 
-- 308 coded objects (201 signal objects  / 106 control objects and 1 for both? (lua))
+- 309 coded objects (201 signal objects  / 107control objects and 1 for both? (lua))
 - 241 abstractions (105 signal objects / 135 control objects)
 
 --------------------------------------
