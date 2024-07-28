@@ -23,6 +23,7 @@ Breaking changes:
 - [findfile] object removed (use vanilla's [file which] now that it has been updated in Pd 0.55-0)
 - [voices] swapped retrig modes 0 and 1, 'voices' renamed to 'n', now it always changes voice number by default as in [poly] (this was already happening unintentionally as a bug when one voice was already taken). The 'split' mode was removed (just use [route], will you?)
 - [voices~] was also affected by changes in [voices] of course, such as 'voices' message being renamed to 'n'.
+- [sr~]/[nyquist] changed output loading time to 'init' bang
 
 Enhancements/fixes/other changes:
 - Compilation and binaries in double precision is now supported and provided
