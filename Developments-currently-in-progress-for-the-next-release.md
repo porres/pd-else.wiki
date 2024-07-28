@@ -40,6 +40,7 @@ Enhancements/fixes/other changes:
 - [mpe.in] now outputs port number and you can select which port to listen to.
 - Other MIDI in objects now deal with port number encoded to channel as native Pd objects. Objects affected are [midi.learn], [midi.in], [note.in], [ctl.in], [bend.in], [pgm.in], [touch.in] and [ptouch.in].
 - added multichannel features to [cosine~] and fixed sync input.
+- [pi] now takes a value name argument.
 - 5 new objects: [vcf2~], [damp.osc~], [scope3d~] [sfload] and [lua] (this one very very experimental still).
 - 20 new abstractions from a newly included submodule called "Modular Euro Racks Dancing Along" (M.E.R.D.A)! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
 
