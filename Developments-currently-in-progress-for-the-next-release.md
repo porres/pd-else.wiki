@@ -24,11 +24,11 @@ Breaking changes:
 - [voices] swapped retrig modes 0 and 1, 'voices' renamed to 'n', now it always changes voice number by default as in [poly] (this was already happening unintentionally as a bug when one voice was already taken). The 'split' mode was removed (just use [route], will you?)
 - [voices~] was also affected by changes in [voices] of course, such as 'voices' message being renamed to 'n'.
 - [sr~]/[nyquist] changed output loading time to 'init' bang
+- [sample~] object was significantly redesigned and lots of stuff changed, new messages and flags, added support for 64-bit audio files (Pd 0.55 in double precision is required for this) and info outlet now also outputs values for ms and bits.
 
 Enhancements/fixes/other changes:
 - Compilation and binaries in double precision is now supported and provided
 - [play.file~] is now a compiled object instead of an abstraction thanks to Tim Schoen, and it supports MP3, FLAC, WAV, AIF, AAC, OGG & OPUS file extensions.
-- added support for 64-bit audio files in [sample~] (Pd 0.55 in double precision is required for this). Outlet now also outputs a 4th value for bits
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
 - added signal to 2nd inlet of [rm~].
 - fixed 'glide' message for [mono~].
