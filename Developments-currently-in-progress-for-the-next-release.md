@@ -28,6 +28,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - Compilation and binaries in double precision is now supported and provided
+- fixed phase modulation issues with [impulse~] and [pimp~].
 - [play.file~] is now a compiled object instead of an abstraction thanks to Tim Schoen, and it supports MP3, FLAC, WAV, AIF, AAC, OGG & OPUS file extensions.
 - The ELSE library now loads a modified version of [pdlua] by Tim Schoen that allows graphics and also a new object for lua scripting.
 - added signal to 2nd inlet of [rm~].
@@ -39,12 +40,13 @@ Enhancements/fixes/other changes:
 - [pluck~] added a new functionality to allow MIDI input to supersede signal connections (needed for the 'merda' version).
 - [mpe.in] now outputs port number and you can select which port to listen to.
 - Other MIDI in objects now deal with port number encoded to channel as native Pd objects. Objects affected are [midi.learn], [midi.in], [note.in], [ctl.in], [bend.in], [pgm.in], [touch.in] and [ptouch.in].
-- added multichannel features to [cosine~] and fixed sync input.
+- [cosine~] fixed sync input.
 - [pi]/[e] now takes a value name argument.
 - [sr~]/[nyquist~] take clicks now and a value name argument.
 - 25 new objects, [vcf2~], [damp.osc~], [scope3d~] [sfload] and [lua] (this one very very experimental still), plus abstractions from a newly included submodule called "Modular Euro Racks Dancing Along" (M.E.R.D.A)! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
+- added multichannel features to [cosine~] and [pimp~].
 
-Objects count: total of 550 (305 signal objects [89 of which are MC aware] and 243 control objects)! 
+Objects count: total of 550 (305 signal objects [90 of which are MC aware] and 243 control objects)! 
 
 - 309 coded objects (201 signal objects  / 107 control objects and 1 for both? (lua))
 - 241 abstractions (105 signal objects / 135 control objects)
