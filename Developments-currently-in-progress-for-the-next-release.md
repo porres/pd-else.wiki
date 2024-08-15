@@ -44,11 +44,11 @@ Enhancements/fixes/other changes:
 - added multichannel features to [cosine~] and [pimp~].
 - [plaits~] added a new 'transp' message and a functionality to allow MIDI input to supersede signal connections (needed for the 'merda' version [see below]), fixed MIDI velocity.
 - [pluck~] added a new functionality to allow MIDI input to supersede signal connections (needed for the 'merda' version [see below]).
-- 25 new objects, [vcf2~], [damp.osc~], [scope3d~] [sfload] and [lua] (this one very very experimental still), plus abstractions from a newly included submodule called "Modular Euro Racks Dancing Along" (M.E.R.D.A)! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
+- 26 new objects, [velvet~], [vcf2~], [damp.osc~], [scope3d~] [sfload] and [lua] (this one very very experimental still), plus abstractions from a newly included submodule called "Modular Euro Racks Dancing Along" (M.E.R.D.A)! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
 
-Objects count: total of 550 (305 signal objects [90 of which are MC aware] and 243 control objects)! 
+Objects count: total of 551 (306 signal objects [91 of which are MC aware] and 243 control objects)! 
 
-- 309 coded objects (201 signal objects  / 107 control objects and 1 for both? (lua))
+- 310 coded objects (202 signal objects  / 107 control objects and 1 for both? (lua))
 - 241 abstractions (105 signal objects / 135 control objects)
 
 --------------------------------------
