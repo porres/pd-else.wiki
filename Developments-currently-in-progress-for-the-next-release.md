@@ -56,6 +56,6 @@ Objects count: total of 551 (306 signal objects [91 of which are MC aware] and 2
 **TUTORIAL:**
 - New examples and revisions to add the new objects, features and breaking changes in ELSE. 
 - Section 36-Filters(Advanced) revised, added more examples and details on how [slop~] works.
-- Total number of examples is now 525!
+- Total number of examples is now 526!
 
 --------------------------------------
