@@ -26,8 +26,10 @@ Breaking changes:
 - [voices~] was also affected by changes in [voices] of course, such as 'voices' message being renamed to 'n'.
 - [sr~]/[nyquist] changed output loading time to 'init' bang
 - [sample~] object was significantly redesigned and lots of stuff changed, new messages and flags, added support for 64-bit audio files (Pd 0.55 in double precision and ELSE compiled for 64 bits is required for this). Info outlet now also outputs values for lenght in ms and bit depth.
+- [sfont~] uses now a simpler build system and this might not load very very rare and unusual sound formats. 
 
 Enhancements/fixes/other changes:
+- builds for double precision is now supported and provided
 - [play.file~] is now a compiled object instead of an abstraction thanks to Tim Schoen, and it supports MP3, FLAC, WAV, AIF, AAC, OGG & OPUS file extensions.
 - Support for double precision compilation was improved and should be working for all objects (not yet providing binaries and fully tested yet by the way).
 - The ELSE binary now loads a modified version of [pdlua], but no [pdlua] and [pdluax] objects are provided. 
