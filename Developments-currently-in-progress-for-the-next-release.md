@@ -9,20 +9,6 @@ When you download via Pd you also get ELSE with the "Live Electronics Tutorial" 
 
 Note that the ELSE library is still in an experimental stage ("Release Candidate" phase at this point), this means some changes may occur to some of the objects and backwards compatibility is not guaranteed for future releases until the final stable release is made available.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 --------------------------------------
 RELEASE NOTES:
 --------------------------------------
@@ -113,7 +99,8 @@ Objects count: total of 553 (308 signal objects [91 of which are MC aware] and 2
 
 **TUTORIAL:**
 - New examples and revisions to add the new objects, features and breaking changes in ELSE. 
+- Added a couple of examples for network comunication via FUDI and [pd.link]/[pd.link~]
 - Section 36-Filters(Advanced) revised, added more examples and details on how [slop~] works.
-- Total number of examples is now 526!
+- Total number of examples is now 528!
 
 --------------------------------------
