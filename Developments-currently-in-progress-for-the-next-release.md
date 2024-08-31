@@ -13,11 +13,12 @@ Note that the ELSE library is still in an experimental stage ("Release Candidate
 RELEASE NOTES:
 --------------------------------------
 
-Hi, it's been over 6 months without an update and I never took this long, so there's a lot of new stuff to cover, because it's not I've been just sleeping around ;)   
+Hi, it's about 7 months without an update and I never took this long, so there's a lot of new stuff to cover, because it's not I've been just sleeping around ;)   
 
 The reason for the delay is that I'm trying to pair up with the release cycles of PlugData and we're having trouble syncing up. PlugData 0.9.0 came out recently after a delay of 6 months as well, so now I'm just wrapping it up cause enough is enough, but, as usual, I'm always in the middle of adding more things that will just have to wait.
 
 First, as promised by me, support for double precision is now supported and provided!!! Let me know if you have issues... 
+
 And now for the biggest announcement: I'm finally and officially releasing a new pack as a submodule, which is a set of abstractions inspired by EuroRack Modules, so I'm thinking of VCV like things but into the Pd paradigm. Some similar stuff has been made for Pd over the years, most notably and famously "Automatonism", but I'm really proud of what I'm offering. I'm not trying to pretend Pd is a modular rack and I'm taking advantage of being in Pd. I'm naming this submodule "Modular EuroRacks Dancing Along" (M.E.R.D.A) and I've been working on it for a year and a half now (amongst many other things I do). PlugData has been offering this for a while now, by the way. Not really fully in sync though.
 
 MERDA modules are polyphonic, thanks to multichannel connections. There are 20 modules so far and some are quite high level. I'm offering a PLAITS module based on the Mutable Instruments version. I have a 6-Op Phase Modulation module. A "Gendyn" module which is pretty cool. I'm also including an "extra" module that is not really quite a modular thing at all but fits well called "brane", which was a vanilla patch I first wrote like 15 years ago and is a cool granular live sampler and harmonizer. You'll also find the basics, like oscillators, filters, ADSR envelope and stuff I'm still working on. Lastly, a cool thing is that it has a nice presets system that still needs more work but is doing the job so far. 
@@ -26,7 +27,7 @@ There are ideas and plans to add hundreds more MERDA modules, let's see when and
 
 Thanks to Tim Schoen, [play.file~] is now a compiled object instead of an abstraction and it supports MP3, FLAC, WAV, AIF, AAC, OGG & OPUS audio file extensions. A new [sfload] object can import these files into arrays (but still needs lots of more work). There are many other player objects in ELSE that can load and play samples but these don't yet support these new formats (hang in there for the next version update). 
 
-Tim also worked on new [pd.link] and [pd.link~] objects, which send control and signal data to/from Pd instances, versions and even forks of Pure Data (it's like [send]/[receive] and [send~]/[receive~], all you need is a symbol, no complicated network or OSC configuration!). By the way, you can also communicate to a [pd~] subprocess. This will be part of ELSE and PlugData of course, and will allow easy communication between PlugData and Pd-Vanilla for instance.
+Tim also worked on new [pd.link] and [pd.link~] objects, which send control and signal data to/from Pd instances, versions and even forks of Pure Data (it's like [send]/[receive] and [send~]/[receive~], all you need is a symbol, no complicated network or OSC configuration!). And yes, it works via UDP between different computers on the same network. And hell yeah, [pd.link~] has multichannel connections support! By the way, you can also communicate to a [pd~] subprocess. This will be part of ELSE and PlugData of course, and will allow easy communication between PlugData and Pd-Vanilla for instance.
 
 The [sfont~] object was a nightmare to build and with several dependencies that was simply hell to manage, now we have a new and much simpler system and NO DEPENDENCIES AT ALL!!! Some very rare file formats with obscure and seldom sound file extensions may not work though... (and I don't care, most and the 'sane' ones will work). The object now also dumps all preset information with a new message and backwards compatibility broke a bit :(
 
@@ -42,7 +43,9 @@ Total number of objects in the ELSE library is now 553!
 As for the Live Electronics tutorial, as usual, there are new examples for new objects, and I made a good revision of the advanced filter section, where I added many examples to better explain how [slop~] works, with equivalent [fexpr~] implementations. 
 
 Total number of examples in the Live Electronics Tutorial is now 526!
-There are more details of course, and breaking changes as usual, but these are the highlights! For a full changelog, check https://github.com/porres/pd-else/wiki/Developments-currently-in-progress-for-the-next-release
+
+There are more details of course, and breaking changes as usual, but these are the highlights! For a full changelog, check https://github.com/porres/pd-else/releases/tag/v.1.0-rc12 
+
 Unfortunately, ELSE RC12 is not yet fully merged, paired up and 100% synced in PlugData. Hopefully it will all be there and working fine soon in its next update. PlugData is now at version 0.9.1, reaching the 1.0 version soon. Since ELSE is currently so tightly synced to the development of PlugData, the idea is to finally offer a final 1.0 version of ELSE when PlugData 1.0 is out. Hence, it's getting closer than ever :) 
 
 Please support me on Patreon https://www.patreon.com/porres
@@ -90,7 +93,7 @@ Enhancements/fixes/other changes:
 - [pluck~] added a new functionality to allow MIDI input to supersede signal connections (needed for the 'merda' version [see below]).
 - 28 new objects, [velvet~], [vcf2~], [damp.osc~], [scope3d~], [sfload], [pd.link], [pd.link~] and [lua] (this one very very experimental still and not really functional yet), plus abstractions from a newly included submodule called "Modular Euro Racks Dancing Along" (M.E.R.D.A)! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
 
-Objects count: total of 553 (308 signal objects [91 of which are MC aware] and 245 control objects)! 
+Objects count: total of 553 (308 signal objects [92 of which are MC aware] and 245 control objects)! 
 
 - 313 coded objects (204 signal objects  / 109 control objects [but 1 (lua) should be for both?]
 - 240 abstractions (104 signal objects / 136 control objects)
@@ -99,7 +102,7 @@ Objects count: total of 553 (308 signal objects [91 of which are MC aware] and 2
 
 **TUTORIAL:**
 - New examples and revisions to add the new objects, features and breaking changes in ELSE. 
-- Added a couple of examples for network comunication via FUDI and [pd.link]/[pd.link~]
+- Added a couple of examples for network communication via FUDI and [pd.link]/[pd.link~]
 - Section 36-Filters(Advanced) revised, added more examples and details on how [slop~] works.
 - Total number of examples is now 528!
 
