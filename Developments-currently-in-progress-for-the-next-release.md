@@ -102,7 +102,7 @@ Objects count: total of 553 (308 signal objects [92 of which are MC aware] and 2
 
 **TUTORIAL:**
 - New examples and revisions to add the new objects, features and breaking changes in ELSE. 
-- Added a couple of examples for network communication via FUDI and [pd.link]/[pd.link~]
+- Added a couple of examples for network communication via FUDI and [pdlink]/[pdlink~]
 - Section 36-Filters(Advanced) revised, added more examples and details on how [slop~] works.
 - Total number of examples is now 528!
 
