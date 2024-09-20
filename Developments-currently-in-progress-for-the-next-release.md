@@ -29,7 +29,7 @@ Thanks to Tim Schoen, [play.file~] is now a compiled object instead of an abstra
 
 Tim also worked on new [pdlink] and [pdlink~] objects, which send control and signal data to/from Pd instances, versions and even forks of Pure Data (it's like [send]/[receive] and [send~]/[receive~], all you need is a symbol, no complicated network or OSC configuration!). And yes, it works via UDP between different computers on the same network. And hell yeah, [pdlink~] has multichannel connections support! By the way, you can also communicate to a [pd~] subprocess. This will be part of ELSE and PlugData of course, and will allow easy communication between PlugData and Pd-Vanilla for instance.
 
-The great pd-lib-build system has unfortunately been abandoned for a new 'cmake' build process. Things got so complicated that this just had to happen. Also, the [sfont~] object was a nightmare to build and with several dependencies that was simply hell to manage, now we have a new and much simpler system and NO DEPENDENCIES AT ALL!!! Some very rare file formats with obscure and seldom sound file extensions may not work though... (and I don't care, most and the 'sane' ones will work). The object now also dumps all preset information with a new message and backwards compatibility broke a bit :(
+The great pd-lib-build system has been replaced for a 'cmake' build process called 'pd.build' by Pierre Guillot. This simplifies things and had to be done as it all got too complex. Also, the [sfont~] object was a nightmare to build and with several dependencies that was simply hell to manage, now we have a new and much simpler system and NO DEPENDENCIES AT ALL!!! Some very rare file formats with obscure and seldom sound file extensions may not work though... (and I don't care, most and the 'sane' ones will work). The object now also dumps all preset information with a new message and backwards compatibility broke a bit :(
 
 I'm now back to offering a modified version of [pdlua] as part of ELSE! This is currently needed in ELSE to provide a couple of GUI abstractions that now rely on lua graphics. One is an old object ([circle]) that needed to be rewritten in lua so it'd look the same in PlugData. Ben Wesch made a nice 3d oscilloscope with this and I'm including it as well ([scope3d~]). Ideally I'd hope I could only offer compiled GUI objects, but... the lua loader works by just loading the ELSE library, no need for anything "else". I'm not providing the actual [pdlua] and [pdluax] objects as they are not necessary, and this is basically the only modification. 
 
@@ -73,7 +73,7 @@ Breaking changes:
 - [sfont~] uses now a simpler build system and this might not load very very rare and unusual sound formats. 
 
 Enhancements/fixes/other changes:
-- builds for double precision is now supported and provided, we also have a simpler build system with 'cmake' by the way (no lib-pd-builder no more).
+- builds for double precision is now supported and provided, by the way, the build system was changed from pd-lib-builder to pd.build by Pierre Guillot.
 - [play.file~] is now a compiled object instead of an abstraction thanks to Tim Schoen, and it supports MP3, FLAC, WAV, AIF, AAC, OGG & OPUS file extensions.
 - Support for double precision compilation was improved and should be working for all objects (not yet providing binaries and fully tested yet by the way).
 - The ELSE binary now loads a modified version of [pdlua], but no [pdlua] and [pdluax] objects are provided. 
