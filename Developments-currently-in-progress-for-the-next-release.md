@@ -33,7 +33,7 @@ The great pd-lib-build system has been replaced for a 'cmake' build process call
 
 I'm now back to offering a modified version of [pdlua] as part of ELSE! This is currently needed in ELSE to provide a couple of GUI abstractions that now rely on lua graphics. One is an old object ([circle]) that needed to be rewritten in lua so it'd look the same in PlugData. Ben Wesch made a nice 3d oscilloscope with this and I'm including it as well ([scope3d~]). Ideally I'd hope I could only offer compiled GUI objects, but... the lua loader works by just loading the ELSE library, no need for anything "else". I'm not providing the actual [pdlua] and [pdluax] objects as they are not necessary, and this is basically the only modification. 
 
-Since PlugData provides support for externals in lua, if you load ELSE you can make use of stuff made for PlugData with lua without the need to install [pdlua] in Pd-Vanilla. For next, we're working on a [lua] object that will allow inline scripting and will also work for audio signals! This is present already in ELSE, but not yet really functional (again, wait for the next version).
+Since PlugData provides support for externals in lua, if you load ELSE you can make use of stuff made for PlugData with lua without the need to install [pdlua] in Pd-Vanilla. For next, we're working on a [lua] object that will allow inline scripting and will also work for audio signals (again, wait for the next version)!
 
 As for more regular new objects we have [vcf2~] and [damp.osc~]. The first is a complex one pole resonant filter that provides a damping oscillation for a ringing time you can set, the next is an oscillator based on it. There's also the new [velvet~] object, a cool and multichannel velvet noise generator that you can also adjust to morph into white noise.
 
@@ -91,11 +91,11 @@ Enhancements/fixes/other changes:
 - added multichannel features to [cosine~] and [pimp~].
 - [plaits~] added a new 'transp' message and a functionality to allow MIDI input to supersede signal connections (needed for the 'merda' version [see below]), fixed MIDI velocity.
 - [pluck~] added a new functionality to allow MIDI input to supersede signal connections (needed for the 'merda' version [see below]).
-- 28 new objects, [velvet~], [vcf2~], [damp.osc~], [scope3d~], [sfload], [pdlink], [pdlink~] and [lua] (this one very very experimental still and not really functional yet), plus abstractions from a newly included submodule called "Modular Euro Racks Dancing Along" (M.E.R.D.A)! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
+- 27 new objects, [velvet~], [vcf2~], [damp.osc~], [scope3d~], [sfload], [pdlink] and [pdlink~], plus abstractions from a newly included submodule called "Modular Euro Racks Dancing Along" (M.E.R.D.A)! Warning, this is all just very very experimental still, the object are: [adsr.m~], [brane.m~], [chorus.m~], [delay.m~], [drive.m~], [flanger.m~], [gendyn.m~], [lfo.m~], [phaser.m~], [plaits.m~], [plate.rev.m~], [pluck.m~], [pm6.m~], [presets.m], [rm.m~], [seq8.m~], [sig.m~], [vca.m~], [vcf.m~] and [vco.m~] (6 of these are multichannel aware).
 
-Objects count: total of 553 (308 signal objects [92 of which are MC aware] and 245 control objects)! 
+Objects count: total of 552 (308 signal objects [92 of which are MC aware] and 244 control objects)! 
 
-- 313 coded objects (204 signal objects  / 109 control objects [but 1 (lua) should be for both?]
+- 312 coded objects (204 signal objects  / 108 control objects
 - 240 abstractions (104 signal objects / 136 control objects)
 
 --------------------------------------
