@@ -13,9 +13,9 @@ Note that the ELSE library is still in an experimental stage ("Release Candidate
 RELEASE NOTES:
 --------------------------------------
 
-Hi, it's about 7 months without an update and I never took this long, so there's a lot of new stuff to cover, because it's not I've been just sleeping around ;)   
+Hi, it's been almost 8 months without an update and I never took this long!!! So there's a lot of new stuff to cover, because it's not I've been just sleeping around ;)   
 
-The reason for the delay is that I'm trying to pair up with the release cycles of PlugData and we're having trouble syncing up. PlugData 0.9.0 came out recently after a delay of 6 months as well, so now I'm just wrapping it up cause enough is enough, but, as usual, I'm always in the middle of adding more things that will just have to wait.
+The reason for the delay is that I'm trying to pair up with the release cycles of PlugData and we're having trouble syncing up. PlugData 0.9.0 came out recently after a delay of 6 months and we couldn't really sync and pair up then... we had no luck in syncing for a new update now, so now I'm just wrapping it up cause enough is enough, and hopefully in the next plugdata release we can sync and offer the same version. Nonetheless, as usual, I'm always in the middle of adding more things that will just have to wait.
 
 First, as promised by me, support for double precision is now supported and provided!!! Let me know if you have issues... 
 
@@ -31,18 +31,19 @@ Tim also worked on new [pdlink] and [pdlink~] objects, which send control and si
 
 The great pd-lib-build system has been replaced for a 'cmake' build process called 'pd.build' by Pierre Guillot. This simplifies things and had to be done as it all got too complex. Also, the [sfont~] object was a nightmare to build and with several dependencies that was simply hell to manage, now we have a new and much simpler system and NO DEPENDENCIES AT ALL!!! Some very rare file formats with obscure and seldom sound file extensions may not work though... (and I don't care, most and the 'sane' ones will work). The object now also dumps all preset information with a new message and backwards compatibility broke a bit :(
 
-I'm now back to offering a modified version of [pdlua] as part of ELSE! This is currently needed in ELSE to provide a couple of GUI abstractions that now rely on lua graphics. One is an old object ([circle]) that needed to be rewritten in lua so it'd look the same in PlugData. Ben Wesch made a nice 3d oscilloscope with this and I'm including it as well ([scope3d~]). Ideally I'd hope I could only offer compiled GUI objects, but... the lua loader works by just loading the ELSE library, no need for anything "else". I'm not providing the actual [pdlua] and [pdluax] objects as they are not necessary, and this is basically the only modification. 
+I'm now back to offering a modified version of [pdlua] as part of ELSE, which has recently seen major upgrades by Tim to support graphics and signals! This is currently needed in ELSE to provide a new version of [circle] that needed to be rewritten in lua so it'd look the same in PlugData. Ideally I'd hope I could only offer compiled GUI objects, but... the lua loader works by just loading the ELSE library, no need for anything "else". I'm not providing the actual [pdlua] and [pdluax] objects as they are not necessary, and this is basically the only modification. 
 
-Since PlugData provides support for externals in lua, if you load ELSE you can make use of stuff made for PlugData with lua without the need to install [pdlua] in Pd-Vanilla. For next, we're working on a [lua] object that will allow inline scripting and will also work for audio signals (again, wait for the next version)!
+Since PlugData provides support for externals in lua, if you load ELSE you can make use of stuff made for PlugData with lua without the need to install [pdlua] in Pd-Vanilla. For next, we're working on a [lua] object that will allow inline scripting and will also work for audio signals (again, wait for the next version)! Also for the next version, I'm saving Ben Wesch's nice 3d oscilloscope made in lua (it'll be called [scope3d~]). There's a lot going on with the lua development, which is very exciting. 
 
-As for more regular new objects we have [vcf2~] and [damp.osc~]. The first is a complex one pole resonant filter that provides a damping oscillation for a ringing time you can set, the next is an oscillator based on it. There's also the new [velvet~] object, a cool and multichannel velvet noise generator that you can also adjust to morph into white noise.
+As for more actual new objects I'm including, we have [vcf2~] and [damp.osc~]. The first is a complex one pole resonant filter that provides a damping oscillation for a ringing time you can set, the next is an oscillator based on it. There's also the new [velvet~] object, a cool and multichannel velvet noise generator that you can also adjust to morph into white noise.
 
-I wasn't able to add multichannel capabilities to many existing objects in ELSE in this one, just a couple of them ([cosine~] and [pimp~]). Total number of objects that are multichannel aware now are: 91! This is almost a third of the number of audio objects in ELSE. I think that a bit over half might be a reasonably desired target. More multichannel support for existing objects to come in the next releases.
+I wasn't able to add multichannel capabilities to many existing objects in ELSE in this one, just a couple of them ([cosine~] and [pimp~]). Total number of objects that are multichannel aware now are: 92! This is almost a third of the number of audio objects in ELSE. I think that a bit over half might be a reasonably desired target. More multichannel support for existing objects to come in the next releases.
 
-Total number of objects in the ELSE library is now 553! 
+Total number of objects in the ELSE library is now 551! 
+
 As for the Live Electronics tutorial, as usual, there are new examples for new objects, and I made a good revision of the advanced filter section, where I added many examples to better explain how [slop~] works, with equivalent [fexpr~] implementations. 
 
-Total number of examples in the Live Electronics Tutorial is now 526!
+Total number of examples in the Live Electronics Tutorial is now 528!
 
 There are more details of course, and breaking changes as usual, but these are the highlights! For a full changelog, check https://github.com/porres/pd-else/releases/tag/v.1.0-rc12 
 
