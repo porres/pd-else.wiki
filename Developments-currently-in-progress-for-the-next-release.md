@@ -29,11 +29,11 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - none yet.
-- 0 new objects:
+- 1 new object: scope3d~
 
-Objects count: total of 551 (307 signal objects [92 of which are MC aware] and 244 control objects)! 
+Objects count: total of 552 (308 signal objects [92 of which are MC aware] and 244 control objects)! 
 
-- 311 coded objects (203 signal objects  / 108 control objects)
+- 312 coded objects (204 signal objects  / 108 control objects)
 - 240 abstractions (104 signal objects / 136 control objects)
 
 --------------------------------------
