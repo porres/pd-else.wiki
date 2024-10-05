@@ -28,8 +28,8 @@ Breaking changes:
 - none yet. 
 
 Enhancements/fixes/other changes:
-- none yet.
-- 1 new object: scope3d~
+- [click~] fixed regression bug where it stopped working.
+- 1 new object: [scope3d~].
 
 Objects count: total of 552 (308 signal objects [92 of which are MC aware] and 244 control objects)! 
 
