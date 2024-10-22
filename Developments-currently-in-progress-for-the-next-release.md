@@ -29,6 +29,8 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [click~] fixed regression bug where it stopped working.
+- improved interface of [gendyn.m~].
+- updated to latest [plua].
 - 1 new object: [scope3d~].
 
 Objects count: total of 552 (308 signal objects [92 of which are MC aware] and 244 control objects)! 
