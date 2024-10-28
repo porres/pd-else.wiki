@@ -34,7 +34,7 @@ Enhancements/fixes/other changes:
 - updated to latest [plua].
 - 3 new objects: [scope3d~], [crusher.m~], [reson.synth~].
 
-Objects count: total of 554 (310 signal objects [92 of which are MC aware] and 244 control objects)! 
+Objects count: total of 554 (310 signal objects [93 of which are MC aware] and 244 control objects)! 
 
 - 313 coded objects (205 signal objects  / 108 control objects)
 - 241 abstractions (105 signal objects / 136 control objects)
