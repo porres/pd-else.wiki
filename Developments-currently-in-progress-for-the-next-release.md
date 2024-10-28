@@ -25,17 +25,18 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- none yet. 
+- [mono] 1st argument is now 'glide' in ms. 
 
 Enhancements/fixes/other changes:
 - [click~] fixed regression bug where it stopped working.
+- [mono] added 'glide' parameter, as in [mono~]. 
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
 - updated to latest [plua].
-- 2 new objects: [scope3d~], [crusher.m~].
+- 3 new objects: [scope3d~], [crusher.m~], [reson.synth~].
 
-Objects count: total of 553 (309 signal objects [92 of which are MC aware] and 244 control objects)! 
+Objects count: total of 554 (310 signal objects [92 of which are MC aware] and 244 control objects)! 
 
-- 312 coded objects (204 signal objects  / 108 control objects)
+- 313 coded objects (205 signal objects  / 108 control objects)
 - 241 abstractions (105 signal objects / 136 control objects)
 
 --------------------------------------
