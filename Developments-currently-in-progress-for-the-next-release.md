@@ -30,7 +30,7 @@ Breaking changes:
 Enhancements/fixes/other changes:
 - [click~] fixed regression bug where it stopped working.
 - [mono] added 'glide' parameter, as in [mono~]. 
-- [knob] added 'param' method. 
+- [knob] added 'param' and 'var' methods. 
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
 - updated to latest [plua].
 - 3 new objects: [scope3d~], [crusher.m~], [reson.synth~].
