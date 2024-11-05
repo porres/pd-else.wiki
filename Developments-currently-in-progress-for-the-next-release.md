@@ -26,11 +26,12 @@ CHANGELOG:
 
 Breaking changes:
 - [mono] 1st argument is now 'glide' in ms. 
+- [knob] 'ticks' message is renamed to 'steps' and there is a new 'ticks' message that toggle showing ticks on and off. 
 
 Enhancements/fixes/other changes:
 - [click~] fixed regression bug where it stopped working.
 - [mono] added 'glide' parameter, as in [mono~]. 
-- [knob] added 'param' and 'var' methods. 
+- [knob] added new 'param', 'var', 'savestate', 'loadbang', and 'ticks' methods. Added the possibility to type in number values and also modes on how to display number values, plus new send symbols for activity and typing. Yup, a lot of shit here...
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
 - updated to latest [plua].
 - 3 new objects: [scope3d~], [crusher.m~], [reson.synth~].
