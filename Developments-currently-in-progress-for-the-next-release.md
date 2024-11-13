@@ -31,6 +31,7 @@ Breaking changes:
 Enhancements/fixes/other changes:
 - [click~] fixed regression bug where it stopped working.
 - [mono] added 'glide' parameter, as in [mono~]. 
+- [pluck~] fixed list input. 
 - [graph~] added an external source input for plotting the graph, a clear message. 
 - [knob] added new 'param', 'var', 'savestate', 'loadbang', and 'ticks' methods. Added the possibility to type in number values and also modes on how to display number values, plus new send symbols for activity and typing. New design more like plugdata... Yup, a lot of shit here...
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
