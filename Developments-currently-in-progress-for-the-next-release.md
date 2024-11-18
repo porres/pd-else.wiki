@@ -27,10 +27,11 @@ CHANGELOG:
 Breaking changes:
 - [mono] 1st argument is now 'glide' in ms. 
 - [knob] 'ticks' message is renamed to 'steps' and there is a new 'ticks' message that toggle showing ticks on and off. Design changed a bit to make it like it is in PlugData (they won), so we now fill the whole background, and the knob circle has an 85% proportion when there is an outline. The 'outline' message has been renamed to 'square' for better clarity.
+- [dir] open without a symbol now opens a dialog instead of loading the else directory.
 
 Enhancements/fixes/other changes:
+- [dir] is now an abstraction based on [file], which gets this out of my back and makes it more portable I hope :) there were some bugs that get fixed with this and new 'show' / 'hide' methods to show you the files/folders from the directory in a 'text' window. A click opens the dialog window to choose the directory.
 - [click~] fixed regression bug where it stopped working.
-- [dir] is now an abstraction based on [file], which gets this out of my back and makes it more portable I hope :) there were some bugs that get fixed with this and new 'show' / 'hide' methods to show you the files/folders from the directory in a 'text' window.
 - [mono] added 'glide' parameter, as in [mono~]. 
 - [pluck~] fixed list input. 
 - [limit] added a new second ignore mode. 
