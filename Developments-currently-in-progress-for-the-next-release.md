@@ -30,9 +30,10 @@ Breaking changes:
 - [dir] open without a symbol now opens a dialog instead of loading the else directory.
 
 Enhancements/fixes/other changes:
-- [dir] is now an abstraction based on [file], which gets this out of my back and makes it more portable I hope :) there were some bugs that get fixed with this and new 'show' / 'hide' methods to show you the files/folders from the directory in a 'text' window. A click opens the dialog window to choose the directory.
-- [else] new 'dir' method to output ELSE's binary directory in a new rightmost outlet. The print information also includes the directory.
 - [click~] fixed regression bug where it stopped working.
+- [dir] is now an abstraction based on [file], which gets this out of my back and makes it more portable I hope :) there were some bugs that get fixed with this! Added a mechanism to filer just files or just folders. Added new 'show' / 'hide' methods to show you the files/folders from the directory in a 'text' window. A click opens the dialog window to choose the directory. 
+- [else] new 'dir' method to output ELSE's binary directory in a new rightmost outlet, since this functionality was removed from [dir]. The print information also includes the directory.
+- [store] added 'sort' functionality.
 - [mono] added 'glide' parameter, as in [mono~]. 
 - [pluck~] fixed list input. 
 - [limit] added a new second ignore mode. 
