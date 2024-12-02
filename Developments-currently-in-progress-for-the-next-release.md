@@ -38,7 +38,7 @@ Enhancements/fixes/other changes:
 - [pluck~] fixed list input. 
 - [limit] added a new second ignore mode. 
 - [graph~] added an external source input for plotting the graph, a clear message. 
-- [knob] added new 'param', 'var', 'savestate', 'loadbang', and 'ticks' methods. Added the possibility to type in number values and also modes on how to display number values, plus new send symbols for activity and typing. New design more like plugdata... Yup, a lot of shit here...
+- [knob] added new 'param', 'var', 'savestate', 'loadbang', and 'ticks' methods. Added the possibility to type in number values and also modes on how to display number values, plus new send symbols for activity and typing. New design more like plugdata... Yup, a lot of shit here... properties were also significantly improved (I'm finally starting to learn how to deal with tcl/tk)
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
 - updated to latest [plua].
 - 3 new objects: [scope3d~], [crusher.m~], [reson.synth~].
