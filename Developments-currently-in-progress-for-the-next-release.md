@@ -44,11 +44,11 @@ Enhancements/fixes/other changes:
 - Thanks to Tim we have a whole new technique for band limited oscillators; [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~] and [bl.imp2~] have been redesigned to implement [elliptic blep](https://github.com/Signalsmith-Audio/elliptic-blep), which should provide better anti-aliasing.
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
 - updated to latest [plua].
-- 3 new objects: [scope3d~], [crusher.m~], [reson.synth~].
+- 4 new objects: [scope3d~], [crusher.m~], [reson.synth~] and [popmenu].
 
-Objects count: total of 554 (310 signal objects [93 of which are MC aware] and 244 control objects)! 
+Objects count: total of 555 (310 signal objects [93 of which are MC aware] and 245 control objects)! 
 
-- 313 coded objects (205 signal objects  / 108 control objects)
+- 314 coded objects (205 signal objects  / 109 control objects)
 - 241 abstractions (105 signal objects / 136 control objects)
 
 --------------------------------------
