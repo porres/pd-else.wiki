@@ -35,6 +35,7 @@ Enhancements/fixes/other changes:
 - [else] new 'dir' method to output ELSE's binary directory in a new rightmost outlet, since this functionality was removed from [dir]. The print information also includes the directory.
 - [pic] added zoom capability finally (thanks to tim schoen) and added offset message (also thanks to tim).
 - [store] added 'sort' functionality.
+- [scales] fixed octave number argument. Added functionality to allow octave number as part of the note symbol.
 - [mono] added 'glide' parameter, as in [mono~]. 
 - [pluck~] fixed list input. 
 - [limit] added a new second ignore mode. 
