@@ -38,6 +38,7 @@ Enhancements/fixes/other changes:
 - [store] added 'sort' functionality.
 - [scales] fixed octave number argument. Added functionality to allow octave number as part of the note symbol.
 - [mono] added 'glide' parameter, as in [mono~]. 
+- [sample~] and [tabplayer~] now are automatically integrated in a way that [tabplayer~] is always aware of the sample rate of the file loaded in [sample~], so it automatically adjusts the reading speed if it is different that the one Pd is running. 
 - [pluck~] fixed list input. 
 - [limit] added a new second ignore mode. 
 - [graph~] added an external source input for plotting the graph, a clear message. 
