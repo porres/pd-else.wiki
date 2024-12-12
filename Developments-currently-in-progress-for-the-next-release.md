@@ -40,7 +40,7 @@ Enhancements/fixes/other changes:
 - [pluck~] fixed list input. 
 - [limit] added a new second ignore mode. 
 - [graph~] added an external source input for plotting the graph, a clear message. 
-- [knob] added new 'param', 'var', 'savestate', 'read only', 'loadbang', and 'ticks' methods. Added the possibility to type in number values and also modes on how to display number values, plus new send symbols for activity and typing. New design more like plugdata. Changed some shortcuts to make it simpler and use 'double clicking' (this requires Pd 0.56-0 so it works in GOP).  Yup, a lot of shit here... properties were also significantly improved (I'm finally starting to learn how to deal with tcl/tk)
+- [knob] added new 'param', 'var', 'savestate', 'read only', 'loadbang', "active", "reset" and 'ticks' methods. Added the possibility to type in number values and also modes on how to display number values, plus new send symbols for activity and typing. New design more like plugdata. Changed some shortcuts to make it simpler and use 'double clicking' (this requires Pd 0.56-0 so it works in GOP).  Yup, a lot of shit here... properties were also significantly improved (I'm finally starting to learn how to deal with tcl/tk)
 - Tim made improvements to build on rpi/BSD and fixed lots of minor issues.
 - Thanks to Tim we have a whole new technique for band limited oscillators; [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~] and [bl.imp2~] have been redesigned to implement [elliptic blep](https://github.com/Signalsmith-Audio/elliptic-blep), which should provide better anti-aliasing.
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
