@@ -26,7 +26,7 @@ CHANGELOG:
 
 Breaking changes:
 - [mono] 1st argument is now 'glide' in ms. 
-- [knob] 'ticks' message is renamed to 'steps' and there is a new 'ticks' message that toggle showing ticks on and off. The 'start' message has been renamed to 'arcstart'. The 'outline' message has been renamed to 'square' for better clarity. Design changed a bit to make it like it is in PlugData (they won), so we now fill the whole background, and the knob circle has an 85% proportion when in squared mode.
+- [knob] 'ticks' message is renamed to 'steps' and there is a new 'ticks' message that toggles showing ticks on and off. The 'start' message has been renamed to 'arcstart'. The 'outline' message has been renamed to 'square' for better clarity. Design changed a bit to make it like it is in PlugData (they won), so we now fill the whole background color when in 'square mode' and the knob circle has an 85% proportion when in this case.
 - [dir] open without a symbol now opens a dialog instead of loading the else directory.
 
 Enhancements/fixes/other changes:
