@@ -41,6 +41,7 @@ Enhancements/fixes/other changes:
 - [mono] added 'glide' parameter, as in [mono~]. 
 - [sample~] and [tabplayer~] now are automatically integrated in a way that [tabplayer~] is always aware of the sample rate of the file loaded in [sample~], so it automatically adjusts the reading speed if it is different that the one Pd is running. 
 - [pluck~] fixed list input. 
+- [rescale]/[rescale~] added a "reverse log" mode.
 - [limit] added a new second ignore mode. 
 - [graph~] added an external source input for plotting the graph, a clear message. 
 - Tim made improvements to build on rpi/BSD and fixed lots of minor issues.
