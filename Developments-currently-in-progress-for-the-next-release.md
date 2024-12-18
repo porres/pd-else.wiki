@@ -45,6 +45,7 @@ Enhancements/fixes/other changes:
 - [limit] added a new second ignore mode. 
 - [graph~] added an external source input for plotting the graph, a clear message. 
 - [canvas.setname] & [midi.learn] added a new argument for "abstraction mode". 
+- [midi.learn] fixed 'dirty' message sent to parent. 
 - Tim made improvements to build on rpi/BSD and fixed lots of minor issues.
 - Thanks to Tim we have a whole new technique for band limited oscillators; [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~] and [bl.imp2~] have been redesigned to implement [elliptic blep](https://github.com/Signalsmith-Audio/elliptic-blep), which should provide better anti-aliasing.
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
