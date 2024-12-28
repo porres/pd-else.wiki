@@ -40,6 +40,7 @@ Enhancements/fixes/other changes:
 - [scales] fixed octave number argument. Added functionality to allow octave number as part of the note symbol.
 - [mono] added 'glide' parameter, as in [mono~]. 
 - [sample~] and [tabplayer~] now are automatically integrated in a way that [tabplayer~] is always aware of the sample rate of the file loaded in [sample~], so it automatically adjusts the reading speed if it is different that the one Pd is running. 
+- [sample~] improve extension management with [file splitext]
 - [pluck~] fixed list input. 
 - [rescale]/[rescale~] added a "reverse log" mode.
 - [limit] added a new second ignore mode. 
