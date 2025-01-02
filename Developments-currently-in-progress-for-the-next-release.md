@@ -25,16 +25,16 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [format] outputs are now always symbols, before you could get float outputs. You cannot use bangs and lists in secondary inlets no more (this is cylone/max bullshit we don't want here).
+- [format] outputs are now always symbols, before you could get float outputs. Also, we just a simplified symbol output, no more lists or anythings. Hopefully I'll be able to get the 'list' output back, but it involved some bugs that I couldn't fix so I just removed it. You cannot use bangs and lists in secondary inlets no more (this is cylone/max bullshit we don't want here).
 - [mono] 1st argument is now 'glide' in ms. 
 - [player~] 'open' message does not play files right away anymore.
 - [dir] open without a symbol now opens a dialog instead of loading the else directory.
 - [knob] 'ticks' message is renamed to 'steps' and there is a new 'ticks' message that toggles showing ticks on and off. The 'start' message has been renamed to 'arcstart'. The 'outline' message has been renamed to 'square' for better clarity. Design changed a bit to make it like it is in PlugData (they won), so we now fill the whole background color when in 'square mode' and the knob circle has an 85% proportion when in this case. Now, by default, the GUI is in a new 'loadbang' mode but I don't think this will influence old patches, but I'm afraid that some old patches might behave weird since I added a lot of new stuff. I changed the 'load' message behaviour to not update the object (this can arguably be considered a bug fix).
 
 Enhancements/fixes/other changes:
+- [format] fixed issues where empty symbols and symbols with escaped spaces didn't work. Added support for apostrophe (') flag. Improved documentation. 
 - [knob] added new 'param', 'var', 'savestate', 'read only', 'loadbang', "active", "reset" and 'ticks' methods. Added the possibility to type in number values and also modes on how to display number values, plus new send symbols for activity and typing. New design more like plugdata. Changed some shortcuts to make it simpler and use 'double clicking' (this requires Pd 0.56-0 so it works in GOP).  Yup, a lot of shit here... properties were also significantly improved (I'm finally starting to learn how to deal with tcl/tk).
 - [dir] is now an abstraction based on [file], which gets this out of my back and makes it more portable I hope :) there were some bugs that get fixed with this! Added a mechanism to filer just files or just folders. Added new 'show' / 'hide' methods to show you the files/folders from the directory in a 'text' window. A click opens the dialog window to choose the directory. Added a new 'random' message to pick a random possibility from the directory.
-- [format] fixed issues where empty symbols and symbols with escaped spaces didn't work. Improved documentation. 
 - [click] fixed regression bug where it stopped working.
 - [else] new 'dir' method to output ELSE's binary directory in a new rightmost outlet, since this functionality was removed from [dir]. The print information also includes the directory.
 - [pic] added zoom capability finally (thanks to tim schoen) and added offset message (also thanks to tim).
