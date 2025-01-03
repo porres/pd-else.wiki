@@ -34,6 +34,7 @@ Breaking changes:
 Enhancements/fixes/other changes:
 - [format] fixed issues where empty symbols and symbols with escaped spaces didn't work. Added support '%a' and '%A' type. Added support for an escaped space flag as well as the apostrophe (') flag. Improved documentation. 
 - [knob] added new 'param', 'var', 'savestate', 'read only', 'loadbang', "active", "reset" and 'ticks' methods. Added the possibility to type in number values and also modes on how to display number values, plus new send symbols for activity and typing. New design more like plugdata. Changed some shortcuts to make it simpler and use 'double clicking' (this requires Pd 0.56-0 so it works in GOP).  Yup, a lot of shit here... properties were also significantly improved (I'm finally starting to learn how to deal with tcl/tk).
+- [synth~] fixed polyphony bug.
 - [dir] is now an abstraction based on [file], which gets this out of my back and makes it more portable I hope :) there were some bugs that get fixed with this! Added a mechanism to filer just files or just folders. Added new 'show' / 'hide' methods to show you the files/folders from the directory in a 'text' window. A click opens the dialog window to choose the directory. Added a new 'random' message to pick a random possibility from the directory.
 - [click] fixed regression bug where it stopped working.
 - [else] new 'dir' method to output ELSE's binary directory in a new rightmost outlet, since this functionality was removed from [dir]. The print information also includes the directory.
