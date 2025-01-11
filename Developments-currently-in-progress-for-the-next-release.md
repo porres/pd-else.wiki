@@ -27,6 +27,7 @@ CHANGELOG:
 Breaking changes:
 - [format] outputs are now always symbols, before you could get float outputs. Also, we just a simplified symbol output, no more lists or anythings. Hopefully I'll be able to get the 'list' output back, but it involved some bugs that I couldn't fix so I just removed it. You cannot use bangs and lists in secondary inlets no more (this is cylone/max bullshit we don't want here).
 - [mono] 1st argument is now 'glide' in ms. 
+- [sfont~] now uses 'mma' for bank selection (this alters how CC message set bank number)
 - [player~] 'open' message does not play files right away anymore.
 - [dir] open without a symbol now opens a dialog instead of loading the else directory.
 - [knob] 'ticks' message is renamed to 'steps' and there is a new 'ticks' message that toggles showing ticks on and off. The 'start' message has been renamed to 'arcstart'. The 'outline' message has been renamed to 'square' for better clarity. Design changed a bit to make it like it is in PlugData (they won), so we now fill the whole background color when in 'square mode' and the knob circle has an 85% proportion when in this case. Now, by default, the GUI is in a new 'loadbang' mode but I don't think this will influence old patches, but I'm afraid that some old patches might behave weird since I added a lot of new stuff. I changed the 'load' message behaviour to not update the object (this can arguably be considered a bug fix).
