@@ -57,12 +57,12 @@ Enhancements/fixes/other changes:
 - updated to latest [plua].
 - Added MC support to [asr~].
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
-- 5 new objects: [gatehold], [scope3d~], [crusher.m~], [reson.synth~] and [popmenu].
+- 6 new objects: [gatehold], [gaterelease], [scope3d~], [crusher.m~], [reson.synth~] and [popmenu].
 
-Objects count: total of 556 (310 signal objects [94 of which are MC aware] and 246 control objects)! 
+Objects count: total of 557 (310 signal objects [94 of which are MC aware] and 247 control objects)! 
 
 - 314 coded objects (205 signal objects  / 109 control objects)
-- 242 abstractions (105 signal objects / 137 control objects)
+- 243 abstractions (105 signal objects / 138 control objects)
 
 --------------------------------------
 
