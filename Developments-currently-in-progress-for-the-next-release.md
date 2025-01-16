@@ -1,7 +1,7 @@
 **13th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-This library/tutorial pack version needs at least Pd version 0.55-1 or above!
+This library/tutorial pack version needs at least Pd version 0.56-0 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v.1.0-rc13/README.md for more details (also available as a PDF in the download). You can also download ELSE directly via Pd (in Help => Find Externals). You can also download the latest hardcode bleeding edge from github actions for the main platforms.
 
@@ -55,7 +55,9 @@ Enhancements/fixes/other changes:
 - Tim made improvements to build on rpi/BSD and fixed lots of minor issues.
 - Thanks to Tim we have a whole new technique for band limited oscillators; [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~] and [bl.imp2~] have been redesigned to implement [elliptic blep](https://github.com/Signalsmith-Audio/elliptic-blep), which should provide better anti-aliasing.
 - updated to latest [plua].
+
 - Added MC support to [saw~], [bl.saw~], [saw2~], [bl.saw2~], [tri~], [bl.tri~], [asr~] and [envgen~].
+- Also added midi input and soft sync to [tri~], [saw~] and [saw2~].
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
 - 7 new objects: [gatehold], [gaterelease~], [gaterelease], [scope3d~], [crusher.m~], [reson.synth~] and [popmenu].
 
