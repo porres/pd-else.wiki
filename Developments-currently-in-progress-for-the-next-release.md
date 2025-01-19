@@ -59,7 +59,6 @@ Enhancements/fixes/other changes:
 - [parabolic~] now uses and internal wavetable for more efficiency
 - Added MC support to [saw~], [bl.saw~], [saw2~], [bl.saw2~], [vsaw~], [tri~], [bl.tri~], [parabolic~], [gaussian~], [wavetable~], [asr~] and [envgen~].
 - Also added midi input and soft sync to [tri~], [saw~], [saw2~], [vsaw~], [gaussian~] and [parabolic~].
-- Also also adeed soft sync to [wavetable~] and [wt2d~]
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
 - 7 new objects: [gatehold], [gaterelease~], [gaterelease], [scope3d~], [crusher.m~], [reson.synth~] and [popmenu].
 
