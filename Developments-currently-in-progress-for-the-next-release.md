@@ -32,7 +32,7 @@ Breaking changes:
 - [envgen~] removed the 'maxsustain' parameter, use new [gaterelease~] or [gaterelease] objects. Removed the rightmost inlet, now a list input only sets the envelope and doesn't trigger it. Removed set message.
 - [dir] open without a symbol now opens a dialog instead of loading the else directory.
 - [knob] 'ticks' message is renamed to 'steps' and there is a new 'ticks' message that toggles showing ticks on and off. The 'start' message has been renamed to 'arcstart'. The 'outline' message has been renamed to 'square' for better clarity. Design changed a bit to make it like it is in PlugData (they won), so we now fill the whole background color when in 'square mode' and the knob circle has an 85% proportion when in this case. Now, by default, the GUI is in a new 'loadbang' mode but I don't think this will influence old patches, but I'm afraid that some old patches might behave weird since I added a lot of new stuff. I changed the 'load' message behaviour to not update the object (this can arguably be considered a bug fix).
-- [wavetable~] set message now sets frequencies, whule there's a new 'table' method to set the table name
+- [wavetable~]. [wt2d~]: set message now sets frequencies, while there's a new 'table' method to set the table name
 
 Enhancements/fixes/other changes:
 - [format] fixed issues where empty symbols and symbols with escaped spaces didn't work. Added support '%a' and '%A' type. Added support for an escaped space flag as well as the apostrophe (') flag. Improved and added support for length modifiers. Improved syntax check which prevents a crash. Improved documentation. 
@@ -59,6 +59,7 @@ Enhancements/fixes/other changes:
 - [parabolic~] now uses and internal wavetable for more efficiency
 - Added MC support to [tri~], [saw~], [saw2~], [vsaw~], [parabolic~], [gaussian~], [wavetable~], [wt2d~], [asr~] and [envgen~].
 - Also added midi input and soft sync to [tri~], [saw~], [saw2~], [vsaw~], [gaussian~] and [parabolic~].
+- [wavetable~ and [wt2d~] gained args to set xfading
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
 - 7 new objects: [gatehold], [gaterelease~], [gaterelease], [scope3d~], [crusher.m~], [reson.synth~] and [popmenu].
 
