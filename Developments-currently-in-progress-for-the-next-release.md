@@ -57,13 +57,13 @@ Enhancements/fixes/other changes:
 - Thanks to Tim we have a whole new technique for band limited oscillators; [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~] and [bl.imp2~] have been redesigned to implement [elliptic blep](https://github.com/Signalsmith-Audio/elliptic-blep), which should provide better anti-aliasing.
 - updated to latest [plua].
 - [parabolic~] now uses and internal wavetable for more efficiency
-- Added MC support to [tri~], [saw~], [saw2~], [vsaw~], [parabolic~], [gaussian~], [wavetable~], [wt2d~], [asr~] and [envgen~].
-- Also added midi input and soft sync to [tri~], [saw~], [saw2~], [vsaw~], [gaussian~] and [parabolic~].
+- Added MC support to [tri~], [saw~], [saw2~], [vsaw~], [square~], [parabolic~], [gaussian~], [wavetable~], [wt2d~], [asr~] and [envgen~].
+- Also added midi input and soft sync to [tri~], [saw~], [saw2~], [vsaw~], [square~]. [gaussian~] and [parabolic~].
 - [wavetable~ and [wt2d~] gained args to set xfading
 - M.E.R.D.A: improved interface of [gendyn.m~], preset name fix to [flanger.m~].
 - 7 new objects: [gatehold], [gaterelease~], [gaterelease], [scope3d~], [crusher.m~], [reson.synth~] and [popmenu].
 
-Objects count: total of 558 (311 signal objects [103 of which are MC aware] and 247 control objects)! 
+Objects count: total of 558 (311 signal objects [104 of which are MC aware] and 247 control objects)! 
 
 - 314 coded objects (205 signal objects  / 109 control objects)
 - 244 abstractions (106 signal objects / 138 control objects)
