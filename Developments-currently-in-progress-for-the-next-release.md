@@ -33,7 +33,7 @@ Breaking changes:
 - [dir] open without a symbol now opens a dialog instead of loading the else directory.
 - [knob] 'ticks' message is renamed to 'steps' and there is a new 'ticks' message that toggles showing ticks on and off. The 'start' message has been renamed to 'arcstart'. The 'outline' message has been renamed to 'square' for better clarity. Design changed a bit to make it like it is in PlugData (they won), so we now fill the whole background color when in 'square mode' and the knob circle has an 85% proportion when in this case. Now, by default, the GUI is in a new 'loadbang' mode but I don't think this will influence old patches, but I'm afraid that some old patches might behave weird since I added a lot of new stuff. I changed the 'load' message behaviour to not update the object (this can arguably be considered a bug fix).
 - [wavetable~], [bl.wavetable~] and [wt2d~]: set message now sets frequencies because of the MC support in [wt~] and [wt2d~], while there's a new 'table' method to set the table name
-- [gbman~] list method is now for MC, old list method is now renamed back to an old 'coeffs' method.
+- [gbman~]/[cusp~] list method is now for MC, old list method is now renamed back to an old 'coeffs' method.
 
 Enhancements/fixes/other changes:
 - [numbox~]'s number display is not preceded by "~" anymore (that was kinda stupid)
