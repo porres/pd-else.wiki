@@ -62,13 +62,13 @@ Enhancements/fixes/other changes:
 - Added MC support to [asr~], [envgen~], [imp2~], [tri~], [saw~], [saw2~], [vsaw~], [square~], [pulse~], [parabolic~], [gaussian~], [wavetable~], [wt2d~], [randpulse~], [randpulse2~], [stepnoise~], [rampnoise~] [pink~], [gbamn~], [cusp~], [gray~] and [white~].
 - Also added midi input and soft sync to [imp2~], [tri~], [saw~], [saw2~], [vsaw~], [square~], [pulse~], [gaussian~] and [parabolic~].
 - [wavetable~ and [wt2d~] gained args to set xfading
-- M.E.R.D.A: Added MIDI-LEARN for all modules (this is only for the knobs). Improved interface of [gendyn.m~], preset/symbol name fixes to [flanger.m~]. Changed some objects to include the new [popmenu] GUI.
-- 7 new objects: [popmenu], [gatehold], [gaterelease~], [gaterelease], [scope3d~], [crusher.m~] and [reson.synth~].
+- M.E.R.D.A: Added MIDI-LEARN for all modules (this is only for the knobs). Replaced some number boxes that were attached to knobs by an internal number display mechanism (new feature from knob). Improved interface of [gendyn.m~], preset/symbol name fixes to [flanger.m~]. Added MC support to [vca.m~]. Changed some objects to include the new [popmenu] GUI. Added some new modules (see below).
+- 8 new objects: [popmenu], [gatehold], [gaterelease~], [gaterelease], [scope3d~], [crusher.m~], [gain.m~] and [reson.synth~].
 
-Objects count: total of 558 (311 signal objects [115 of which are MC aware] and 247 control objects)! 
+Objects count: total of 559 (312 signal objects [117 of which are MC aware] and 247 control objects)! 
 
 - 314 coded objects (205 signal objects  / 109 control objects)
-- 244 abstractions (106 signal objects / 138 control objects)
+- 245 abstractions (107 signal objects / 138 control objects)
 
 --------------------------------------
 
