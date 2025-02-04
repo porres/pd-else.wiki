@@ -28,7 +28,7 @@ Breaking changes:
 - [format] outputs are now always symbols, before you could get float outputs. Also, we just have a simplified symbol output, no more lists or anythings. Hopefully I'll be able to get the 'list' output back, but it involved some bugs that I couldn't fix so I just removed it. You cannot use bangs and lists in secondary inlets no more (this is cylone/max bullshit we don't want here). Bang method was actually removed as well.
 - [mono] 1st argument is now 'glide' in ms. 
 - [sfont~] now uses 'mma' for bank selection (this alters how CC messages set the bank number)
-- [player~] 'open' message does not play files right away anymore.
+- [player~]/[play.file~] 'open' message does not play files right away anymore.
 - [envgen~] removed the 'maxsustain' parameter, use new [gaterelease~] or [gaterelease] objects. Removed the rightmost inlet, now a list input only sets the envelope and doesn't trigger it. Removed set message.
 - [dir] open without a symbol now opens a dialog instead of loading the else directory.
 - [knob] 'ticks' message is renamed to 'steps' and there is a new 'ticks' message that toggles showing ticks on and off. The 'start' message has been renamed to 'arcstart'. The 'outline' message has been renamed to 'square' for better clarity. Design changed a bit to make it like it is in PlugData (they won), so we now fill the whole background color when in 'square mode' and the knob circle has an 85% proportion when in this case. Now, by default, the GUI is in a new 'loadbang' mode but I don't think this will influence old patches, but I'm afraid that some old patches might behave weird since I added a lot of new stuff. I changed the 'load' message behaviour to not update the object (this can arguably be considered a bug fix).
@@ -37,7 +37,11 @@ Breaking changes:
 - [f2s~]/[float2sig~] default value is now 10 ms.
 
 Enhancements/fixes/other changes:
-- [sfload] added an outlet to output information 
+- [play.file~] added support for more file formats and even weblinks.
+- [sfload] added an outlet to output information, added threaded mode, added support for more file formats and even weblinks.
+- [sample~], [player~], [gran.player~] and [pvoc.player~] are now also based on [sfload], so they support more file formats.
+- [sample~] improve extension management with [file splitext]
+- [sample~] and [tabplayer~] now are automatically integrated in a way that [tabplayer~] is always aware of the sample rate of the file loaded in [sample~], so it automatically adjusts the reading speed if it is different that the one Pd is running. 
 - [numbox~]'s number display is not preceded by "~" anymore (that was kinda stupid)
 - [format] fixed issues where empty symbols and symbols with escaped spaces didn't work. Added support '%a' and '%A' type. Added support for an escaped space flag as well as the apostrophe (') flag. Improved and added support for length modifiers. Improved syntax check which prevents a crash. Improved documentation. 
 - [knob] added new 'param', 'var', 'savestate', 'read only', 'loadbang', "active", "reset" and 'ticks' methods. Added the possibility to type in number values and also modes on how to display number values, plus new send symbols for activity and typing. New design more like plugdata. Changed some shortcuts to make it simpler and use 'double clicking' (this requires Pd 0.56-0 so it works in GOP).  Yup, a lot of shit here... properties were also significantly improved (I'm finally starting to learn how to deal with tcl/tk).
@@ -49,8 +53,6 @@ Enhancements/fixes/other changes:
 - [store] added 'sort' functionality.
 - [scales] fixed octave number argument. Added functionality to allow octave number as part of the note symbol.
 - [mono] added 'glide' parameter, as in [mono~]. 
-- [sample~] and [tabplayer~] now are automatically integrated in a way that [tabplayer~] is always aware of the sample rate of the file loaded in [sample~], so it automatically adjusts the reading speed if it is different that the one Pd is running. 
-- [sample~] improve extension management with [file splitext]
 - [pluck~] fixed list input. 
 - [rescale]/[rescale~] added a "reverse log" mode.
 - [limit] added a new second ignore mode. 
