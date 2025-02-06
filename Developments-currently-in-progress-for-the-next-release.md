@@ -60,6 +60,7 @@ Enhancements/fixes/other changes:
 - [canvas.setname], added a new argument for "abstraction mode" and methods to set name, depth (and mode). 
 - [midi.learn]  added a new argument for "abstraction mode", fixed 'dirty' message sent to parent. 
 - [brickwall~] fixed initialization.
+- [dust~] added 'list', 'set' and '-mc' flag for managing Multichannel.
 - Tim made improvements to build on rpi/BSD and fixed lots of minor issues.
 - Thanks to Tim we have a whole new technique for band limited oscillators; [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~] and [bl.imp2~] have been redesigned to implement [elliptic blep](https://github.com/Signalsmith-Audio/elliptic-blep), which should provide better anti-aliasing.
 - updated to latest [plua].
