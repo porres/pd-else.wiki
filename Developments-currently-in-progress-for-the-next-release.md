@@ -35,6 +35,7 @@ Breaking changes:
 - [wavetable~], [bl.wavetable~] and [wt2d~]: set message now sets frequencies because of the MC support in [wt~] and [wt2d~], while there's a new 'table' method to set the table name
 - [gbman~]/[cusp~] list method is now for MC, old list method is now renamed back to an old 'coeffs' method.
 - [f2s~]/[float2sig~] default value is now 10 ms.
+- [op] now behvaes like [*~] where the smaller list wraps til reaching the size of the longer one
 
 Enhancements/fixes/other changes:
 - [play.file~] added support for more file formats and even weblinks.
