@@ -37,6 +37,7 @@ Breaking changes:
 - [f2s~]/[float2sig~] default value is now 10 ms.
 - [op] now behvaes like [*~] where the smaller list wraps til reaching the size of the longer one
 - [merge]: a bang now represents an empty list and inlets initialized with empty lists 
+- [list.seq] does not loop anymore by default
 
 Enhancements/fixes/other changes:
 - [play.file~] added support for more file formats and even weblinks.
@@ -62,6 +63,7 @@ Enhancements/fixes/other changes:
 - [canvas.setname], added a new argument for "abstraction mode" and methods to set name, depth (and mode). 
 - [midi.learn]  added a new argument for "abstraction mode", fixed 'dirty' message sent to parent. 
 - [brickwall~] fixed initialization.
+- [list.seq] added a loop mode and a 2nd outlet to send a bang when the sequence is done
 - [delete] fixed index for positive numbers
 - [dust~] added 'list', 'set' and '-mc' flag for managing Multichannel.
 - Tim made improvements to build on rpi/BSD and fixed lots of minor issues.
