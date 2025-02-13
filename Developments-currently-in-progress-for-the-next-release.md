@@ -74,12 +74,12 @@ Enhancements/fixes/other changes:
 - Also added midi input and soft sync to [imp2~], [tri~], [saw~], [saw2~], [vsaw~], [square~], [pulse~], [gaussian~] and [parabolic~].
 - [wavetable~ and [wt2d~] gained args to set xfading
 - M.E.R.D.A: Added MIDI-LEARN for all modules (this is only for the knobs). Replaced some number boxes that were attached to knobs by an internal number display mechanism (new feature from knob). Improved interface of [gendyn.m~], preset/symbol name fixes to [flanger.m~]. Added MC support to [vca.m~]. Changed some objects to include the new [popmenu] GUI. Added some new modules (see below).
-- 12 new objects: [lace], [delace], [lace~], [delace~], [popmenu], [gatehold], [gaterelease~], [gaterelease], [resonators~], [scope3d~], [crusher.m~], [level~], [level.m~] and [reson.synth~].
+- 12 new objects: [lace], [delace], [lace~], [delace~], [popmenu], [gatehold], [gaterelease~], [gaterelease], [resonators~],[resonators2~], [scope3d~], [crusher.m~], [level~], [level.m~] and [reson.synth~].
 
-Objects count: total of 565 (316 signal objects [122 of which are MC aware] and 249 control objects)! 
+Objects count: total of 566 (317 signal objects [123 of which are MC aware] and 249 control objects)! 
 
 - 318 coded objects (207 signal objects  / 111 control objects)
-- 247 abstractions (109 signal objects / 138 control objects)
+- 248 abstractions (110 signal objects / 138 control objects)
 
 --------------------------------------
 
