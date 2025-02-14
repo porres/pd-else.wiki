@@ -38,6 +38,7 @@ Breaking changes:
 - [op] now behvaes like [*~] where the smaller list wraps til reaching the size of the longer one
 - [merge]/[unmerge]/[group]: no more '-trim' flag, in [merge] now there's no more 'hot' argument and a bang now represents an empty list and inlets initialized with empty lists 
 - [list.seq] does not loop anymore by default
+- [pack2] no more support for anythings, also no more support for lists in secondary inlets and output has a list selector (I wanna make this more Pd like and not a silly clone from MAX's pak, cause fuck MAX).
 
 Enhancements/fixes/other changes:
 - [play.file~] added support for more file formats and even weblinks.
