@@ -81,10 +81,11 @@ Enhancements/fixes/other changes:
 - M.E.R.D.A: Added MIDI-LEARN for all modules (this is only for the knobs). Replaced some number boxes that were attached to knobs by an internal number display mechanism (new feature from knob). Improved interface of [gendyn.m~], preset/symbol name fixes to [flanger.m~]. Added MC support to [vca.m~]. Changed some objects to include the new [popmenu] GUI. Added some new modules (see below).
 - 15 new objects: [bang2imp~], [resonator~], [sfinfo], [lace], [delace], [lace~], [delace~], [popmenu], [gatehold], [gaterelease~], [gaterelease], [scope3d~], [crusher.m~], [level~] and [level.m~].
 
-Objects count: total of 564 (315 signal objects [130 of which are MC aware] and 251 control objects)! 
+Objects count: total of 564 (313 signal objects [128 of which are MC aware] and 251 control objects)! 
 
 - 318 coded objects (206 signal objects  / 112 control objects)
-- 246 abstractions (107 signal objects / 139 control objects)
+- 224 abstractions objects (86 signal objects / 138 control objects)
+- 22 MERDA modular abstractions (21 audio / 1 control)
 
 --------------------------------------
 
