@@ -41,7 +41,7 @@ Breaking changes:
 - [pack2] no more support for anythings, also no more support for lists in secondary inlets and output has a list selector (I wanna make this more Pd like and not a silly clone from MAX's pak, cause fuck MAX).
 - [resonant~] now only has 'q', a new [resonator~] object uses t60
 - [resonant2~] has been removed
-- [resonbank~]/[resonbank2~] have also been removed, use [resonators~] now instead of [resonbank~]
+- [resonbank~]/[resonbank2~] have also been removed, use the new [resonators~] object now instead of [resonbank~]
 
 Enhancements/fixes/other changes:
 - [play.file~] added support for more file formats and even weblinks.
