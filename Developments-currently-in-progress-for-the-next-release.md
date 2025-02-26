@@ -43,6 +43,8 @@ Breaking changes:
 - [resonant2~] has been removed
 - [vcf2~] has been renamed to [resonator2~]
 - [resonbank~]/[resonbank2~] have basically been deleted and replaced by new objects with the same name - they're now based on [resonator~] and [resonator2~], with a different design.
+- [oscbank~] now uses a 'partial' list and not a frequency list, so names/method changed. The freq input now defaults to '1' and this makes [oscbank2~] completely obsolete.
+- [oscbank2~] has been deleted.
 
 Enhancements/fixes/other changes:
 - [play.file~] added support for more file formats and even weblinks.
@@ -82,10 +84,10 @@ Enhancements/fixes/other changes:
 - M.E.R.D.A: Added MIDI-LEARN for all modules (this is only for the knobs). Replaced some number boxes that were attached to knobs by an internal number display mechanism (new feature from knob). Improved interface of [gendyn.m~], preset/symbol name fixes to [flanger.m~]. Added MC support to [vca.m~]. Changed some objects to include the new [popmenu] GUI. Added some new modules (see below).
 - 15 new objects: [bang2imp~], [resonator~], [sfinfo], [lace], [delace], [lace~], [delace~], [popmenu], [gatehold], [gaterelease~], [gaterelease], [scope3d~], [crusher.m~], [level~] and [level.m~].
 
-Objects count: total of 566 (315 signal objects [130 of which are MC aware] and 251 control objects)! 
+Objects count: total of 565 (314 signal objects [129 of which are MC aware] and 251 control objects)! 
 
 - 318 coded objects (206 signal objects  / 112 control objects)
-- 226 abstractions objects (88 signal objects / 138 control objects)
+- 225 abstractions objects (87 signal objects / 138 control objects)
 - 22 MERDA modular abstractions (21 audio / 1 control)
 
 --------------------------------------
