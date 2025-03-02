@@ -39,7 +39,7 @@ Breaking changes:
 - [merge]/[unmerge]/[group]: no more '-trim' flag, in [merge] now there's no more 'hot' argument and a bang now represents an empty list and inlets initialized with empty lists 
 - [list.seq] does not loop anymore by default
 - [pack2] no more support for anythings, also no more support for lists in secondary inlets and output has a list selector (I wanna make this more Pd like and not a silly clone from MAX's pak, cause fuck MAX).
-- [resonant~] now only has 'q' as the default, bypass message removed, t60 message changed
+- [resonant~] now has 'q' as the default.
 - [resonant2~] has been removed
 - [vcf2~] has been renamed to [resonator2~]
 - [resonbank~]/[resonbank2~] have basically been deleted and replaced by new objects with the same name - they're now based on [resonator~] and [resonator2~], with a different design.
@@ -78,6 +78,8 @@ Enhancements/fixes/other changes:
 - Thanks to Tim we have a whole new technique for band limited oscillators; [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~] and [bl.imp2~] have been redesigned to implement [elliptic blep](https://github.com/Signalsmith-Audio/elliptic-blep), which should provide better anti-aliasing.
 - updated to latest [plua].
 - [parabolic~] now uses and internal wavetable for more efficiency
+- [resonant~] added 'bw' resonance mode.
+- [lowpass~]/[highpass~] added 't60' resonance mode.
 - Added MC support to [gatehold~], [vca.m~], [gain2~], [asr~], [envgen~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~], [bl.imp2~], [imp2~], [tri~], [saw~], [saw2~], [vsaw~], [square~], [pulse~], [parabolic~], [gaussian~], [wavetable~], [wt2d~], [randpulse~], [randpulse2~], [stepnoise~], [rampnoise~] [pink~], [gbamn~], [cusp~], [gray~] and [white~].
 - Also added midi input and soft sync to [imp2~], [tri~], [saw~], [saw2~], [vsaw~], [square~], [pulse~], [gaussian~] and [parabolic~].
 - [wavetable~ and [wt2d~] gained args to set xfading
