@@ -80,6 +80,7 @@ Enhancements/fixes/other changes:
 - [parabolic~] now uses and internal wavetable for more efficiency
 - [resonant~] added 'bw' resonance mode.
 - [lowpass~]/[highpass~] added 't60' resonance mode.
+- [envgen~] fixed a bug (actually a misconception) where ramps started one sample earlier. Added a possibility to set time in samples instead of ms.
 - Added MC support to [gatehold~], [vca.m~], [gain2~], [asr~], [envgen~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~], [bl.imp2~], [imp2~], [tri~], [saw~], [saw2~], [vsaw~], [square~], [pulse~], [parabolic~], [gaussian~], [wavetable~], [wt2d~], [randpulse~], [randpulse2~], [stepnoise~], [rampnoise~] [pink~], [gbamn~], [cusp~], [gray~] and [white~].
 - Also added midi input and soft sync to [imp2~], [tri~], [saw~], [saw2~], [vsaw~], [square~], [pulse~], [gaussian~] and [parabolic~].
 - [wavetable~ and [wt2d~] gained args to set xfading
