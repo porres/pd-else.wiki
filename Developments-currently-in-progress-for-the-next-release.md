@@ -39,6 +39,7 @@ Breaking changes:
 - [merge]/[unmerge]/[group]: no more '-trim' flag, in [merge] now there's no more 'hot' argument and a bang now represents an empty list and inlets initialized with empty lists 
 - [list.seq] does not loop anymore by default
 - [pack2] no more support for anythings, also no more support for lists in secondary inlets and output has a list selector (I wanna make this more Pd like and not a silly clone from MAX's pak, cause fuck MAX).
+- [impseq~] list input removed, use the new [float2imp~] object to convert floats to impulses
 - [resonant~] now has 'q' as the default.
 - [resonant2~] has been removed
 - [vcf2~] has been renamed to [resonator2~]
