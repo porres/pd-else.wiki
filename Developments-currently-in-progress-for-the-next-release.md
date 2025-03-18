@@ -25,6 +25,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [sample~] no more 'load' message, args to open message change, size is now only in 'ms'
 - [format] outputs are now always symbols, before you could get float outputs. Also, we just have a simplified symbol output, no more lists or anythings. Hopefully I'll be able to get the 'list' output back, but it involved some bugs that I couldn't fix so I just removed it. You cannot use bangs and lists in secondary inlets no more (this is cylone/max bullshit we don't want here). Bang method was actually removed as well.
 - [mono] 1st argument is now 'glide' in ms. 
 - [sfont~] now uses 'mma' for bank selection (this alters how CC messages set the bank number)
