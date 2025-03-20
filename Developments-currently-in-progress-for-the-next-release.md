@@ -25,6 +25,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [adsr~] now a gate off before reaching the sustain point does not start the release right away (this allows you to trigger it with impulses). There's a new mode just for immediate release. 
 - [sample~] no more 'load' message, args to open message change, size is now only in 'ms'
 - [format] outputs are now always symbols, before you could get float outputs. Also, we just have a simplified symbol output, no more lists or anythings. Hopefully I'll be able to get the 'list' output back, but it involved some bugs that I couldn't fix so I just removed it. You cannot use bangs and lists in secondary inlets no more (this is cylone/max bullshit we don't want here). Bang method was actually removed as well.
 - [mono] 1st argument is now 'glide' in ms. 
@@ -49,6 +50,7 @@ Breaking changes:
 - [oscbank2~] has been deleted.
 
 Enhancements/fixes/other changes:
+- [adsr~] A bang now only retriggers if the gate is on (arguably a breaking change). We have now a new mode for immediate release (see breaking changes above, I'm not repeating it).
 - [play.file~] added support for more file formats and even weblinks.
 - [sfload] added an outlet to output information, added threaded mode, added support for more file formats and even weblinks.
 - [sample~], [player~], [gran.player~] and [pvoc.player~] are now also based on [sfload], so they support more file formats.
