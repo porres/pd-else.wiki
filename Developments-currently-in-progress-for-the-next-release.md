@@ -50,7 +50,7 @@ Breaking changes:
 - [oscbank2~] has been deleted.
 
 Enhancements/fixes/other changes:
-- [adsr~] A bang now only retriggers if the gate is on (arguably a breaking change). We have now a new mode for immediate release (see breaking changes above, I'm not repeating it). Fixed ADSR signal inputs (it was simply not really working, specially for linear).  
+- [adsr~] A bang now is not "retrigger", but an impulse at control rate, there's a new 'retrigger' message for control rate retriggering (and now it only retriggers if the gate is on). We have now a new mode for immediate release (see breaking changes above, I'm not repeating it). Fixed ADSR signal inputs (it was simply not really working, specially for linear). Fixed status output for MC signals. 
 - [play.file~] added support for more file formats and even weblinks.
 - [sfload] added an outlet to output information, added threaded mode, added support for more file formats and even weblinks.
 - [sample~], [player~], [gran.player~] and [pvoc.player~] are now also based on [sfload], so they support more file formats.
