@@ -105,6 +105,6 @@ Objects count: total of 565 (314 signal objects [130 of which are MC aware] and 
 **TUTORIAL:**
 - New examples and revisions to add the new objects, features and breaking changes in ELSE. 
 - New chapter on Modal Synthesis
-- Total number of examples is now 533!
+- Total number of examples is now 534!
 
 --------------------------------------
