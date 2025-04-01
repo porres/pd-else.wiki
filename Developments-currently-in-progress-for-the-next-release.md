@@ -87,7 +87,7 @@ Enhancements/fixes/other changes:
 - [parabolic~] now uses and internal wavetable for more efficiency
 - [resonant~] added 'bw' resonance mode.
 - [lowpass~]/[highpass~] added 't60' resonance mode.
-- [quantizer~] added a new mode, which combines floor (for negative) and ceil (for positive) values.
+- [quantizer~]/[quantizer] added a new mode, which combines floor (for negative) and ceil (for positive) values.
 - [crusher~] now uses the new quantizer~ mode from above (arguably a breaking change)
 - [envgen~] fixed a bug (actually a misconception) where ramps started one sample earlier. Added a possibility to set time in samples instead of ms. Maximum number of lines is now 1024
 - Added MC support to [gatehold~], [vca.m~], [gain2~], [asr~], [envgen~], [bl.osc~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~], [bl.imp2~], [imp2~], [tri~], [saw~], [saw2~], [vsaw~], [square~], [pulse~], [parabolic~], [gaussian~], [wavetable~], [wt2d~], [randpulse~], [randpulse2~], [stepnoise~], [rampnoise~] [pink~], [gbamn~], [cusp~], [gray~] and [white~].
