@@ -98,8 +98,8 @@ Enhancements/fixes/other changes:
 
 Objects count: total of 567 (316 signal objects [131 of which are MC aware] and 251 control objects)! 
 
-- 319 coded objects (207 signal objects  / 112 control objects)
-- 225 abstractions objects (87 signal objects / 138 control objects)
+- 320 coded objects (207 signal objects  / 113 control objects)
+- 224 abstractions objects (87 signal objects / 137 control objects)
 - 23 MERDA modular abstractions (22 audio / 1 control)
 
 --------------------------------------
