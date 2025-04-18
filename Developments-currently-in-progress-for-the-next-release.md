@@ -25,7 +25,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [adsr~] now a gate off before reaching the sustain point does not start the release right away (this allows you to trigger it with impulses). There's a new mode just for immediate release. 
+- [adsr~]/[asr~] now a gate off before reaching the sustain point does not start the release right away (this allows you to trigger it with impulses). There's a new mode just for immediate release. 
 - [sample~] no more 'load' message, args to open message change, size is now only in 'ms'
 - [format] outputs are now always symbols, before you could get float outputs. Also, we just have a simplified symbol output, no more lists or anythings. Hopefully I'll be able to get the 'list' output back, but it involved some bugs that I couldn't fix so I just removed it. You cannot use bangs and lists in secondary inlets no more (this is cylone/max bullshit we don't want here). Bang method was actually removed as well.
 - [mono] 1st argument is now 'glide' in ms. 
@@ -48,10 +48,10 @@ Breaking changes:
 - [resonbank~]/[resonbank2~] have basically been deleted and replaced by new objects with the same name - they're now based on [resonator~] and [resonator2~], with a different design.
 - [oscbank~] now uses a 'partial' list and not a frequency list, so names/method changed. The freq input now defaults to '1' and this makes [oscbank2~] completely obsolete.
 - [oscbank2~] has been deleted.
-- [asr~] has been deleted (one can just use [adsr~], [lag2~], [glide2~], there are many options).
 
 Enhancements/fixes/other changes:
 - [adsr~] A bang now is not "retrigger", but an impulse at control rate, there's a new 'retrigger' message for control rate retriggering (and now it only retriggers if the gate is on). We have now a new mode for immediate release (see breaking changes above, I'm not repeating it). Fixed ADSR signal inputs (it was simply not really working, specially for linear). Fixed status output for MC signals. 
+- [asr~], a bang now also works like an impulse (I'm repeating things). I actually just made the new [adsr~] code into a new [asr~] code... as a simplified version.
 - [play.file~] added support for more file formats and even weblinks.
 - [sfload] added an outlet to output information, added threaded mode, added support for more file formats and even weblinks.
 - [sample~], [player~], [gran.player~] and [pvoc.player~] are now also based on [sfload], so they support more file formats.
