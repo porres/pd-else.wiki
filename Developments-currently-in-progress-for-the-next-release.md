@@ -94,11 +94,11 @@ Enhancements/fixes/other changes:
 - [wavetable~ and [wt2d~] gained args to set xfading
 - Updated pdlua to 0.12.23 
 - M.E.R.D.A: Added MIDI-LEARN for all modules (this is only for the knobs). Replaced some number boxes that were attached to knobs by an internal number display mechanism (new feature from knob). Improved interface of [gendyn.m~], preset/symbol name fixes to [flanger.m~]. Now we have automatic midi mode detection for [plaits.m~] and [pluck.m~] when no signals are connected (still trying to get plaits right, huh? Yup, and MIDI input with monophony and trigger mode has been fixed). Added MC support to [vca.m~]. Increased range of [drive.m~] down to 0.1. Changed some objects to include the new [popmenu] GUI. [vco.m~] now uses the new MC functionalities of oscillators and doesn't need to load abstractions into [clone]. The [seq8.m~] module was worthless and got a decent upgrade, it's practically a new module. Added new modules (see below). Note that MERDA is still at alpha development phase, much experimental. Expect changes as it evolves.
-- 18 new objects: [float2imp~], [lace], [delace], [lace~], [delace~], [gatehold], [gaterelease~], [gaterelease], [popmenu], [scope3d~], [tanh~], [resonator~], [sfinfo], [dbgain~], [level~] plus [crusher.m~], [sfont.m~] and [level.m~] MERDA Modules.
+- 19 new objects: [float2imp~], [lace], [delace], [lace~], [delace~], [gatehold], [gaterelease~], [gaterelease], [popmenu], [scope3d~], [tanh~], [resonator~], [sfinfo], [smooth~], [dbgain~], [level~] plus [crusher.m~], [sfont.m~] and [level.m~] MERDA Modules.
 
-Objects count: total of 568 (317 signal objects [132 of which are MC aware] and 251 control objects)! 
+Objects count: total of 569 (318 signal objects [133 of which are MC aware] and 251 control objects)! 
 
-- 321 coded objects (208 signal objects  / 113 control objects)
+- 322 coded objects (209 signal objects  / 113 control objects)
 - 224 abstractions objects (87 signal objects / 137 control objects)
 - 23 MERDA modular abstractions (22 audio / 1 control)
 
