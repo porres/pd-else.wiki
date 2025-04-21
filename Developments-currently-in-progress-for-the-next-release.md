@@ -60,6 +60,7 @@ Enhancements/fixes/other changes:
 - [numbox~]'s number display is not preceded by "~" anymore (that was kinda stupid)
 - [format] fixed issues where empty symbols and symbols with escaped spaces didn't work. Added support '%a' and '%A' type. Added support for an escaped space flag as well as the apostrophe (') flag. Improved and added support for length modifiers. Improved syntax check which prevents a crash. Improved documentation. 
 - [knob] added new 'param', 'var', 'savestate', 'read only', 'loadbang', "active", "reset" and 'ticks' methods. Added the possibility to type in number values and also modes on how to display number values, plus new send symbols for 'activity', 'typing', 'tab' and 'enter'. New design more like plugdata. Changed some shortcuts to make it simpler and use 'double clicking' (this requires Pd 0.56-0 so it works in GOP).  Yup, a lot of shit here... properties were also significantly improved (I'm finally starting to learn how to deal with tcl/tk).
+- [autofade2~]/[autofade2.mc~] fixed immediate jump up for 0 ramp up.
 - [synth~] fixed polyphony bug.
 - [metronome~] fixed bug with 'set' message.
 - [midi2note] fixed range (octave 0-8)
