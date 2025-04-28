@@ -115,6 +115,6 @@ Objects count: total of 572 (320 signal objects [138 of which are MC aware] and 
 - Revised section on envelopes
 - New subtractive synthesis examples 
 - New chapter on Modal Synthesis
-- Total number of examples is now 554!
+- Total number of examples is now 554! (26 new ones)
 
 --------------------------------------
