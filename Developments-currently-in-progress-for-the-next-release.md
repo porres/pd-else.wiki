@@ -48,6 +48,7 @@ Breaking changes:
 - [resonbank~]/[resonbank2~] have basically been deleted and replaced by new objects with the same name - they're now based on [resonator~] and [resonator2~], with a different design.
 - [oscbank~] now uses a 'partial' list and not a frequency list, so names/method changed. The freq input now defaults to '1' and this makes [oscbank2~] completely obsolete.
 - [oscbank2~] has been deleted.
+- [envgen~] / [function~], simplified and got rid of '-exp' flag and message, also deleted 'expl' and 'expi' messages. A new curve message sets exponential factors for all or individual segments.
 
 Enhancements/fixes/other changes:
 - [adsr~] A bang now is not "retrigger", but an impulse at control rate, there's a new 'retrigger' message for control rate retriggering (and now it only retriggers if the gate is on). We have now a new mode for immediate release (see breaking changes above, I'm not repeating it). Fixed ADSR signal inputs (it was simply not really working, specially for linear). Fixed status output for MC signals. 
@@ -89,7 +90,8 @@ Enhancements/fixes/other changes:
 - [lowpass~]/[highpass~] added 't60' resonance mode.
 - [quantizer~]/[quantizer] added a new mode, which combines floor (for negative) and ceil (for positive) values.
 - [crusher~] now uses the new quantizer~ mode from above (arguably a breaking change)
-- [envgen~] fixed a bug (actually a misconception) where ramps started one sample earlier. Added a possibility to set time in samples instead of ms. Maximum number of lines is now 1024
+- [envgen~] fixed a bug (actually a misconception) where ramps started one sample earlier. Fixed 0-length lines. Added a possibility to set time in samples instead of ms. Maximum number of lines is now 1024. Added many curve options (sin/hann/log curve/lag).
+- [function~]: Added many curve options (sin/hann/log curve/lag).
 - [out~] family of abstractions now use [bitnormal~] so you won't blow your speakers beyond repair in edge cases.
 - [trig.delay~], [trig.delay2~]:  fixed bug where values different than '1' didn't work
 - Added MC support to [trig.delay~], [trig.delay2~], [gatehold~], [vca.m~], [gain2~], [asr~], [envgen~], [function~], [bl.osc~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~], [bl.imp2~], [imp2~], [tri~], [saw~], [saw2~], [vsaw~], [square~], [pulse~], [parabolic~], [gaussian~], [wavetable~], [wt2d~], [randpulse~], [randpulse2~], [stepnoise~], [rampnoise~] [pink~], [gbamn~], [cusp~], [gray~] and [white~].
@@ -113,6 +115,6 @@ Objects count: total of 571 (320 signal objects [138 of which are MC aware] and 
 - Revised section on envelopes
 - New subtractive synthesis examples 
 - New chapter on Modal Synthesis
-- Total number of examples is now 553!
+- Total number of examples is now 554!
 
 --------------------------------------
