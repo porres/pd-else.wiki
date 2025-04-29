@@ -1,7 +1,7 @@
 **13th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-This library/tutorial pack version needs at least Pd version 0.56-0 or above!
+This library/tutorial pack version needs at least Pd version 0.55-2 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v.1.0-rc13/README.md for more details (also available as a PDF in the download). You can also download ELSE directly via Pd (in Help => Find Externals). You can also download the latest hardcode bleeding edge from github actions for the main platforms.
 
@@ -99,12 +99,12 @@ Enhancements/fixes/other changes:
 - [wavetable~ and [wt2d~] gained args to set xfading
 - Updated pdlua to 0.12.23 
 - M.E.R.D.A: Added MIDI-LEARN for all modules (this is only for the knobs). Replaced some number boxes that were attached to knobs by an internal number display mechanism (new feature from knob). Improved interface of [gendyn.m~], preset/symbol name fixes to [flanger.m~]. Now we have automatic midi mode detection for [plaits.m~] and [pluck.m~] when no signals are connected (still trying to get plaits right, huh? Yup, and MIDI input with monophony and trigger mode has been fixed). Added MC support to [vca.m~]. Increased range of [drive.m~] down to 0.1. Changed some objects to include the new [popmenu] GUI. [vco.m~] now uses the new MC functionalities of oscillators and doesn't need to load abstractions into [clone]. The [seq8.m~] module was worthless and got a decent upgrade, it's practically a new module. Added new modules (see below). Note that MERDA is still at alpha development phase, much experimental. Expect changes as it evolves.
-- 22 new objects: [float2imp~], [lace], [delace], [lace~], [delace~], [gatehold], [gatedelay],[gatedelay~], [gaterelease~], [gaterelease], [popmenu], [scope3d~], [tanh~], [resonator~], [sfinfo], [smooth~], [smooth2~], [dbgain~], [level~] plus [crusher.m~], [sfont.m~] and [level.m~] MERDA Modules.
+- 22 new objects: [float2imp~], [lace], [delace], [lace~], [delace~], [gatehold], [gatedelay],[gatedelay~], [gaterelease~], [gaterelease], [popmenu], [scope3d~], [tanh~], [resonator~], [sfinfo], [smooth], [smooth2], [smooth~], [smooth2~], [dbgain~], [level~] plus [crusher.m~], [sfont.m~] and [level.m~] MERDA Modules.
 
-Objects count: total of 572 (320 signal objects [138 of which are MC aware] and 252 control objects)! 
+Objects count: total of 574 (320 signal objects [138 of which are MC aware] and 254 control objects)! 
 
 - 324 coded objects (211 signal objects  / 113 control objects)
-- 225 abstractions objects (87 signal objects / 138 control objects)
+- 227 abstractions objects (87 signal objects / 140 control objects)
 - 23 MERDA modular abstractions (22 audio / 1 control)
 
 --------------------------------------
