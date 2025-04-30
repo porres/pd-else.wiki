@@ -25,16 +25,16 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [adsr~]/[asr~] now a gate off before reaching the sustain point does not start the release right away (this allows you to trigger it with impulses). There's a new mode just for immediate release. There's a new exponential setting for curve factors, the old 'log' mode is renamed to 'lag' as it's the same of the [lag~] filter
-- [sample~] no more 'load' message, args to open message change, size is now only in 'ms'
+- [adsr~]/[asr~] now a gate off before reaching the sustain point does not start the release right away (this allows you to trigger it with impulses). There's a new mode just for immediate release. There's a new exponential setting for curve factors, the old 'log' mode is renamed to 'lag' as it's the same as used in the [lag~] object. For [adsr~], a bang now is not "retrigger", but an impulse at control rate, there's a new 'retrigger' message for control rate retriggering (and now it only retriggers if the gate is on). For [asr~] a bang now also works like an impulse.
+- [sample~] no more 'load' message, args to open message changed, size is now only in 'ms'
 - [format] outputs are now always symbols, before you could get float outputs. Also, we just have a simplified symbol output, no more lists or anythings. Hopefully I'll be able to get the 'list' output back, but it involved some bugs that I couldn't fix so I just removed it. You cannot use bangs and lists in secondary inlets no more (this is cylone/max bullshit we don't want here). Bang method was actually removed as well.
 - [mono] 1st argument is now 'glide' in ms. 
 - [sfont~] now uses 'mma' for bank selection (this alters how CC messages set the bank number)
 - [player~]/[play.file~] 'open' message does not play files right away anymore. 
-- [tabplayer~]/[player~] play message without args now play at default settings (whole file at trgular speed)
-- [envgen~] removed the 'maxsustain' parameter, use new [gaterelease~] or [gaterelease] objects. Removed the rightmost inlet, now a list input only sets the envelope and doesn't trigger it. Removed set message.
+- [tabplayer~]/[player~] play message without args now play at default settings (whole file at regular speed)
+- [envgen~] removed the 'maxsustain' parameter, use the new [gaterelease~] or [gaterelease] objects instead. Removed the rightmost inlet, now a list input only sets the envelope and doesn't trigger it. Removed set message.
 - [envgen~] / [function~], simplified and got rid of '-exp' flag and message, also deleted 'expl' and 'expi' messages. A new curve message sets exponential factors for all or individual segments.
-- [knob]: 'esc' key now deactivates the object. The 'ticks' message is renamed to 'steps' and there is a new 'ticks' message that toggles showing ticks on and off. The 'start' message has been renamed to 'arcstart'. The 'outline' message has been renamed to 'square' for better clarity. Design changed a bit to make it like it is in PlugData (they won), so we now fill the whole background color when in 'square mode' and the knob circle has an 85% proportion when in this case. Now, by default, the GUI is in a new 'loadbang' mode but I don't think this will influence old patches, but I'm afraid that some old patches might behave weird since I added a lot of new stuff. I changed the 'load' message behaviour to not update the object (this can arguably be considered a bug fix).
+- [knob]: 'esc' key now deactivates the object. The 'ticks' message is renamed to 'steps' and there is a new 'ticks' message that toggles showing ticks on and off. The 'start' message has been renamed to 'arcstart'. The 'outline' message has been renamed to 'square' for better clarity. Design changed a bit to make it like it is in PlugData (they won), so we now fill the whole background color when in 'square mode' and the knob circle has an 85% proportion in this case. Now, by default, the GUI is in a new 'loadbang' mode (I don't think this will influence old patches). I'm afraid some old patches might behave weird since I added a lot of new stuff. I changed the 'load' message behaviour to not update the object (this can arguably be considered a bug fix).
 - [wavetable~], [bl.wavetable~] and [wt2d~]: set message now sets frequencies because of the MC support in [wt~] and [wt2d~], while there's a new 'table' method to set the table name
 - [gbman~]/[cusp~] list method is now for MC, old list method is now renamed back to an old 'coeffs' method.
 - [f2s~]/[float2sig~] default value is now 10 ms.
@@ -45,31 +45,32 @@ Breaking changes:
 - [impseq~] list input removed, use the new [float2imp~] object to convert floats to impulses
 - [resonant~] now has 'q' as the default.
 - [resonant2~] has been removed
-- [decay~] has also been removed ([asr~] much better)
+- [decay2~] has also been removed ([asr~] much better)
 - [vcf2~] has been renamed to [resonator2~]
-- [resonbank~]/[resonbank2~] have basically been deleted and replaced by new objects with the same name - they're now based on [resonator~] and [resonator2~], with a different design.
-- [oscbank~] now uses a 'partial' list and not a frequency list, so names/method changed. The freq input now defaults to '1' and this makes [oscbank2~] completely obsolete.
-- [oscbank2~] has been deleted.
+- [resonbank~]/[resonbank2~] have basically been deleted and replaced by new objects with the same name - they're now based on the new objects [resonator~] and [resonator2~], with a different design.
+- [oscbank~] now uses a 'partial' list and not a frequency list. The freq input now defaults to '1' and this makes [oscbank2~] completely obsolete.
+- [oscbank2~] has been deleted since it became completely obsolete.
+- [sfload] load message changed the behaviour a bit
 
 
 Enhancements/fixes/other changes:
-- [adsr~] A bang now is not "retrigger", but an impulse at control rate, there's a new 'retrigger' message for control rate retriggering (and now it only retriggers if the gate is on). We have now a new mode for immediate release (see breaking changes above, I'm not repeating it). Fixed ADSR signal inputs (it was simply not really working, specially for linear). Fixed status output for MC signals. 
-- [asr~], a bang now also works like an impulse (I'm repeating things). I actually just made the new [adsr~] code into a new [asr~] code... as a simplified version.
-- [play.file~] added support for more file formats and even weblinks.
-- [sfload] added an outlet to output information, added threaded mode, added support for more file formats and even weblinks.
+- [adsr~] We have now a new mode for immediate release (see breaking changes above, I'm not repeating it). Fixed ADSR signal inputs (it was simply not really working, specially for linear). Fixed status output for MC signals. There's a new curve parameter that allows you to set the curvature.
+- [asr~] I actually just made the new [adsr~] code into a new [asr~] code... as a simplified version, so it's got the same impromevents.
+- [play.file~] added support for more file formats and even weblinks for online streaming!
+- [sfload] added an outlet to output information, added threaded mode, added support for more file formats and even weblinks for downloading.
 - [sample~], [player~], [gran.player~] and [pvoc.player~] are now also based on [sfload], so they support more file formats.
 - [sample~] improve extension management with [file splitext]
-- [sample~] and [tabplayer~] now are automatically integrated in a way that [tabplayer~] is always aware of the sample rate of the file loaded in [sample~], so it automatically adjusts the reading speed if it is different that the one Pd is running. 
+- [sample~] and [tabplayer~] now are automatically integrated in a way that [tabplayer~] is always aware of the sample rate of the file loaded in [sample~], so it automatically adjusts the reading speed if it is different than the one Pd is running with. 
 - [numbox~]'s number display is not preceded by "~" anymore (that was kinda stupid)
-- [format] fixed issues where empty symbols and symbols with escaped spaces didn't work. Added support '%a' and '%A' type. Added support for an escaped space flag as well as the apostrophe (') flag. Improved and added support for length modifiers. Improved syntax check which prevents a crash. Improved documentation. 
-- [knob] added new 'param', 'var', 'savestate', 'read only', 'loadbang', "active", "reset" and 'ticks' methods. Added the possibility to type in number values and also modes on how to display number values, plus new send symbols for 'activity', 'typing', 'tab' and 'enter'. New design more like plugdata. Changed some shortcuts to make it simpler and use 'double clicking' (this requires Pd 0.56-0 so it works in GOP).  Yup, a lot of shit here... properties were also significantly improved (I'm finally starting to learn how to deal with tcl/tk).
+- [format] fixed issues where empty symbols and symbols with escaped spaces didn't work. Added support '%a' and '%A' type. Added support for an escaped space flag. Improved and added support for length modifiers. Improved syntax check which prevents a crash. Improved documentation. 
+- [knob] added new 'param', 'var', 'savestate', 'read only', 'loadbang', "active", "reset" and 'ticks' methods. Added the possibility to type in number values and also modes on how to display these number values, plus new send symbols for 'activity', 'typing', 'tab' and 'enter'. New design more like plugdata. Changed some shortcuts to make it simpler. If you have the yet unreleased Pd 0.56-0 you calso use 'double clicking' in the same way that works in PlugData. Properties were also significantly improved (I'm finally starting to learn how to deal with this tcl/tk thingie). Yup, a lot of shit here... 
 - [autofade2~]/[autofade2.mc~] fixed immediate jump up for 0 ramp up.
 - [synth~] fixed polyphony bug.
 - [metronome~] fixed bug with 'set' message.
 - [midi2note] fixed range (octave 0-8)
 - [pulsecount~] fixed reset count to not output immediately, added bang to reset counter at control rate
 - [click] fixed regression bug where it stopped working.
-- [else] new 'dir' method to output ELSE's binary directory in a new rightmost outlet (since this functionality was removed from [dir]). The print information also includes the directory.
+- [else] new 'dir' method to output ELSE's binary directory in a new rightmost outlet. The print information also includes the directory.
 - [pic] added zoom capability finally (thanks to tim schoen) and added offset message (also thanks to tim).
 - [store] added 'sort' functionality.
 - [scales] fixed octave number argument. Added functionality to allow octave number as part of the note symbol.
@@ -86,7 +87,6 @@ Enhancements/fixes/other changes:
 - [dust~] added 'list', 'set' and '-mc' flag for managing Multichannel.
 - Tim made improvements to build on rpi/BSD and fixed lots of minor issues.
 - Thanks to Tim we have a whole new technique for band limited oscillators; [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~] and [bl.imp2~] have been redesigned to implement [elliptic blep](https://github.com/Signalsmith-Audio/elliptic-blep), which should provide better anti-aliasing.
-- updated to latest [plua].
 - [parabolic~] now uses and internal wavetable for more efficiency
 - [resonant~] added 'bw' resonance mode.
 - [lowpass~]/[highpass~] added 't60' resonance mode.
@@ -98,9 +98,9 @@ Enhancements/fixes/other changes:
 - [trig.delay~], [trig.delay2~]:  fixed bug where values different than '1' didn't work
 - Added MC support to [trig.delay~], [trig.delay2~], [gatehold~], [vca.m~], [gain2~], [decay~], [asr~], [envgen~], [function~], [bl.osc~], [bl.saw~], [bl.saw2~], [bl.vsaw~], [bl.square~], [bl.tri~], [bl.imp~], [bl.imp2~], [imp2~], [tri~], [saw~], [saw2~], [vsaw~], [square~], [pulse~], [parabolic~], [gaussian~], [wavetable~], [wt2d~], [randpulse~], [randpulse2~], [stepnoise~], [rampnoise~] [pink~], [gbamn~], [cusp~], [gray~] and [white~].
 - Also added midi input and soft sync to [imp2~], [tri~], [saw~], [saw2~], [vsaw~], [square~], [pulse~], [gaussian~] and [parabolic~].
-- [wavetable~ and [wt2d~] gained args to set xfading
+- [wavetable~] and [wt2d~] gained args to set xfading
 - Updated pdlua to 0.12.23 
-- M.E.R.D.A: Added MIDI-LEARN for all modules (this is only for the knobs). Replaced some number boxes that were attached to knobs by an internal number display mechanism (new feature from knob). Improved interface of [gendyn.m~], preset/symbol name fixes to [flanger.m~]. Now we have automatic midi mode detection for [plaits.m~] and [pluck.m~] when no signals are connected (still trying to get plaits right, huh? Yup, and MIDI input with monophony and trigger mode has been fixed). Added MC support to [vca.m~]. Increased range of [drive.m~] down to 0.1. Changed some objects to include the new [popmenu] GUI. [vco.m~] now uses the new MC functionalities of oscillators and doesn't need to load abstractions into [clone]. The [seq8.m~] module was worthless and got a decent upgrade, it's practically a new module. Added new modules (see below). Note that MERDA is still at alpha development phase, much experimental. Expect changes as it evolves.
+- M.E.R.D.A: Added MIDI-LEARN for all modules (this is only for the knobs). Replaced some number boxes that were attached to knobs by an internal number display mechanism (new feature from knob). Improved interface of [gendyn.m~], preset/symbol name fixes to [flanger.m~]. Now we have automatic midi mode detection for [plaits.m~] and [pluck.m~] when no signals are connected (still trying to get plaits right, huh? Yup! And bow MIDI input with monophony and trigger mode has been fixed in [plaits.m~]). Added MC support to [vca.m~]. Increased range of [drive.m~] down to 0.1. Changed some objects to include the new [popmenu] GUI. [vco.m~] now uses the new MC functionalities of oscillators and doesn't need to load abstractions into [clone]. The [seq8.m~] module was worthless and got a decent upgrade, it's practically a new module. Added new modules (see below). Note that MERDA is still at alpha development phase, much experimental. Expect changes as it evolves.
 - 22 new objects: [float2imp~], [lace], [delace], [lace~], [delace~], [gatehold], [gatedelay],[gatedelay~], [gaterelease~], [gaterelease], [popmenu], [scope3d~], [tanh~], [resonator~], [sfinfo], [smooth], [smooth2], [smooth~], [smooth2~], [dbgain~], [level~] plus [crusher.m~], [sfont.m~] and [level.m~] MERDA Modules.
 
 Objects count: total of 573 (319 signal objects [139 of which are MC aware] and 254 control objects)! 
