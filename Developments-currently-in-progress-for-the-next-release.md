@@ -16,7 +16,7 @@ RELEASE NOTES:
 Please support me on Patreon https://www.patreon.com/porres
 You can follow me on instagram as well if you like... I'm always posting Pd development stuff over there https://www.instagram.com/alexandre.torres.porres/ 
 
-I'm almost breaking the record for taking too long to release an update, which happened at the previous update. So yeah, there's just too much to talk about! I guess the delays in releasing updates is because it's been a little tricky and hard to sync the release cycles with PlugData.
+It's been a little bit over 7 months and I almost broke the record for taking too long to release an update, which happened at the previous update. So yeah, there's just too much to talk about! I guess the delays in releasing updates is because it's been a little tricky and hard to sync the release cycles with PlugData.
 
 Plugdata 0.9.2 should come out soon with ELSE RC13 and it's supposedly the last update before 1.0.0, so I've heard. And the plans were to get there still in 2025. This means ELSE could be at its last "Release Candidate" phase as I'm aiming to sync the final release with PlugData. Until then, I'll still make breaking changes and I can't wait until I can't do that anymore as I really feel bad. On the other hand, it's kind of inevitable when I'm always adding new stuff and redesigning and reconfiguring objects to include more functionalities. And I got a lot of new stuff!
 
