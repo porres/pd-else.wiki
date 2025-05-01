@@ -78,7 +78,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [adsr~] We have now a new mode for immediate release (see breaking changes above, I'm not repeating it). Fixed ADSR signal inputs (it was simply not really working, specially for linear). Fixed status output for MC signals. There's a new curve parameter that allows you to set the curvature.
-- [asr~] I actually just made the new [adsr~] code into a new [asr~] code... as a simplified version, so it's got the same impromevents.
+- [asr~] I actually just made the new [adsr~] code into a new [asr~] code... as a simplified version, so it's got the same impromevents/fixes.
 - [play.file~] added support for more file formats and even weblinks for online streaming!
 - [sfload] added an outlet to output information, added threaded mode, added support for more file formats and even weblinks for downloading.
 - [sample~], [player~], [gran.player~] and [pvoc.player~] are now also based on [sfload], so they support more file formats.
