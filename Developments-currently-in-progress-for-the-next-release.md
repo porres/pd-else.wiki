@@ -25,6 +25,7 @@ Breaking changes:
 - none.
 
 Enhancements/fixes/other changes:
+- [knob] added feedback protection for send/receive (this could blow up Pd and now it reports an error like atom boxes).
 - Added MC support to: none yet
 - M.E.R.D.A: nothing yet.
 - 0 new objects: [].
