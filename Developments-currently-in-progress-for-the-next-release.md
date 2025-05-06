@@ -22,18 +22,19 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- none.
+- [dir] open without a symbol now opens a dialog instead of loading the else directory.
 
 Enhancements/fixes/other changes:
 - [knob] added feedback protection for send/receive (this could blow up Pd and now it reports an error like atom boxes).
+- [dir] is now an abstraction based on [file], which gets this out of my back and makes it more portable I hope :) there were some bugs that get fixed with this! Added a mechanism to show just files or just folders. Added new 'show' / 'hide' methods to show you the files/folders from the directory in a 'text' window. A click opens the dialog window to choose the directory. Added a new 'random' message to pick a random possibility from the directory.
 - Added MC support to: none yet
 - M.E.R.D.A: nothing yet.
 - 0 new objects: [].
 
 Objects count: total of 573 (319 signal objects [139 of which are MC aware] and 254 control objects)! 
 
-- 323 coded objects (210 signal objects  / 113 control objects)
-- 227 abstractions objects (87 signal objects / 140 control objects)
+- 322 coded objects (210 signal objects  / 112 control objects)
+- 228 abstractions objects (87 signal objects / 141 control objects)
 - 23 MERDA modular abstractions (22 audio / 1 control)
 
 --------------------------------------
