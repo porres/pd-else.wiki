@@ -23,6 +23,7 @@ CHANGELOG:
 
 Breaking changes:
 - [dir] open without a symbol now opens a dialog instead of loading the else directory. If needed, this directory is given by the [else] binary since the previous version.
+- [brane.m~] swapped arguments.
 
 Enhancements/fixes/other changes:
 - [knob] added feedback protection for send/receive (this could blow up Pd and now it reports an error like atom boxes).
