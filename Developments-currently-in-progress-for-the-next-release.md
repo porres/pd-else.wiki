@@ -29,7 +29,8 @@ Enhancements/fixes/other changes:
 - [knob] added feedback protection for send/receive (this could blow up Pd and now it reports an error like atom boxes).
 - [dir] is now an abstraction based on [file], which gets this out of my back and makes it more portable I hope :) there was a Debian/Linux bug that also got fixed with this! Added a mechanism to show just files or just folders. Added new 'show' / 'hide' methods to show you the files/folders from the directory in a 'text' window. A click opens the dialog window to choose the directory. Added a new 'random' message to pick a random possibility from the directory. A show/hide message show the contents of a directory and shift+clicking also shows it.
 - [vocoder~] now there's a default argument for number of channels (16).
-- Added MC support to: none yet
+- [merge] fixed a bug where sometimes a cold inlet would trigger the object.
+- Added MC support to: none yet.
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
 - 0 new objects: [].
 
