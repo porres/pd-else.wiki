@@ -22,8 +22,9 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
+- [brane.m~] changed arguments.
+- [play.file~] removed "stream" support (use [streamin~] now). By the way, the streaming wasn't really working for all links and I fixed into the new object.
 - [dir] open without a symbol now opens a dialog instead of loading the else directory. If needed, this directory is given by the [else] binary since the previous version.
-- [brane.m~] swapped arguments.
 
 Enhancements/fixes/other changes:
 - [lowpass~]/[highpass~] fixed regression bug in RC13 where they got ruined (specially [highpass~]).
@@ -34,11 +35,11 @@ Enhancements/fixes/other changes:
 - [unmerge] fixed output on extra outlet.
 - Added MC support to: none yet.
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
-- 0 new objects: [].
+- 1 new object: [streamin~].
 
-Objects count: total of 573 (319 signal objects [139 of which are MC aware] and 254 control objects)! 
+Objects count: total of 574 (320 signal objects [139 of which are MC aware] and 254 control objects)! 
 
-- 322 coded objects (210 signal objects  / 112 control objects)
+- 323 coded objects (211 signal objects  / 112 control objects)
 - 228 abstractions objects (87 signal objects / 141 control objects)
 - 23 MERDA modular abstractions (22 audio / 1 control)
 
