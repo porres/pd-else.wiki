@@ -33,6 +33,7 @@ Enhancements/fixes/other changes:
 - [vocoder~] now there's a default argument for number of channels (16).
 - [merge] fixed a bug where sometimes a cold inlet would trigger the object.
 - [unmerge] fixed output on extra outlet.
+- [db2lin]/[lin2db] added support for list input.
 - Added MC support to: none yet.
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
 - 1 new object: [streamin~].
