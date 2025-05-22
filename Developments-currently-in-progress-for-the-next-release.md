@@ -27,6 +27,8 @@ Breaking changes:
 - [dir] open without a symbol now opens a dialog instead of loading the else directory. If needed, this directory is given by the [else] binary since the previous version.
 
 Enhancements/fixes/other changes:
+- fixed load message in [sfload] for loading a single channel to an array
+- Fixed compulation issues for some Linux distributions with objects linked to ffmpeg
 - [lowpass~]/[highpass~] fixed regression bug in RC13 where they got ruined (specially [highpass~]).
 - [knob] added feedback protection for send/receive (this could blow up Pd before and now it reports an error like atom boxes).
 - [dir] is now an abstraction based on [file], which gets this out of my back and makes it more portable I hope :) there was a Debian/Linux bug that also got fixed with this! Added a mechanism to show just files or just folders. Added new 'show' / 'hide' methods to show you the files/folders from the directory in a 'text' window. A click opens the dialog window to choose the directory. Added a new 'random' message to pick a random possibility from the directory. A show/hide message show the contents of a directory and shift+clicking also shows it.
