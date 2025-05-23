@@ -39,11 +39,11 @@ Enhancements/fixes/other changes:
 - [vsaw~] fixed phase bug.
 - Added MC support to: none yet.
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
-- 1 new object: [streamin~].
+- 2 new objects: [streamin~] and [mixdown~].
 
-Objects count: total of 574 (320 signal objects [139 of which are MC aware] and 254 control objects)! 
+Objects count: total of 575 (321 signal objects [140 of which are MC aware] and 254 control objects)! 
 
-- 323 coded objects (211 signal objects  / 112 control objects)
+- 324 coded objects (212 signal objects  / 112 control objects)
 - 228 abstractions objects (87 signal objects / 141 control objects)
 - 23 MERDA modular abstractions (22 audio / 1 control)
 
