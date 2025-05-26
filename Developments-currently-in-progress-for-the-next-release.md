@@ -37,11 +37,11 @@ Enhancements/fixes/other changes:
 - [unmerge] fixed output on extra outlet.
 - [db2lin]/[lin2db] added support for list input.
 - [vsaw~] fixed phase bug.
-- Added MC support to: none yet.
+- Added MC support to: [float2imp~].
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
-- 2 new objects: [streamin~] and [mixdown~].
+- 2 new objects: [streamin~] and [group~].
 
-Objects count: total of 575 (321 signal objects [140 of which are MC aware] and 254 control objects)! 
+Objects count: total of 575 (321 signal objects [141 of which are MC aware] and 254 control objects)! 
 
 - 324 coded objects (212 signal objects  / 112 control objects)
 - 228 abstractions objects (87 signal objects / 141 control objects)
