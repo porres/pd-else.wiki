@@ -40,7 +40,7 @@ Enhancements/fixes/other changes:
 - [vsaw~] fixed phase bug.
 - Added MC support to: [float2imp~].
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
-- [pan2] implemented a new MC support mode that the object now reacts to MC input. A new 'pan' message sets panning for all channels.
+- [pan2~] implemented a new MC support mode that the object now reacts to MC input. A new 'pan' message sets panning for all channels.
 - 5 new objects: [rand.dev], [list.harm], [supersaw~], [streamin~] and [group~].
 
 Objects count: total of 578 (322 signal objects [142 of which are MC aware] and 256 control objects)! 
