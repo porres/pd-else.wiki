@@ -38,12 +38,13 @@ Enhancements/fixes/other changes:
 - [unmerge] fixed output on extra outlet.
 - [db2lin]/[lin2db] added support for list input.
 - [vsaw~] fixed phase bug.
-- Added MC support to: [float2imp~].
+- Added MC support to: [float2imp~] and [pan~].
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
 - [pan2~] implemented a new MC support mode that the object now reacts to MC input. A new 'pan' message sets panning for all channels.
+- [pan~] added 'open' mode and "pan/gain/spread" messages to set parameters when no signals are connected.
 - 5 new objects: [rand.dev], [list.harm], [supersaw~], [streamin~] and [group~].
 
-Objects count: total of 578 (322 signal objects [142 of which are MC aware] and 256 control objects)! 
+Objects count: total of 578 (322 signal objects [143 of which are MC aware] and 256 control objects)! 
 
 - 324 coded objects (212 signal objects  / 112 control objects)
 - 231 abstractions objects (88 signal objects / 143 control objects)
