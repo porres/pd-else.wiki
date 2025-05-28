@@ -42,12 +42,12 @@ Enhancements/fixes/other changes:
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
 - [pan2~] implemented a new MC support mode that the object now reacts to MC input. A new 'pan' message sets panning for all channels.
 - [pan~] added 'open' mode and "pan/gain/spread" messages to set parameters when no signals are connected.
-- 5 new objects: [rand.dev], [list.harm], [supersaw~], [streamin~] and [group~].
+- 7 new objects: [ms.enc~], [ms.dec~], [rand.dev], [list.harm], [supersaw~], [streamin~] and [group~].
 
-Objects count: total of 578 (322 signal objects [143 of which are MC aware] and 256 control objects)! 
+Objects count: total of 580 (324 signal objects [145 of which are MC aware] and 256 control objects)! 
 
 - 324 coded objects (212 signal objects  / 112 control objects)
-- 231 abstractions objects (88 signal objects / 143 control objects)
+- 233 abstractions objects (90 signal objects / 143 control objects)
 - 23 MERDA modular abstractions (22 audio / 1 control)
 
 --------------------------------------
