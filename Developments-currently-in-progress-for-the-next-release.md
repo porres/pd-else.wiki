@@ -27,6 +27,7 @@ Breaking changes:
 - [dir] open without a symbol now opens a dialog instead of loading the else directory. If needed, this directory is given by the [else] binary since the previous version.
 - [pan2~] removed -mc flag, the MC support now is different and more like other objects in ELSE
 - [pan~] radians input mode is removed (the input in polar form had an issue and the way to fix it was using a new cartesian mode instead). Offset is now normalized from 0-1.
+- [count]: 'alt' message does not take a float argument anymore.
 
 Enhancements/fixes/other changes:
 - fixed load message in [sfload] for loading a single channel to an array
@@ -39,6 +40,7 @@ Enhancements/fixes/other changes:
 - [unmerge] fixed output on extra outlet.
 - [db2lin]/[lin2db] added support for list input.
 - [vsaw~] fixed phase bug.
+- [count] fixed bugs loading args and 
 - Added MC support to: [float2imp~] and [pan~].
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
 - [pan2~] implemented a new MC support mode that the object now reacts to MC input. A new 'pan' message sets panning for all channels.
