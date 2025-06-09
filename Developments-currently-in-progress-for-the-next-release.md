@@ -40,7 +40,7 @@ Enhancements/fixes/other changes:
 - [unmerge] fixed output on extra outlet.
 - [db2lin]/[lin2db] added support for list input.
 - [vsaw~] fixed phase bug.
-- [count] fixed bugs loading args and 
+- [count] Added random mode and fixed some bugs.
 - Added MC support to: [float2imp~] and [pan~].
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
 - [pan2~] implemented a new MC support mode that the object now reacts to MC input. A new 'pan' message sets panning for all channels.
