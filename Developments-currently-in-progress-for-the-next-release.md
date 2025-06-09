@@ -47,10 +47,10 @@ Enhancements/fixes/other changes:
 - [pan~] added 'open' mode and "pan/gain/spread" messages to set parameters when no signals are connected. Added a new cartesian input.
 - 13 new objects: [ms.enc~], [ms.dec~], [pan.stereo~], [width~], [rand.dev], [list.harm], [superosc~], [streamin~], [streamout~], [mix~] and [group~]. Plus [superosc.m~]
 
-Objects count: total of 585 (329 signal objects [149 of which are MC aware] and 256 control objects)! 
+Objects count: total of 586 (329 signal objects [149 of which are MC aware] and 257 control objects)! 
 
 - 328 coded objects (216 signal objects  / 112 control objects)
-- 233 abstractions objects (90 signal objects / 143 control objects)
+- 234 abstractions objects (90 signal objects / 144 control objects)
 - 24 MERDA modular abstractions (23 audio / 1 control)
 
 --------------------------------------
