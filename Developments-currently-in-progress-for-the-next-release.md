@@ -45,9 +45,9 @@ Enhancements/fixes/other changes:
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
 - [pan2~] implemented a new MC support mode that the object now reacts to MC input. A new 'pan' message sets panning for all channels.
 - [pan~] added 'open' mode and "pan/gain/spread" messages to set parameters when no signals are connected. Added a new cartesian input.
-- 14 new objects: [arpeggiator], [ms.enc~], [ms.dec~], [pan.stereo~], [width~], [rand.dev], [list.harm], [superosc~], [streamin~], [streamout~], [mix~] and [group~]. Plus [superosc.m~]
+- 15 new objects: [arpeggiator], [vca~], [ms.enc~], [ms.dec~], [pan.stereo~], [width~], [rand.dev], [list.harm], [superosc~], [streamin~], [streamout~], [mix~] and [group~]. Plus [superosc.m~]
 
-Objects count: total of 586 (329 signal objects [149 of which are MC aware] and 257 control objects)! 
+Objects count: total of 587 (330 signal objects [150 of which are MC aware] and 257 control objects)! 
 
 - 328 coded objects (216 signal objects  / 112 control objects)
 - 234 abstractions objects (90 signal objects / 144 control objects)
