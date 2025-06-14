@@ -51,7 +51,7 @@ Enhancements/fixes/other changes:
 - [expand~] fixed the gain compensation formula (yikes)
 - 15 new objects: [arpeggiator], [follow~], [vca~], [vca2~], [ms.enc~], [ms.dec~], [pan.stereo~], [width~], [rand.dev], [list.harm], [superosc~], [streamin~], [streamout~], [mix~] and [group~]. Plus [superosc.m~] and [vca2.m~].
 
-Objects count: total of 590 (333 signal objects [152 of which are MC aware] and 257 control objects)! 
+Objects count: total of 590 (333 signal objects [153 of which are MC aware] and 257 control objects)! 
 
 - 329 coded objects (217 signal objects  / 112 control objects)
 - 236 abstractions objects (92 signal objects / 144 control objects)
