@@ -30,6 +30,7 @@ Breaking changes:
 - [count]: 'alt' message does not take a float argument anymore.
 
 Enhancements/fixes/other changes:
+- [norm~] fixed the algorithm, which was pretty bad. Added an inlet for window time.
 - fixed load message in [sfload] for loading a single channel to an array
 - Fixed compulation issues for some Linux distributions with objects linked to ffmpeg
 - [lowpass~]/[highpass~] fixed regression bug in RC13 where they got ruined (specially [highpass~]).
