@@ -28,6 +28,7 @@ Breaking changes:
 - [pan2~] removed -mc flag, the MC support now is different and more like other objects in ELSE
 - [pan~]/[pan.mc~] radians input mode is removed (the input in polar form had an issue and the way to fix it was using a new cartesian mode instead). Offset is now normalized from 0-1.
 - [count]: 'alt' message does not take a float argument anymore.
+- [norm~] window size is now in ms, not samples
 
 Enhancements/fixes/other changes:
 - [norm~] fixed the algorithm, which was pretty bad. Added an inlet for window time.
