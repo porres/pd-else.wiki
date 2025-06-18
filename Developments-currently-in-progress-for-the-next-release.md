@@ -30,13 +30,14 @@ Breaking changes:
 - [count]: 'alt' message does not take a float argument anymore.
 - [norm~] window size is now in ms, not samples
 - [mov.avg~] removed 'abs' (absolute) mode
+- Deleted [sigs~], use [sig~] now that it has the same functionality since 0.56-0
 
 Enhancements/fixes/other changes:
 - [norm~] fixed the algorithm, which was pretty bad. Added an inlet for window time.
 - fixed load message in [sfload] for loading a single channel to an array
 - Fixed compulation issues for some Linux distributions with objects linked to ffmpeg
 - [lowpass~]/[highpass~] fixed regression bug in RC13 where they got ruined (specially [highpass~]).
-- [knob] added feedback protection for send/receive (this could blow up Pd before and now it reports an error like atom boxes).
+- [knob] added feedback protection for send/receive (this could blow up Pd before and now it reports an error like atom boxes). It now only understand double click to "reset", so it needs 0.56-0 to work inside abstractions (as with MERDA modules).
 - [knob]/[popmenu]/[numbox~], fixed bug to allow opening multiple properties windows.
 - [dir] is now an abstraction based on [file], which gets this out of my back and makes it more portable I hope :) there was a Debian/Linux bug that also got fixed with this! Added a mechanism to show just files or just folders. Added new 'show' / 'hide' methods to show you the files/folders from the directory in a 'text' window. A click opens the dialog window to choose the directory. Added a new 'random' message to pick a random possibility from the directory. A show/hide message show the contents of a directory and shift+clicking also shows it.
 - [vocoder~] now there's a default argument for number of channels (16). And it sounds better now I think, as I fixed/improved the [norm~] object used for normalization.
@@ -46,6 +47,7 @@ Enhancements/fixes/other changes:
 - [vsaw~] fixed phase bug.
 - [count] Added random mode and fixed some bugs.
 - [spectrograph~] Fixed resizing dimensions when in dB mode.
+- [spectograph~] and [graph~] now hide their names with the new 'visname' message to arrays from 0.56-0.
 - Added MC support to: [float2imp~] and [pan~].
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
 - [pan2~] implemented a new MC support mode that the object now reacts to MC input. A new 'pan' message sets panning for all channels.
@@ -53,9 +55,9 @@ Enhancements/fixes/other changes:
 - [expand~] fixed the gain compensation formula (yikes)
 - 15 new objects: [arpeggiator], [follow~], [vca~], [vca2~], [ms.enc~], [ms.dec~], [pan.stereo~], [width~], [rand.dev], [list.harm], [superosc~], [streamin~], [streamout~], [mix~] and [group~]. Plus [superosc.m~] and [vca2.m~].
 
-Objects count: total of 590 (333 signal objects [153 of which are MC aware] and 257 control objects)! 
+Objects count: total of 589 (332 signal objects [152 of which are MC aware] and 257 control objects)! 
 
-- 329 coded objects (217 signal objects  / 112 control objects)
+- 328 coded objects (216 signal objects / 112 control objects)
 - 236 abstractions objects (92 signal objects / 144 control objects)
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
