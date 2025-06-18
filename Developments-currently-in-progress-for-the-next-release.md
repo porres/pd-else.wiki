@@ -46,7 +46,7 @@ Enhancements/fixes/other changes:
 - [db2lin]/[lin2db] added support for list input.
 - [vsaw~] fixed phase bug.
 - [count] Added random mode and fixed some bugs.
-- [spectrograph~] Fixed resizing dimensions when in dB mode.
+- [spectrograph~] Fixed resizing dimensions when in dB mode. Removed -db/-log flag, now it defaults to these settings, use messages to change 
 - [spectograph~] and [graph~] now hide their names with the new 'visname' message to arrays from 0.56-0.
 - Added MC support to: [float2imp~] and [pan~].
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output).
