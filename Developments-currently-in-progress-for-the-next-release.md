@@ -30,6 +30,7 @@ Breaking changes:
 - [count]: 'alt' message does not take a float argument anymore.
 - [norm~] window size is now in ms, not samples
 - [mov.avg~] removed 'abs' (absolute) mode
+- [button] changed some messages and behaviour to make it possible to use it with [presets] (unlike [tgl], which is impossible).
 - Deleted [sigs~], use [sig~] now that it has the same functionality since 0.56-0
 
 Enhancements/fixes/other changes:
