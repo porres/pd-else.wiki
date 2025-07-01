@@ -44,6 +44,7 @@ Enhancements/fixes/other changes:
 - [vocoder~] now there's a default argument for number of channels (16). And it sounds better now I think, as I fixed/improved the [norm~] object used for normalization.
 - [merge] fixed a bug where sometimes a cold inlet would trigger the object.
 - [unmerge] fixed output on extra outlet.
+- [mouse] added 2 outlets for "mouse wheel" scrolling.
 - [db2lin]/[lin2db] added support for list input.
 - [vsaw~] fixed phase bug.
 - [count] Added random mode and fixed some bugs.
