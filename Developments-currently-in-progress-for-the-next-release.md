@@ -47,6 +47,7 @@ Enhancements/fixes/other changes:
 - [mouse] added 2 outlets for "mouse wheel" scrolling.
 - [db2lin]/[lin2db] added support for list input.
 - [vsaw~] fixed phase bug.
+- [colors] added functionality to convert symbols supported by tcl/tk (black, white, green, purple, magenta, chocolate, misty rose, etc).
 - [count] Added random mode and fixed some bugs.
 - [spectrograph~] Fixed resizing dimensions when in dB mode. Removed -db/-log flag, now it defaults to these settings, use messages to change 
 - [spectograph~] and [graph~] now hide their names with the new 'visname' message to arrays from 0.56-0.
