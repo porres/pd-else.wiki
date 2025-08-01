@@ -32,7 +32,7 @@ Breaking changes:
 - [mov.avg~] removed 'abs' (absolute) mode
 - [button] changed some messages and behaviour to make it possible to use it with [presets] (unlike [tgl], which is impossible). Changed color args and message so it also takes symbols.
 - Deleted [sigs~], use [sig~] now that it has the same functionality since 0.56-0
-- [del~] has been deprecated, use [del.in~] / [del.out~] now - the object hasn't been removed but will be in version 1.0!
+- [del~] has been deprecated and virtually deleted, use [del.in~] / [del.out~] now - the object hasn't been removed really but will be in version 1.0!
 
 Enhancements/fixes/other changes:
 - [norm~] fixed the algorithm, which was pretty bad. Added an inlet for window time.
