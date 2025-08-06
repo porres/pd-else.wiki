@@ -70,7 +70,7 @@ Objects count: total of 590 (333 signal objects [152 of which are MC aware] and 
 
 **TUTORIAL:**
 - New examples and revisions to add the new objects, features and breaking changes in ELSE. 
-- New and expanded subchapter about stereo imaging.
+- New and expanded subchapter about stereo imaging. Improved info on envelope following.
 - Total number of examples is now 561! 
 
 --------------------------------------
