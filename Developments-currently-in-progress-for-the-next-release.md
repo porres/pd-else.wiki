@@ -54,7 +54,7 @@ Enhancements/fixes/other changes:
 - [count] Added random mode and fixed some bugs.
 - [spectrograph~] Fixed resizing dimensions when in dB mode. Removed -db/-log flag, now it defaults to these settings, use messages to change 
 - [spectograph~] and [graph~] now hide their names with the new 'visname' message to arrays from 0.56-0.
-- Added MC support to: [float2imp~] and [pan~].
+- Added MC support to: [float2imp~], [timed.gate~] and [pan~].
 - [pan2~] implemented a new MC support mode that the object now reacts to MC input. A new 'pan' message sets panning for all channels.
 - [pan~]/[pan.mc~] added 'open' mode and "pan/gain/spread" messages to set parameters when no signals are connected. Added a new cartesian input.
 - [range.hsl~] fixed GOP bug where it didn't work at all.
@@ -63,7 +63,7 @@ Enhancements/fixes/other changes:
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, added "tab" navigation for some knobs in some modules. Many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output). A couple new modules (see below)
 - 17 new objects: [arpeggiator], [del.in~], [del.out~], [follow~], [vca~], [vca2~], [ms.enc~], [ms.dec~], [pan.stereo~], [width~], [rand.dev], [list.harm], [superosc~], [streamin~], [streamout~], [mix~] and [group~]. Plus [superosc.m~] and [vca2.m~].
 
-Objects count: total of 589 (332 signal objects [151 of which are MC aware] and 257 control objects)! 
+Objects count: total of 589 (332 signal objects [152 of which are MC aware] and 257 control objects)! 
 
 - 328 coded objects (216 signal objects / 112 control objects)
 - 236 abstractions objects (92 signal objects / 144 control objects)
