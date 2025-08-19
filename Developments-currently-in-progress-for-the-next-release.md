@@ -33,6 +33,7 @@ Breaking changes:
 - [button] changed some messages and behaviour to make it possible to use it with [presets] (unlike [tgl], which is impossible). Changed color args and message so it also takes symbols.
 - Deleted [sigs~], use [sig~] now that it has the same functionality since 0.56-0
 - [del~] has been deprecated and virtually deleted, use [del.in~] / [del.out~] now - the object hasn't been removed really but will be in version 1.0!
+- [trig.delay2~] has been deprecated and virtually deleted, the same functionality has been added to [trig.delay~] - the object hasn't been removed really but will be in version 1.0!
 
 Enhancements/fixes/other changes:
 - [norm~] fixed the algorithm, which was pretty bad. Added an inlet for window time.
@@ -58,12 +59,13 @@ Enhancements/fixes/other changes:
 - [pan~]/[pan.mc~] added 'open' mode and "pan/gain/spread" messages to set parameters when no signals are connected. Added a new cartesian input.
 - [range.hsl~] fixed GOP bug where it didn't work at all.
 - [expand~] fixed the gain compensation formula (yikes)
+- [trig.delay~] fixed timing accuracy and added ignore mode.
 - M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, added "tab" navigation for some knobs in some modules. Many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output). A couple new modules (see below)
 - 17 new objects: [arpeggiator], [del.in~], [del.out~], [follow~], [vca~], [vca2~], [ms.enc~], [ms.dec~], [pan.stereo~], [width~], [rand.dev], [list.harm], [superosc~], [streamin~], [streamout~], [mix~] and [group~]. Plus [superosc.m~] and [vca2.m~].
 
-Objects count: total of 590 (333 signal objects [152 of which are MC aware] and 257 control objects)! 
+Objects count: total of 589 (332 signal objects [151 of which are MC aware] and 257 control objects)! 
 
-- 329 coded objects (217 signal objects / 112 control objects)
+- 328 coded objects (216 signal objects / 112 control objects)
 - 236 abstractions objects (92 signal objects / 144 control objects)
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
