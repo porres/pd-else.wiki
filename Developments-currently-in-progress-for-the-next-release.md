@@ -55,6 +55,7 @@ Enhancements/fixes/other changes:
 - [count] Added random mode and fixed some bugs.
 - [spectrograph~] Fixed resizing dimensions when in dB mode. Removed -db/-log flag, now it defaults to these settings, use messages to change 
 - [spectograph~] and [graph~] now hide their names with the new 'visname' message to arrays from 0.56-0.
+- [timed.gate~] added 2nd outlet that sends impulses when gate hasn't finished.
 - Added MC support to: [float2imp~], [timed.gate~] and [pan~].
 - [pan2~] implemented a new MC support mode that the object now reacts to MC input. A new 'pan' message sets panning for all channels.
 - [pan~]/[pan.mc~] added 'open' mode and "pan/gain/spread" messages to set parameters when no signals are connected. Added a new cartesian input.
