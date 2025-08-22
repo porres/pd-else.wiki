@@ -59,6 +59,8 @@ Enhancements/fixes/other changes:
 - Added MC support to: [float2imp~], [timed.gate~] and [pan~].
 - [pan2~] implemented a new MC support mode that the object now reacts to MC input. A new 'pan' message sets panning for all channels.
 - [pan~]/[pan.mc~] added 'open' mode and "pan/gain/spread" messages to set parameters when no signals are connected. Added a new cartesian input.
+- [pad] added transparency and improved the code so it doesn't redraw all the time.
+- [slider2d] fixed initialization
 - [range.hsl~] fixed GOP bug where it didn't work at all.
 - [expand~] fixed the gain compensation formula (yikes)
 - [trig.delay~] fixed timing accuracy and added ignore mode.
