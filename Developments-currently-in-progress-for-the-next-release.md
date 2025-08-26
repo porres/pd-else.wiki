@@ -64,7 +64,7 @@ Enhancements/fixes/other changes:
 - [range.hsl~] fixed GOP bug where it didn't work at all.
 - [expand~] fixed the gain compensation formula (yikes)
 - [trig.delay~] fixed timing accuracy and added ignore mode.
-- M.E.R.D.A: fixed init errors in pluck.m~/plaits.m~, added "tab" navigation for some knobs in some modules. Many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, use [sfload] and supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output). A couple new modules (see below)
+- M.E.R.D.A: fixed init errors in [pluck.m~]/[plaits.m~]. Implemented a new mechanism for minimizing and maximizing the GUI or opening at a new window. Added "tab" navigation for most knobs in the modules. Many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, adopting [sfload] now with all its supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output). A couple new modules (see below)
 - 17 new objects: [arpeggiator], [del.in~], [del.out~], [follow~], [vca~], [vca2~], [ms.enc~], [ms.dec~], [pan.stereo~], [width~], [rand.dev], [list.harm], [superosc~], [streamin~], [streamout~], [mix~] and [group~]. Plus [superosc.m~] and [vca2.m~].
 
 Objects count: total of 589 (332 signal objects [152 of which are MC aware] and 257 control objects)! 
