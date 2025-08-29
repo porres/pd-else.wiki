@@ -33,6 +33,7 @@ Breaking changes:
 - [button] changed some messages and behaviour to make it possible to use it with [presets] (unlike [tgl], which is impossible). Changed color args and message so it also takes symbols.
 - Deleted [sigs~], use [sig~] now that it has the same functionality since 0.56-0
 - [timed.gate~] removed 2nd argument
+- [adsr~] the default is again "immediate release", removing the '-rel' flag and message for a new '-imp'/'imp' flag/message. The old one gives an error for now.
 - [del~] has been deprecated and virtually deleted, use [del.in~] / [del.out~] now - the object hasn't been removed really but will be in version 1.0!
 - [trig.delay2~] has been deprecated and virtually deleted, the same functionality has been added to [trig.delay~] - the object hasn't been removed really but will be in version 1.0!
 
