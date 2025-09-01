@@ -23,7 +23,7 @@ CHANGELOG:
 
 Breaking changes:
 - [brane.m~] changed arguments.
-- [play.file~] removed "stream" support (use [streamin~] now). By the way, the streaming wasn't really working for all links and I fixed into the new object.
+- [play.file~] removed "stream" support (this is for a new [streamin~] object that didn't make it in just yet). By the way, the streaming wasn't really working for all links and I'm fixing into the new object.
 - [dir] open without a symbol now opens a dialog instead of loading the else directory. If needed, this directory is given by the [else] binary since the previous version.
 - [pan2~] removed -mc flag, the MC support now is different and more like other objects in ELSE
 - [pan~]/[pan.mc~] radians input mode is removed (the input in polar form had an issue and the way to fix it was using a new cartesian mode instead). Offset is now normalized from 0-1.
@@ -69,11 +69,11 @@ Enhancements/fixes/other changes:
 - [ms2samps/samps2ms] only updates if a previous value was sent
 - [tabplayer~] fixed play message for windows
 - M.E.R.D.A: fixed init errors in [pluck.m~]/[plaits.m~]. Implemented a new mechanism for minimizing and maximizing the GUI or opening at a new window. Added "tab" navigation for most knobs in the modules. Added an impulse mode to [adsr.m~]. Many improvements to [brane.m~] (swapped args, no need to set file sample rate anymore, adopting [sfload] now with all its supported formats, use spacebar to play/stop, allow loading files relative to the patch that owns the abstraction. Master now also controls the independent voice output). A couple new modules (see below)
-- 17 new objects: [arpeggiator], [del.in~], [del.out~], [follow~], [vca~], [vca2~], [ms.enc~], [ms.dec~], [pan.stereo~], [width~], [rand.dev], [list.harm], [superosc~], [streamin~], [streamout~], [mix~] and [group~]. Plus [superosc.m~] and [vca2.m~].
+- 15 new objects: [arpeggiator], [del.in~], [del.out~], [follow~], [vca~], [vca2~], [ms.enc~], [ms.dec~], [pan.stereo~], [width~], [rand.dev], [list.harm], [superosc~], [mix~] and [group~]. Plus [superosc.m~] and [vca2.m~].
 
-Objects count: total of 589 (332 signal objects [152 of which are MC aware] and 257 control objects)! 
+Objects count: total of 587 (330 signal objects [152 of which are MC aware] and 257 control objects)! 
 
-- 328 coded objects (216 signal objects / 112 control objects)
+- 326 coded objects (214 signal objects / 112 control objects)
 - 236 abstractions objects (92 signal objects / 144 control objects)
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
