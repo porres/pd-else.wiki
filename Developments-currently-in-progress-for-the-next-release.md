@@ -25,6 +25,7 @@ Breaking changes:
 - none yet
 
 Enhancements/fixes/other changes:
+- Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
 - Added MC support to: 
 - M.E.R.D.A: 
 - 1 new object: [closebang].
