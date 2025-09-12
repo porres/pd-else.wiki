@@ -26,6 +26,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
+- [keyboard] fixed crash with the -tgl flag
 - Added MC support to: (um objeto novo com MC e adicionar um velho)
 - M.E.R.D.A: link stuff e mais um modulozinho
 - 2 new objects: [closebang] and [link].
