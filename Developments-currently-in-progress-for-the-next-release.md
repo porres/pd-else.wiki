@@ -26,13 +26,13 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
-- Added MC support to: 
-- M.E.R.D.A: 
-- 1 new object: [closebang].
+- Added MC support to: (um objeto novo com MC e adicionar um velho)
+- M.E.R.D.A: link stuff e mais um modulozinho
+- 2 new objects: [closebang] and [link].
 
-Objects count: total of 588 (330 signal objects [152 of which are MC aware] and 258 control objects)! 
+Objects count: total of 589 (330 signal objects [152 of which are MC aware] and 259 control objects)! 
 
-- 327 coded objects (214 signal objects / 113 control objects)
+- 328 coded objects (214 signal objects / 114 control objects)
 - 236 abstractions objects (92 signal objects / 144 control objects)
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
