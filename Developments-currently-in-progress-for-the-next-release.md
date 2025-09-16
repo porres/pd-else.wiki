@@ -29,7 +29,7 @@ Enhancements/fixes/other changes:
 - [keyboard] fixed crash with the -tgl flag
 - Added MC support to: (um objeto novo com MC e adicionar um velho)
 - M.E.R.D.A: link stuff e mais um modulozinho
-- 2 new objects: [closebang] and [link].
+- 2 new objects: [closebang] and [reorder].
 
 Objects count: total of 589 (330 signal objects [152 of which are MC aware] and 259 control objects)! 
 
