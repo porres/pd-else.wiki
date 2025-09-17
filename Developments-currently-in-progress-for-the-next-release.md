@@ -29,12 +29,12 @@ Enhancements/fixes/other changes:
 - [keyboard] fixed crash with the -tgl flag
 - Added MC support to: (um objeto novo com MC e adicionar um velho)
 - M.E.R.D.A: link stuff e mais um modulozinho
-- 6 new objects: [closebang], [intervals], [sortnote], [unique], [filter] and [reorder].
+- 7 new objects: [closebang], [intervals], [notes.on], [sortnote], [unique], [filter] and [reorder].
 
-Objects count: total of 593 (330 signal objects [152 of which are MC aware] and 263 control objects)! 
+Objects count: total of 594 (330 signal objects [152 of which are MC aware] and 264 control objects)! 
 
 - 329 coded objects (214 signal objects / 115 control objects)
-- 239 abstractions objects (92 signal objects / 147 control objects)
+- 240 abstractions objects (92 signal objects / 148 control objects)
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
 --------------------------------------
