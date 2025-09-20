@@ -22,7 +22,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- none yet
+- none yet, perhaps take noteinfo 2nd outlet
 
 Enhancements/fixes/other changes:
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
