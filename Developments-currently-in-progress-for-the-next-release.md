@@ -28,8 +28,10 @@ Enhancements/fixes/other changes:
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
 - fixed [samps2ms] and [ms2samps] which I fucked up with again and I can't believe the amount of headaches this has given me. Many other objects were broken because of this like [pvoc.player~] and [pvoc.live~].
 - [keyboard] fixed crash with the -tgl flag
+- [sender] has a new feature that allows one to "learn" which sender is sending values (like MIDI-learn).
+- [knob] the "send" feature of knob also has the same feature from [sender] as above.  
 - Added MC support to: (um objeto novo com MC e adicionar um velho)
-- M.E.R.D.A: link stuff e mais um modulozinho
+- M.E.R.D.A: Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from knobs and data coming from [sender] objects. This allows you to design your own set of controls amongst all parameters from all modules (that can be minimized in this case). 
 - 7 new objects: [closebang], [intervals], [notes.on], [sortnote], [unique], [filter] and [reorder].
 
 Objects count: total of 594 (330 signal objects [152 of which are MC aware] and 264 control objects)! 
