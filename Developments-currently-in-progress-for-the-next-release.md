@@ -22,7 +22,7 @@ CHANGELOG:
 **LIBRARY:**
 
 Breaking changes:
-- [ikeda~], [latoocarfian~], [lincong~], [logistic~], [quad~] and [henon~] - by adding multichannel support to thse chaotic generators, a list input now sets frequency and not coeffs. Some other changes happened to make them all more consistent.
+- [ikeda~], [latoocarfian~], [lincong~], [logistic~], [quad~], [standard~] and [henon~] - by adding multichannel support to thse chaotic generators, a list input now sets frequency and not coeffs. Some other changes happened to make them all more consistent.
 
 Enhancements/fixes/other changes:
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
@@ -30,11 +30,11 @@ Enhancements/fixes/other changes:
 - [keyboard] fixed crash with the -tgl flag
 - [sender] has a new feature that allows one to "learn" which sender is sending values (like MIDI-learn).
 - [knob] the "send" feature of knob also has the same feature from [sender] as above.  
-- Added MC support to: [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [henon~] and [quad~]
+- Added MC support to: [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [henon~] and [quad~]
 - M.E.R.D.A: Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from knobs and data coming from [sender] objects. This allows you to design your own set of controls amongst all parameters from all modules (that can be minimized in this case). Added a detune number box into vco.m~ / fixed annoying error when duplicating [pluck.m~].
 - 7 new objects: [closebang], [intervals], [notes.on], [sortnote], [unique], [filter] and [reorder].
 
-Objects count: total of 594 (330 signal objects [159 of which are MC aware] and 264 control objects)! 
+Objects count: total of 594 (330 signal objects [160 of which are MC aware] and 264 control objects)! 
 
 - 329 coded objects (214 signal objects / 115 control objects)
 - 240 abstractions objects (92 signal objects / 148 control objects)
