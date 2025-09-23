@@ -31,7 +31,7 @@ Enhancements/fixes/other changes:
 - [sender] has a new feature that allows one to "learn" which sender is sending values (like MIDI-learn).
 - [knob] the "send" feature of knob also has the same feature from [sender] as above.  
 - Added MC support to: [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~] and [henon~]
-- M.E.R.D.A: Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from knobs and data coming from [sender] objects. This allows you to design your own set of controls amongst all parameters from all modules (that can be minimized in this case). Added a detune number box into vco.m~ / fixed annoying error when duplicating pluck.m~
+- M.E.R.D.A: Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from knobs and data coming from [sender] objects. This allows you to design your own set of controls amongst all parameters from all modules (that can be minimized in this case). Added a detune number box into vco.m~ / fixed annoying error when duplicating [pluck.m~].
 - 7 new objects: [closebang], [intervals], [notes.on], [sortnote], [unique], [filter] and [reorder].
 
 Objects count: total of 594 (330 signal objects [158 of which are MC aware] and 264 control objects)! 
