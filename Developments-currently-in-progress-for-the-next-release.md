@@ -26,6 +26,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
+- [rec.file~]: fixed 'set' message.
 - fixed [samps2ms] and [ms2samps] which I fucked up with again and I can't believe the amount of headaches this has given me. Many other objects were broken because of this like [pvoc.player~] and [pvoc.live~].
 - [keyboard] fixed crash with the -tgl flag
 - [sender] has a new feature that allows one to "learn" which sender is sending values (like MIDI-learn).
