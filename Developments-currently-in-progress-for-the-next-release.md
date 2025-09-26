@@ -31,11 +31,11 @@ Enhancements/fixes/other changes:
 - [keyboard] fixed crash with the -tgl flag
 - [sender] has a new feature that allows one to "learn" which sender is sending values (like MIDI-learn).
 - [knob] the "send" feature of knob also has the same feature from [sender] as above.  
-- Added MC support to: [lowpass~], [vcf.m~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~] and [quad~]
+- Added MC support to: [lowpass~], [highpass~], [vcf.m~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~] and [quad~]
 - M.E.R.D.A: Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from knobs and data coming from [sender] objects. This allows you to design your own set of controls amongst all parameters from all modules (that can be minimized in this case). Added a detune number box into vco.m~ / fixed annoying error when duplicating [pluck.m~]. A new filter module based on [bob~]
 - 8 new objects: [closebang], [intervals], [notes.on], [sortnote], [unique], [filter] and [reorder]. Plus [bob.m~]
 
-Objects count: total of 595 (331 signal objects [165 of which are MC aware] and 264 control objects)! 
+Objects count: total of 595 (331 signal objects [166 of which are MC aware] and 264 control objects)! 
 
 - 329 coded objects (214 signal objects / 115 control objects)
 - 240 abstractions objects (92 signal objects / 148 control objects)
