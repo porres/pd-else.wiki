@@ -23,6 +23,7 @@ CHANGELOG:
 
 Breaking changes:
 - [ikeda~], [latoocarfian~], [lincong~], [logistic~], [quad~], [standard~], [lorenz~], [fbsine2~] and [henon~] - by adding multichannel support to thse chaotic generators, a list input now sets frequency and not coeffs. Some other changes happened to make them all more consistent.
+- [vco.m~] redesigned transposition mechanism
 
 Enhancements/fixes/other changes:
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
@@ -33,7 +34,7 @@ Enhancements/fixes/other changes:
 - [sender] has a new feature that allows one to "learn" which sender is sending values (like MIDI-learn).
 - [knob] the "send" feature of knob also has the same feature from [sender] as above.  
 - Added MC support to: [drive.m~], [drive~], [lowpass~], [lowshelf~], [highpass~], [highshelf~],[bandpass~], [resonant~], [bandstop~], [eq~], [vcf.m~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~] and [quad~]
-- M.E.R.D.A: Improved MC support (see above). Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from knobs and data coming from [sender] objects. This allows you to design your own set of controls amongst all parameters from all modules (that can be minimized in this case). Added number boxes for detuning and transposing in cents for [vco.m~] (and replaced the transposition knob with a number box, which arguably breaks things if you had a patch with midi learn for that knob) / fixed annoying error when duplicating [pluck.m~]. Fixed detaching on [lfo.m~]. A new filter module based on [bob~].
+- M.E.R.D.A: Improved MC support (see above). Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from knobs and data coming from [sender] objects. This allows you to design your own set of controls amongst all parameters from all modules (that can be minimized in this case). [vco.m~]: Added a new oscillator (bl.saw2~), a number boxes for detuning and replaced the transposition knob with more complicated and sophisticated number boxes for semitones, cents and ratio (breaking things). [pluck.m~]: fixed annoying error when duplicating it. Fixed detaching on [lfo.m~]. Added new filter module based on [bob~].
 - 8 new objects: [closebang], [intervals], [notes.on], [sortnote], [unique], [filter] and [reorder]. Plus [bob.m~]
 
 Objects count: total of 595 (331 signal objects [174 of which are MC aware] and 264 control objects)! 
