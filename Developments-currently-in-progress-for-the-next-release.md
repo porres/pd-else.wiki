@@ -31,6 +31,7 @@ Enhancements/fixes/other changes:
 - [rec.file~]: fixed 'set' message.
 - fixed [samps2ms] and [ms2samps] which I fucked up with again and I can't believe the amount of headaches this has given me. Many other objects were broken because of this like [pvoc.player~] and [pvoc.live~].
 - [keyboard] fixed crash with the -tgl flag
+- [midi.learn], forget now also deactivates the midi learn activation
 - [sender] has a new feature that allows one to "learn" which sender is sending values (like MIDI-learn).
 - [knob] the "send" feature of knob also has the same feature from [sender] as above.  
 - Added MC support to: [drive.m~], [drive~], [lowpass~], [lowshelf~], [highpass~], [highshelf~],[bandpass~], [resonant~], [bandstop~], [eq~], [vcf.m~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~] and [quad~]
