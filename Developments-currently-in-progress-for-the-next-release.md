@@ -33,7 +33,7 @@ Enhancements/fixes/other changes:
 - [keyboard] fixed crash with the -tgl flag
 - [midi.learn], forget now also deactivates the midi learn activation
 - [sender] has a new feature that allows one to "learn" which sender is sending values (like MIDI-learn).
-- [knob] the "send" feature of knob also has the same feature from [sender] as above.  
+- [knob] the "send" feature of knob also has the same feature from [sender] as above. Changed the display number format.
 - Added MC support to: [drive.m~], [drive~], [lowpass~], [lowshelf~], [highpass~], [highshelf~],[bandpass~], [resonant~], [bandstop~], [eq~], [vcf.m~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~] and [quad~]
 - M.E.R.D.A: Improved MC support (see above). Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from knobs and data coming from [sender] objects. This allows you to design your own set of controls amongst all parameters from all modules (that can be minimized in this case). [vco.m~]: Added a new oscillator (bl.saw2~), a number boxes for detuning and replaced the transposition knob with more complicated and sophisticated number boxes for semitones, cents and ratio (breaking things). [pluck.m~]: fixed annoying error when duplicating it. Fixed detaching on [lfo.m~]. Fixed initialization for [adsr.m~] and [sfont.m~]. Added new filter module based on [bob~].
 - 8 new objects: [closebang], [intervals], [notes.on], [sortnote], [unique], [filter] and [reorder]. Plus [bob.m~]
