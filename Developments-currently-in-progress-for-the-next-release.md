@@ -32,7 +32,7 @@ Enhancements/fixes/other changes:
 - [rec.file~]: fixed 'set' message.
 - fixed [samps2ms] and [ms2samps] which I fucked up with again and I can't believe the amount of headaches this has given me. Many other objects were broken because of this like [pvoc.player~] and [pvoc.live~].
 - [keyboard] fixed crash with the -tgl flag
-- [midi.learn], forget now also deactivates the midi learn activation
+- [midi.learn], forget now also deactivates the midi learn activation, added 'deactivate' message.
 - [sender]/[receiver] now work without the need to escape dollar signs in arguments anymore; [receiver] has a new feature that allows it to "learn" which sender is sending values (like MIDI-learn). It can listen to [sender] and built in send names in [knob] for that. A new '-local' flag makes [sender] and [receive] work locally within a single patch window, so even other objects with the same name on different windows will be independent.
 - [knob] besides the "send learn" feature above, the display number format changed.
 - Added MC support to: [drive.m~], [drive~], [vcf.m~], [lowpass~], [lowshelf~], [highpass~], [highshelf~],[bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~] and [quad~]
