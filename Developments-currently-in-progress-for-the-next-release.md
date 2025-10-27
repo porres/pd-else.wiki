@@ -27,15 +27,14 @@ Breaking changes:
 - [sender]/[receiver] now you shouldn't escape dollar signs in arguments anymore as it won't work like before
 
 Enhancements/fixes/other changes:
-- [sender]/[receiver] now work without the need to escape dollar signs in arguments anymore
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
 - fixed [timed.gate~]: control trigger and 2nd output when in retrigger mode.
 - [rec.file~]: fixed 'set' message.
 - fixed [samps2ms] and [ms2samps] which I fucked up with again and I can't believe the amount of headaches this has given me. Many other objects were broken because of this like [pvoc.player~] and [pvoc.live~].
 - [keyboard] fixed crash with the -tgl flag
 - [midi.learn], forget now also deactivates the midi learn activation
-- [sender] has a new feature that allows one to "learn" which sender is sending values (like MIDI-learn).
-- [knob] the "send" feature of knob also has the same feature from [sender] as above. Changed the display number format.
+- [sender]/[receiver] now work without the need to escape dollar signs in arguments anymore; [receiver] has a new feature that allows it to "learn" which sender is sending values (like MIDI-learn). It can listen to [sender] and built in send names in [knob] for that.
+- [knob] besides the "send learn" feature above, the display number format changed.
 - Added MC support to: [drive.m~], [drive~], [vcf.m~], [lowpass~], [lowshelf~], [highpass~], [highshelf~],[bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~] and [quad~]
 - M.E.R.D.A: Improved MC support (see above). Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from [else/knob] and data coming from [else/sender] objects (this allows you to design your own set of controls amongst all parameters from all modules, which can be minimized in this case). [vco.m~]: Added a new oscillator (bl.saw2~), a number boxes for detuning and replaced the transposition knob with more complicated and sophisticated number boxes for semitones, cents and ratio (breaking things). [pluck.m~]: fixed annoying error when duplicating it. Fixed detaching on [lfo.m~]. Fixed initialization for [adsr.m~] and [sfont.m~]. Fixed some other bugs. Added new filter module based on [bob~]. Now all attenuverters are logarithmic and you can see ALL Values from All modules (many of the hidden values before now show when hovering the mouse).
 - 8 new objects: [closebang], [intervals], [notes.on], [sortnote], [unique], [filter] and [reorder]. Plus [bob.m~]
