@@ -23,7 +23,6 @@ CHANGELOG:
 
 Breaking changes:
 - [ikeda~], [latoocarfian~], [lincong~], [logistic~], [quad~], [standard~], [lorenz~], [fbsine2~] and [henon~] - by adding multichannel support to thse chaotic generators, a list input now sets frequency and not coeffs. Some other changes happened to make them all more consistent.
-- [sender]/[receiver] now you shouldn't escape dollar signs in arguments anymore as it won't work like before
 
 Enhancements/fixes/other changes:
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
@@ -33,7 +32,7 @@ Enhancements/fixes/other changes:
 - [keyboard] fixed crash with the -tgl flag
 - [midi.learn], forget now also deactivates the midi learn activation, added 'deactivate' message.
 - [dec2frac] fixed initialization with default argument
-- [sender]/[receiver] now work without the need to escape dollar signs in arguments anymore; [receiver] has a new feature that allows it to "learn" which sender is sending values (like MIDI-learn), plus 'forget' and 'deactivate' messages. A new outlet outputs the learnt symbol. It can listen to [sender] and built-in send names in [knob] for that. A new '-local' flag makes [sender] and [receive] work locally within a single patch window, so even other objects with the same name on different windows will be independent.
+- [sender]/[receiver]: there's a new feature that allows [receiver] to "learn" which [sender] is sending values (like MIDI-learn), plus 'forget' and 'deactivate' messages. A new outlet outputs the learnt symbol. It can listen to [sender] and built-in send names in [knob] for that. A new '-local' flag makes [sender] and [receive] work locally within a single patch window, so even other objects with the same name on different windows will be independent.
 - [knob] besides the "send learn" feature above, the display number format changed.
 - Added MC support to: [drive.m~], [drive~], [vcf.m~], [lowpass~], [lowshelf~], [highpass~], [highshelf~],[bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~] and [quad~]
 - M.E.R.D.A: Improved MC support (see above). Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from [else/knob] and data coming from [else/sender] objects (this allows you to design your own set of controls amongst all parameters from all modules, which can be minimized in this case). [vco.m~]: Added a new oscillator (bl.saw2~) and a number boxes for detuning. [pluck.m~]: fixed annoying error when duplicating it. Fixed detaching on [lfo.m~]. Fixed initialization for [adsr.m~] and [sfont.m~]. Fixed some other bugs. Added new filter module based on [bob~]. Now all attenuverters are logarithmic and you can see ALL Values from All modules (many of the hidden values before now show when hovering the mouse). Watch out for some minor breaking changes and note that this project is still at an alpha stage. The PWM range is now 0-1 and transposition has been standardized from -24 to 24 semitones in oscillators (and decimal values are allowed for microtones).
