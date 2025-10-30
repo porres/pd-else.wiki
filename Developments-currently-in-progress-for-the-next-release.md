@@ -38,9 +38,9 @@ Enhancements/fixes/other changes:
 - M.E.R.D.A: Improved MC support (see above). Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from [else/knob] and data coming from [else/sender] objects (this allows you to design your own set of controls amongst all parameters from all modules, which can be minimized in this case). [vco.m~]: Added a new oscillator (bl.saw2~) and a number boxes for detuning. [pluck.m~]: fixed annoying error when duplicating it. Fixed detaching on [lfo.m~]. Fixed initialization for [adsr.m~] and [sfont.m~]. Fixed some other bugs. Added new filter module based on [bob~]. Now all attenuverters are logarithmic and you can see ALL Values from All modules (many of the hidden values before now show when hovering the mouse). Watch out for some minor breaking changes and note that this project is still at an alpha stage. The PWM range is now 0-1 and transposition has been standardized from -24 to 24 semitones in oscillators (and decimal values are allowed for microtones).
 - 8 new objects: [closebang], [intervals], [notes.on], [sortnote], [unique], [filter] and [reorder]. Plus [bob.m~]
 
-Objects count: total of 595 (331 signal objects [174 of which are MC aware] and 264 control objects)! 
+Objects count: total of 597 (333 signal objects [174 of which are MC aware] and 264 control objects)! 
 
-- 329 coded objects (214 signal objects / 115 control objects)
+- 331 coded objects (216 signal objects / 115 control objects)
 - 240 abstractions objects (92 signal objects / 148 control objects)
 - 26 MERDA modular abstractions (25 audio / 1 control)
 
