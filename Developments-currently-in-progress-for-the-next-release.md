@@ -23,6 +23,7 @@ CHANGELOG:
 
 Breaking changes:
 - [ikeda~], [latoocarfian~], [lincong~], [logistic~], [quad~], [standard~], [lorenz~], [fbsine2~] and [henon~] - by adding multichannel support to thse chaotic generators, a list input now sets frequency and not coeffs. Some other changes happened to make them all more consistent.
+- [arpeggiator]: there's a new unsorted mode now by default, "up/down" message/flag renamed to "forward/rev". You can sort now via a new 'sort' message/flag.
 
 Enhancements/fixes/other changes:
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
