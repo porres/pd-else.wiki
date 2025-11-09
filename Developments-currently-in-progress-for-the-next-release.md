@@ -52,6 +52,7 @@ Objects count: total of 599 (334 signal objects [175 of which are MC aware] and 
 
 **TUTORIAL:**
 - New examples and revisions to add the new objects, features and breaking changes in ELSE. 
-- Number of examples: 562! 
+- Revised subtractive synthesis examples, added new examples for keyboard pitch tracking. 
+- Number of examples: 565! 
 
 --------------------------------------
