@@ -1,7 +1,7 @@
 **15th Release Candidate of ELSE 1.0-0 (with Live Electronics Tutorial):**
 ---------------------------
 
-This library/tutorial pack version needs at least Pd version 0.56-1 or above!
+This library/tutorial pack version needs at least Pd version 0.56-2 or above!
 
 See downloads below in the "assets" tab and check the readme https://github.com/porres/pd-else/blob/v.1.0-rc15/README.md for more details (also available as a PDF in the download). You can also download ELSE directly via Pd (in Help => Find Externals). You can also download the latest hardcore bleeding edge from github actions for the main platforms. Note that the ELSE library is still in an experimental stage ("Release Candidate" phase at this point), this means some changes may occur to some of the objects and backwards compatibility is not guaranteed for future releases until the final stable release is made available.
 
