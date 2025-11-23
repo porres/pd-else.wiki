@@ -44,6 +44,7 @@ Enhancements/fixes/other changes:
 - [knob] besides the "send learn" feature above, the display number format changed and added a 'reload' message to reload the load value (and added alt/option+click for this same feature). I can't believe I'm still adding things to this object...
 - [adsr~] fixed a bug when jumping to the release phase before the sustain phase. 
 - [adsr~]/[asr~]: fixed initialization with flags. Added 'minsustain' / 'maxsustain' for advanced control of sustain time and to allow the object to be triggered as a one shot envelope via impulses. Added a new inlet for time multiplier. 
+- [decay~]: Now you can also feed it gate inputs and not just impulses
 - [envgen~]: Added a new inlet for time multiplier. 
 - [pm2~]/[pm4~]/[pm6~]: level inputs now also affect modulation level within the matrix, as it should
 - Added MC support to: [drive.m~], [drive~], [vcf.m~], [lowpass~], [lowshelf~], [highpass~], [highshelf~],[bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~] and [quad~]
