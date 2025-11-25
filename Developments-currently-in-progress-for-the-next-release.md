@@ -30,6 +30,7 @@ Breaking changes:
 
 
 Enhancements/fixes/other changes:
+- [pulsecount~] added a second outlet for "page" count.
 - [mono] improved management by sending note off messages of previously pressed notes.
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
 - [shaper~] added a clip function
