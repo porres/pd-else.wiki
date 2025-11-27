@@ -33,6 +33,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [pulsecount~] added a second outlet for "page" count and new messages to set page number and maximum pages, plus a set message to set the count.
+- [changed~], added a 2nd argument to set initial value
 - [mono] improved management by sending note off messages of previously pressed notes.
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
 - [shaper~] added a clip function
