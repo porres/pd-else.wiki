@@ -33,7 +33,8 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [pulsecount~] added a second outlet for "page" count and new messages to set page number and maximum pages, plus a set message to set the count.
-- [tempo~] added 'run', 'sync', 'tempo', 'swing' and 'set' messages.
+- [tempo~] added 'run', 'sync', 'tempo', 'swing' and 'set' methods.
+- [tempo] added, 'sync', 'tempo', 'swing', 'compensate' and 'set' methods. This is also now a compuled object and can now freeze/stop/pause when bpm = 0 like [tempo~].
 - [changed~], added a 2nd argument to set initial value
 - [mono] improved management by sending note off messages of previously pressed notes.
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
@@ -58,8 +59,8 @@ Enhancements/fixes/other changes:
 
 Objects count: total of 599 (335 signal objects [175 of which are MC aware] and 265 control objects)! 
 
-- 332 coded objects (217 signal objects / 115 control objects)
-- 242 abstractions objects (93 signal objects / 149 control objects)
+- 333 coded objects (217 signal objects / 116 control objects)
+- 241 abstractions objects (93 signal objects / 148 control objects)
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
 --------------------------------------
