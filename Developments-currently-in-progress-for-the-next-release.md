@@ -24,7 +24,7 @@ CHANGELOG:
 Breaking changes:
 - [ikeda~], [latoocarfian~], [lincong~], [logistic~], [quad~], [standard~], [lorenz~], [fbsine2~] and [henon~] - by adding multichannel support to thse chaotic generators, a list input now sets frequency and not coeffs. Some other changes happened to make them all more consistent.
 - [arpeggiator]: there's a new unsorted mode now by default, "up/down" message/flag renamed to "forward/rev". You can sort now via a new 'sort' message/flag.
-- [pm2~]/[pm4~]/[pm6~] and [pm6.m~]: detuning used to be applied to the frequency before ratio multiplication, which was wrong. Now it's applied later and allows you to set a fixed frequency if the ratio is 0. The level inputs now also affect modulation level within the matrix, as it should - the [pm6.m~] was also fixed by this by extension.
+- [pm2~]/[pm4~]/[pm6~] and [pm6.m~]: detuning used to be applied to the frequency before ratio multiplication, which was wrong. Now it's applied later and allows you to set a fixed frequency if the ratio is 0. The level inputs now also affect modulation level within the matrix, as it should have been from the start but I fucked that up - the [pm6.m~] was also fixed by this by extension.
 - [adsr~] disbled the newly included idea of an '-imp' flag/message. It still works, but expect errors to tell you to change. Now there's a new system based on "minimum sustain time" (see below).
 - [asr~] should have been made as [adsr~] in the last release and I guess I forgot about it. Now it like the new [adsr~] above anyway... the main difference is that it's back into "immediate release" by default.
 - [pulsecount~] is now indexed from 0.
@@ -33,8 +33,8 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [pulsecount~] added a second outlet for "page" count and new messages to set page number and maximum pages, plus a set message to set the count.
-- [tempo~] added 'run', 'sync', 'tempo', 'swing' and 'set' methods.
-- [tempo] added, 'sync', 'tempo', 'swing', 'compensate' and 'set' methods. This is also now a compuled object and can now freeze/stop/pause when bpm = 0 like [tempo~].
+- [tempo~] added 'start/stop', 'sync', 'tempo', 'swing' and 'set' messages. The swing method takes an extra 'cycle' parameter which is also set as the 3rd argument, which forces a compensation at the given cycle number. Just check the help file...
+- [tempo] added, 'sync', 'tempo', 'swing' (and 'cycle') and 'set' methods. This is also now a compiled object and can now freeze/stop/pause when bpm = 0 like [tempo~].
 - [changed~], added a 2nd argument to set initial value
 - [mono] improved management by sending note off messages of previously pressed notes.
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
@@ -51,8 +51,8 @@ Enhancements/fixes/other changes:
 - [knob] besides the "send learn" feature above, the display number format changed and added a 'reload' message to reload the load value (and added alt/option+click for this same feature). I can't believe I'm still adding things to this object...
 - [adsr~] fixed a bug when jumping to the release phase before the sustain phase. 
 - [adsr~]/[asr~]: fixed initialization with flags. Added 'minsustain' / 'maxsustain' for advanced control of sustain time and to allow the object to be triggered as a one shot envelope via impulses. Added a new inlet for time multiplier. 
-- [decay~]: Now you can also feed it gate inputs and not just impulses
 - [envgen~]: Added a new inlet for time multiplier. 
+- [decay~]: Now you can also feed it gate inputs and not just impulses
 - Added MC support to: [drive.m~], [drive~], [vcf.m~], [lowpass~], [lowshelf~], [highpass~], [highshelf~],[bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~] and [quad~]
 - M.E.R.D.A: Improved MC support (see above). Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from [else/knob] and data coming from [else/sender] objects (this allows you to design your own set of controls amongst all parameters from all modules, which can be minimized in this case). The [vcf.m~] module is now based on the new [moog~] object, with all its features - also added keyboard tracking; [vco.m~]: Added a new oscillator (bl.saw2~) and a number boxes for detuning. [pluck.m~]: fixed annoying error when duplicating it. the [seq.8m~] object has been replaced by a new [seq.m~] object with up 16 slots and many pages, check it out, it's awesome and has lots of new features. Fixed detaching on [lfo.m~]. Added attenuverters to [phaser.m~]. Fixed initialization for [adsr.m~] and [sfont.m~]. The [adsr.m~] module also has the new features from [adsr~]. Now all attenuverters are logarithmic and you can see ALL Values from All modules (many of the hidden values before now show when hovering the mouse). Watch out for some minor breaking changes and note that this project is still at an alpha stage: The PWM range is now 0-1 and transposition has been standardized from -24 to 24 semitones in oscillators (and decimal values are allowed for microtones). Plus some other other minor bug fixes.
 - 13 new objects: [moog~], [streamin~], [streamout~], [gatemin~], [gatemin], [closebang], [intervals], [notes.on], [sortnote], [unique], [filter] and [reorder]. Plus [seq.m~].
