@@ -43,6 +43,7 @@ Enhancements/fixes/other changes:
 - [rec.file~]: fixed 'set' message.
 - fixed [samps2ms] and [ms2samps] which I fucked up with again and I can't believe the amount of headaches this has given me. Many other objects were broken because of this like [pvoc.player~] and [pvoc.live~].
 - [keyboard] fixed crash with the -tgl flag
+- [graph~] fix saving the state and loading args
 - [midi.learn], forget now also deactivates the midi learn activation, added 'deactivate' message.
 - [dec2frac] fixed initialization with default argument
 - [mix~] added flag and message to set control gain values in dB (signal input is still only linear)
