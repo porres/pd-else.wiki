@@ -59,12 +59,12 @@ Enhancements/fixes/other changes:
 - [play.file~], fixed 'set' message when no files are opened or playing. Also fixed some memory leaks. Now it warns when pd's and file's sample rates differ.
 - Added MC support to: [above~], [tabread~], [detect~], [gate2imp~],[tempo~], [pimpmul~], [sh~], [downsample~], [play.file~], [tabreader~], [envelope~], [oscnoise~], [lowpass~], [lowshelf~], [highpass~], [highshelf~], [bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~], [quad~], [drive~], [drive.m~], [vcf.m~], [crush~], [crush.m~].
 - M.E.R.D.A: Improved MC support (see above). Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from [else/knob] and data coming from [else/sender] objects (this allows you to design your own set of controls amongst all parameters from all modules, which can be minimized in this case). The [vcf.m~] module is now based on the new [moog~] object, with all its features - also added keyboard tracking; [vco.m~]: Added a new oscillator (bl.saw2~) and a number boxes for detuning. [pluck.m~]: fixed annoying error when duplicating it. the [seq.8m~] object has been replaced by a new [seq.m~] object with up 16 slots and many pages, check it out, it's awesome and has lots of new features. Fixed detaching on [lfo.m~]. Added attenuverters to [phaser.m~]. Fixed initialization for [adsr.m~] and [sfont.m~]. The [adsr.m~] module also has the new features from [adsr~]. Now all attenuverters are logarithmic and you can see ALL Values from All modules (many of the hidden values before now show when hovering the mouse). Watch out for some minor breaking changes and note that this project is still at an alpha stage: The PWM range is now 0-1 and transposition has been standardized from -24 to 24 semitones in oscillators (and decimal values are allowed for microtones). Plus some other other minor bug fixes.
-- 16 new objects: [formlet~] (similar to an old [resonant2~] object that was deleted), [vosim~], [moog~], [streamin~], [streamout~], [gatemin~], [gatemin], [closebang], [intervals], [notes.on], [sortnote], [unique], [filter], [reorder] and [lsystem]. Plus [seq.m~].
+- 17 new objects: [formlet~] (similar to an old [resonant2~] object that was deleted), [vosim~], [moog~], [streamin~], [streamout~], [gatemin~], [gatemin], [closebang], [intervals], [notes.on], [sortnote], [unique], [filter], [reorder], [elapsed] and [lsystem]. Plus [seq.m~].
 
-Objects count: total of 602 (337 signal objects [188 of which are MC aware] and 267 control objects)! 
+Objects count: total of 603 (337 signal objects [188 of which are MC aware] and 268 control objects)! 
 
-- 336 coded objects (219 signal objects / 117 control objects)
-- 242 abstractions objects (93 signal objects / 149 control objects)
+- 334 coded objects (219 signal objects / 115 control objects)
+- 244 abstractions objects (93 signal objects / 151 control objects)
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
 --------------------------------------
@@ -72,6 +72,7 @@ Objects count: total of 602 (337 signal objects [188 of which are MC aware] and 
 **TUTORIAL:**
 - New examples and revisions to add the new objects, features and breaking changes in ELSE. 
 - Revised subtractive synthesis examples, added new examples for keyboard pitch tracking. 
+- Added a new section for formant synthesis. 
 - Number of examples: 565! 
 
 --------------------------------------
