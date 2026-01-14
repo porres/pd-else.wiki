@@ -43,7 +43,7 @@ Enhancements/fixes/other changes:
 - [shaper~] added a clip function.
 - fixed [timed.gate~]: control trigger and 2nd output when in retrigger mode.
 - [rec.file~]: fixed 'set' message.
-- fixed [samps2ms] and [ms2samps] which I fucked up with again and I can't believe the amount of headaches this has given me. Many other objects were broken because of this like [pvoc.player~] and [pvoc.live~].
+- fixed [samps2ms] and [ms2samps] which I fucked up with again and I can't believe the amount of headaches this has given me. Many other objects were broken because of this like [pvoc.player~] and [pvoc.live~]. Also, I added list support for [samps2ms] and [ms2samps].
 - [keyboard] fixed crash with the -tgl flag
 - [graph~] fix saving the state and loading args
 - [midi.learn], forget now also deactivates the midi learn activation, added 'deactivate' message.
