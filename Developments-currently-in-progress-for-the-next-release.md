@@ -50,6 +50,7 @@ Enhancements/fixes/other changes:
 - [graph~] fix saving the state and loading args
 - [midi.learn], forget now also deactivates the midi learn activation, added 'deactivate' message.
 - [dec2frac] fixed initialization with default argument
+- [sfont~] fixed some crashes when trying to load invalid programs
 - [mix~] added flag and message to set control gain values in dB (signal input is still only linear)
 - [phaser~] added signal inlets to set Q and wet.
 - [sender]/[receiver]: there's a new feature that allows [receiver] to "learn" which [sender] is sending values (like MIDI-learn), plus 'forget' and 'deactivate' messages. A new outlet outputs the learnt symbol. It can listen to [sender] and built-in send names in [knob] for that. A new '-local' flag makes [sender] and [receive] work locally within a single patch window, so even other objects with the same name on different windows will be independent.
