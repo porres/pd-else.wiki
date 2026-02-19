@@ -1,15 +1,14 @@
-Objects that have no similar: anal / buddy / capture / capture~ / coll / cycle / decide / decode / frameaccum~ / framedelta~ / funbuff / funnel / flush / forward / histo / kink~ / linedrive / prob / match / maximum / minimum / mousefilter / next / offer / peak / prob / pv / spray / substitute / teeth~ / trough / universal / vectral~
+Objects that have no similar: anal / buddy / capture / capture~ / cycle / decide / decode / frameaccum~ / framedelta~ / funbuff / funnel / flush / forward / kink~ / linedrive / prob / match / maximum / minimum / mousefilter / next / offer / peak / prob / pv / spray / substitute / teeth~ / trough / universal / vectral~
 
 But, here are some considerations:
-- maximum/minimum => [array max] [array min] (you need to set an array with the list)
-- for capture~ you can use print~ 
-- for kink~ you can use function~ (and function)
-- spike~ => else/status~ + else/detect~ => threshold + timer
-- anal is usually used with prob for markov chains, but you can use [else/markov] instead
-- teeth~ is just a comb reverberator wich can be constructed with else/ffdelay~ + else/fbdelay~
-- forward => just use message boxes with ";"
-- flush => poly has a flush option, so does [else/voices]
-- for [coll], you can use [text] which miller considers is a better design, but it's simpler. 
+- [maximum]/[minimum] => [array max] [array min] (you need to set an array with the list)
+- for [capture~] you can use [print~] 
+- for [kink~] you can use [function~] (and [function])
+- [spike~] => [else/status~] + [else/detect~] => [threshold~] + [timer]
+- [anal] is usually used with [prob] for markov chains, but you can use [else/markov] instead
+- [teeth~] is just a comb reverberator which can be constructed with else/ffdelay~ + [else/fbdelay~]
+- [forward] => just use message boxes with ";"
+- [flush] => [poly] has a flush option, so does [else/voices]
 
 --------
 
@@ -19,7 +18,7 @@ Alternatives:
 - operators >~ / <~ / %~ / etc => else/op~ => [expr~]
 - bitwise operators (bitand~ / bitor~, etc) => [expr~]
 - accum => else/add 
--acos/acosh/acos~/acos~/asin/asin~/atan~/atan2~/asin/asinh~/cosh/cosh~/cosx~/sinh/sinh~/sinx~/tanh/tanh~/tanx~ => [expr]/[expr~]
+- acos/acosh/acos~/acos~/asin/asin~/atan~/atan2~/asin/asinh~/cosh/cosh~/cosx~/sinh/sinh~/sinx~/tanh/tanh~/tanx~ => [expr]/[expr~]
 - active => else/canvas.active
 - append => [list append] 
 - atob/atodb~/dbtoa/dbtoa~ => db2lin/lin2db/db2lin~/lin2db/~
@@ -34,6 +33,7 @@ Alternatives:
 - changed => else/changed~
 - click~ => else/impseq~
 - clip/clip~ => clip/clip~
+- [coll] => [messcoll], and you can also use [text]
 - comb~ => else/comb.rev~
 - count~ => else/ramp~
 - cross~ => else/crossover~
