@@ -118,9 +118,9 @@ Alternatives:
 - xnotein/xnoteout => else/note.in / else/note.out
 - wave~ => else/wavetable~
 - zerox~ => else/zerocross~
-- zl => several dedicated objects include functionalities from it, such as: else/group, else/scramble, else/sort, else/reverse, else/rotate, else/sum, else/slice and else/stream
+- zl => several dedicated objects include functionalities from it, such as: else/group, else/scramble, else/sort, else/reverse, else/rotate, else/sum, else/slice and else/stream and others
 
 
 GUI:
 - comment => else/note
-- scope~ => else/oscope~
+- scope~ => else/scope~
