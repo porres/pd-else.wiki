@@ -49,6 +49,7 @@ Enhancements/fixes/other changes:
 - fixed [samps2ms] and [ms2samps] which I fucked up with again and I can't believe the amount of headaches this has given me. Many other objects were broken because of this like [pvoc.player~] and [pvoc.live~]. Also, I added list support for [samps2ms] and [ms2samps].
 - [keyboard] fixed crash with the -tgl flag
 - [graph~] fix saving the state and loading args
+- [midi] fixed improper timing issues when driven by external clock.
 - [midi.learn], forget now also deactivates the midi learn activation, added 'deactivate' message.
 - [dec2frac] fixed initialization with default argument
 - [sfont~] fixed some crashes when trying to load invalid programs
