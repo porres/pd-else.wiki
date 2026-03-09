@@ -63,6 +63,7 @@ Enhancements/fixes/other changes:
 - [decay~]: Now you can also feed it gate inputs and not just impulses
 - [quantizer~] allow more multichannel combinations.
 - [car2pol~]/[pol2car~] now have extra MAX named aliases: [cartopol~]/[poltocar~]. This serves to better integrate things in PlugData, and cyclone now carries these objects borrowed from ELSE.
+- [car2pol]/[pol2car] are now compiled objects with extra MAX named aliases as well, but perfectly interchangeable.
 - [play.file~], fixed 'set' message when no files are opened or playing. Also fixed some memory leaks. Now it warns when pd's and file's sample rates differ.
 - [envelope~] now the phase input is clipped from 0-1 (arguably a breaking change). 
 - [tabgen] fix "apply gauss", added logistic and cauchy distributions. 
@@ -73,8 +74,8 @@ Enhancements/fixes/other changes:
 
 Objects count: total of 610 (341 signal objects [195 of which are MC aware] and 269 control objects)! 
 
-- 339 coded objects (222 signal objects / 117 control objects)
-- 246 abstractions objects (95 signal objects / 151 control objects [including lua])
+- 341 coded objects (222 signal objects / 119 control objects)
+- 244 abstractions objects (95 signal objects / 149 control objects [including lua])
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
 --------------------------------------
