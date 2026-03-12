@@ -32,6 +32,7 @@ Breaking changes:
 
 
 Enhancements/fixes/other changes:
+- browser plugin has been revamped and now you can disable it via preferences
 - expanded maximum number of channels maxchans from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
 - [note] Fix initializing [note] with a zoomed patch.
 - [bl.square~]/[bl.vsaw~] fixed width arg not working.
