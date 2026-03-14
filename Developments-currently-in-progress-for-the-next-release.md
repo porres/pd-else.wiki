@@ -34,7 +34,7 @@ Breaking changes:
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences
 - expanded maximum number of channels maxchans from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
-- [note] Fix initializing [note] with a zoomed patch.
+- [note] Fix initializing [note] with a zoomed patch. Improvements to properties, like being able to use a dropmenu for system installed fonts.
 - [bl.square~]/[bl.vsaw~] fixed width arg not working.
 - [pulsecount~] added a second outlet for "page" count and new messages to set page number and maximum pages, plus a set message to set the count.
 - [tempo~] added 'start/stop', 'sync', 'tempo', 'swing' and 'set' messages. The swing method takes an extra 'cycle' parameter which is also set as the 3rd argument, which forces a compensation at the given cycle number. A 2nd outlet was added to output phase. A lot is going on, just check the help file...
