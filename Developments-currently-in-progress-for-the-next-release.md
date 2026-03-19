@@ -58,7 +58,7 @@ Enhancements/fixes/other changes:
 - [mix~] added flag and message to set control gain values in dB (signal input is still only linear)
 - [phaser~] added signal inlets to set Q and wet.
 - [sender]/[receiver]: there's a new feature that allows [receiver] to "learn" which [sender] is sending values (like MIDI-learn), plus 'forget' and 'deactivate' messages. A new outlet outputs the learnt symbol. It can listen to [sender] and built-in send names in [knob] for that. A new '-local' flag makes [sender] and [receive] work locally within a single patch window, so even other objects with the same name on different windows will be independent.
-- [knob]: fixed mouse wheel scrolling for Windows/Linux. Besides the new "send learn" feature mentioned above, the display number format changed and added a 'reload' message to reload the load value (and added alt/option+click for this same feature). Plus minor improvements to the properites and I can't believe I'm still adding things to this object...
+- [knob]: fixed mouse wheel scrolling for Windows/Linux. Besides the new "send learn" feature mentioned above, the display number format changed and added a 'reload' message to reload the load value (and added alt/option+click for this same feature). Plus significant improvements to the properties and I can't believe I'm still adding things to this object...
 - [adsr~] fixed a bug when jumping to the release phase before the sustain phase. 
 - [adsr~]/[asr~]: fixed initialization with flags. Added 'minsustain' / 'maxsustain' for advanced control of sustain time and to allow the object to be triggered as a one shot envelope via impulses. Added a new inlet for time multiplier. 
 - [envgen~]: Added a new inlet for time multiplier. 
