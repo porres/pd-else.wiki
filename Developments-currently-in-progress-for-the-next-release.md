@@ -33,6 +33,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences
+- [bicoeff] added args to filter type to set it via messages. Added staesavinf and a bang method, plus several other improvements in the code (for instance, calculations are now done on the C-side). Changing bandwidth now only affects horizontal axis change (so it doesn't affect the gain).
 - expanded maximum number of channels maxchans from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
 - [note] Fix initializing [note] with a zoomed patch. Improvements to properties, like being able to use a dropmenu for system installed fonts.
 - [bl.square~]/[bl.vsaw~] fixed width arg not working.
