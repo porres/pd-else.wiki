@@ -57,6 +57,7 @@ Enhancements/fixes/other changes:
 - [graph~] fix saving the state and loading args
 - [midi] fixed improper timing issues when driven by external clock.
 - [midi.learn], forget now also deactivates the midi learn activation, added 'deactivate' message.
+- [sequencer] added support for strings inside quotes, to support "C-2"
 - [dec2frac] fixed initialization with default argument
 - [sfont~] fixed some crashes when trying to load invalid programs
 - [mix~] added flag and message to set control gain values in dB (signal input is still only linear)
