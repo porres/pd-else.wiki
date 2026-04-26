@@ -58,7 +58,7 @@ Enhancements/fixes/other changes:
 - [midi] fixed improper timing issues when driven by external clock.
 - [midi.learn], forget now also deactivates the midi learn activation, added 'deactivate' message.
 - [sequencer] added support for strings inside quotes, to support "C-2" (a quarter flat note without thinking it is a chord). 
-- [score]/[score2]: added '-k', '-speed' and '-loop' flags. Add 'bar' method to set starting bar number. Add key modifiers to click and open/save files. Added 'beat' syntax for beat length. Added fractional notation syntax for [score].
+- [score]/[score2]: added '-k', '-speed' and '-loop' flags. Add 'bar' method to set starting bar number. Add key modifiers to click and open/save files. Added 'beat' syntax for beat length. Added fractional notation and note duration syntax for setting the timetag in [score].
 - [dec2frac] fixed initialization with default argument
 - [sfont~] fixed some crashes when trying to load invalid programs
 - [mix~] added flag and message to set control gain values in dB (signal input is still only linear)
