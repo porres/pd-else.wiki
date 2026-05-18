@@ -73,6 +73,7 @@ Enhancements/fixes/other changes:
 - [car2pol~]/[pol2car~] now have extra MAX named aliases: [cartopol~]/[poltocar~]. This serves to better integrate things in PlugData, and cyclone now carries these objects borrowed from ELSE.
 - [car2pol]/[pol2car] are now compiled objects with extra MAX named aliases as well, but perfectly interchangeable.
 - [play.file~], fixed 'set' message when no files are opened or playing. Fixed output when channels mismatch. Also fixed some memory leaks. Now it warns when pd's and file's sample rates differ.
+- [sample~] fixed 'save <symbol>' message.
 - [envelope~] now the phase input is clipped from 0-1 (arguably a breaking change). 
 - [tabgen] fix "apply gauss", added logistic and cauchy distributions. 
 - expanded MC support to [vsaw~].
