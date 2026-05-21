@@ -23,6 +23,7 @@ CHANGELOG:
 
 Breaking changes:
 - [ikeda~], [latoocarfian~], [lincong~], [logistic~], [quad~], [standard~], [lorenz~], [fbsine2~] and [henon~] - by adding multichannel support to thse chaotic generators, a list input now sets frequency and not coeffs. Some other changes happened to make them all more consistent.
+- [ikeda~], removed 2nd signal output for consistency and added a builtin DC Offset filter for usable audio range.
 - [arpeggiator]: there's a new unsorted mode now by default, "up/down" message/flag renamed to "forward/rev". You can sort now via a new 'sort' message/flag.
 - [pm2~]/[pm4~]/[pm6~] and [pm6.m~]: detuning used to be applied to the frequency before ratio multiplication, which was wrong. Now it's applied later and allows you to set a fixed frequency if the ratio is 0. The level inputs now also affect modulation level within the matrix, as it should have been from the start but I fucked that up - the [pm6.m~] was also fixed by this by extension.
 - [adsr~] disabled the newly included idea of an '-imp' flag/message. It still works, but expect errors to tell you to change. Now there's a new system based on "minimum sustain time" (see below).
