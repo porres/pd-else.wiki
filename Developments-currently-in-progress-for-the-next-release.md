@@ -34,20 +34,20 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences
-- [bicoeff] added args to filter type to set it via messages. Added staesavinf and a bang method, plus several other improvements in the code (for instance, calculations are now done on the C-side). Changing bandwidth now only affects horizontal axis change (so it doesn't affect the gain). Improved cursor management.
-- expanded maximum number of channels maxchans from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
-- [note] Fix initializing [note] with a zoomed patch. Improvements to properties, like being able to use a dropmenu for system installed fonts.
+- [bicoeff] added args to filter type to set it via messages. Added staesaving and a bang method, plus several other improvements in the code (for instance, calculations are now done on the C-side). Changing bandwidth now only affects horizontal axis change (so it doesn't affect the gain). Improved cursor management.
+- expanded maximum number of channel from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
+- [note] Fix initializing with a zoomed patch. Improvements to properties, like being able to use a dropmenu for system installed fonts.
 - [bl.square~] fixed waveform for width 0 and width 1. Fixed width arg not working.
-- [[bl.vsaw~] fixed waveform and width arg not working.
+- [bl.vsaw~] fixed waveform and width arg not working.
 - [pulsecount~] added a second outlet for "page" count and new messages to set page number and maximum pages, plus a set message to set the count.
 - [tempo~] added 'start/stop', 'sync', 'tempo', 'swing' and 'set' messages. The swing method takes an extra 'cycle' parameter which is also set as the 3rd argument, which forces a compensation at the given cycle number. A 2nd outlet was added to output phase. A lot is going on, just check the help file...
+- [tempo] added, 'sync', 'tempo', 'swing' (and 'cycle') and 'set' methods. This is also now a compiled object and can now freeze/stop/pause when bpm = 0 like [tempo~].
 - [bpm] - added list support
+- [mono] improved management by sending note off messages of previously pressed notes.
 - [voices] - added 'noteoff' method to free the voice with noteoff release 
 - [voices~] added support for polyphonic aftertouch and release velocity
-- [rand.u] added a 'hold' parameter to hold values from the last sequence to appear early on the next sequence of unrepeated random numbers. Also added an offset parameter.
-- [tempo] added, 'sync', 'tempo', 'swing' (and 'cycle') and 'set' methods. This is also now a compiled object and can now freeze/stop/pause when bpm = 0 like [tempo~].
+- [rand.u] added a 'hold' parameter to hold values from the last sequence and prevent them from appearing early on the next sequence of unrepeated random numbers. Also added an offset parameter.
 - [changed~], added a 2nd argument to set initial value
-- [mono] improved management by sending note off messages of previously pressed notes.
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
 - [shaper~] added a clip function.
 - [grain.live~] fixed annoying errors/warnings at initialization 
@@ -65,23 +65,23 @@ Enhancements/fixes/other changes:
 - [mix~] added flag and message to set control gain values in dB (signal input is still only linear)
 - [phaser~] added signal inlets to set Q and wet.
 - [sender]/[receiver]: there's a new feature that allows [receiver] to "learn" which [sender] is sending values (like MIDI-learn), plus 'forget' and 'deactivate' messages. A new outlet outputs the learnt symbol. It can listen to [sender] and built-in send names in [knob] for that. A new '-local' flag makes [sender] and [receive] work locally within a single patch window, so even other objects with the same name on different windows will be independent.
-- [knob]: Besides the new "send learn" feature mentioned above, the display number format changed and added a 'reload' message to reload the load value (and added alt/option+click for this same feature). Fixed mouse wheel scrolling for Windows/Linux. Fix outline color at initialization. Plus significant improvements to the properties and I can't believe I'm still adding things to this object...
+- [knob]: Many things besides the new "send learn" feature mentioned above. Fixed saving send/receive/var names with spaces. The display number format changed. Added a 'reload' message to reload the load value (and added alt/option+click for this same feature). Fixed mouse wheel scrolling for Windows/Linux. Fixed outline color at initialization. Plus other significant improvements to the properties and I can't believe I'm still adding things to this object...
 - [adsr~] fixed a bug when jumping to the release phase before the sustain phase. 
 - [adsr~]/[asr~]: fixed initialization with flags. Added 'minsustain' / 'maxsustain' for advanced control of sustain time and to allow the object to be triggered as a one shot envelope via impulses. Added a new inlet for time multiplier. 
 - [envgen~]: Added a new inlet for time multiplier. 
 - [decay~]: Now you can also feed it gate inputs and not just impulses
-- [quantizer~] allow more multichannel combinations.
 - [car2pol~]/[pol2car~] now have extra MAX named aliases: [cartopol~]/[poltocar~]. This serves to better integrate things in PlugData, and cyclone now carries these objects borrowed from ELSE.
-- [car2pol]/[pol2car] are now compiled objects with extra MAX named aliases as well, but perfectly interchangeable.
-- [play.file~], fixed 'set' message when no files are opened or playing. Fixed output when channels mismatch. Also fixed some memory leaks. Now it warns when pd's and file's sample rates differ.
+- [car2pol]/[pol2car] are now compiled objects with extra MAX named aliases as well, but perfectly interchangeable (exactly the same thing).
+- [play.file~], fixed 'set' message when no files are opened or playing. Fixed output when channels mismatch. Also fixed some memory leaks. Now it warns when Pd's and file's sample rates differ.
 - [sample~] fixed 'save <symbol>' message.
 - [envelope~] now the phase input is clipped from 0-1 (arguably a breaking change). 
 - [tabgen] fix "apply gauss", added logistic and cauchy distributions. 
-- expanded MC support to [vsaw~].
 - [pluck~] fixed an amplitude bug
-- [lua] updated pdlua to a new version that also loads luajit (faster). There countless new features for lua support, mostly for graphics, speacially allowing a properties window and image formats support.
-- [circle] is now a single .luajit code with properties window and not a pd abstraction that loaded circle.pd_lua as a dependency.
+- [lua] updated pdlua to a new version that also loads luajit (faster). There are countless new features for lua support, mostly for graphics, specially allowing a properties window and image formats support.
+- [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency.
 - [scope3d~] is now also a .luajit code instead of .pd_lua, which is faster and more efficient.
+- [quantizer~] now allows more multichannel combinations.
+- expanded MC support to [vsaw~].
 - Added MC support to: [above~], [tabread~], [detect~], [gate2imp~], [tempo~], [pimpmul~], [sh~], [downsample~], [play.file~], [tabreader~], [envelope~], [oscnoise~], [lowpass~], [lowshelf~], [highpass~], [highshelf~], [bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~], [quad~], [drive~], [drive.m~], [vcf.m~], [crush~], [crush.m~].
 - M.E.R.D.A: Improved MC support (see above). Now when you control/command + click on knobs, besides MIDI-Learn, you also learn from [else/knob] and data coming from [else/sender] objects (this allows you to design your own set of controls amongst all parameters from all modules, which can be minimized in this case). The [vcf.m~] module is now based on the new [moog~] object, with all its features - also added keyboard tracking; [vco.m~]: Added a new oscillator (bl.saw2~) and a number boxes for detuning. [pluck.m~]/[plaits.m~] improved MIDI management and now midi mode outputs a single channel. [pluck.m~]: fixed annoying error when duplicating it / huge noise when starting DSP. the [seq.8m~] object has been replaced by a new [seq.m~] object with up 16 slots and many pages, check it out, it's awesome and has lots of new features. Fixed detaching on [lfo.m~]. Added attenuverters to [phaser.m~]. Fixed initialization for [adsr.m~] and [sfont.m~]. The [adsr.m~] module also has the new features from [adsr~]. Now all attenuverters are logarithmic and you can see ALL Values from All modules (many of the hidden values before now show when hovering the mouse). Watch out for some minor breaking changes and note that this project is still at an alpha stage: The PWM range is now 0-1 and transposition has been standardized from -24 to 24 semitones in oscillators (and decimal values are allowed for microtones). Plus some other other minor bug fixes.
 - 26 new objects: [formlet~] (similar to an old [resonant2~] object that was deleted earlier), [formant~], [paf~], [vosim~], [formfm~], [packet~], [moog~], [pvretune~], [streamin~], [streamout~], [gatemin~], [gatemin], [closebang], [intervals], [notes.on], [sortnote], [unique], [filter], [reorder], [elapsed], [robin], [listspread], [shift], [messcoll], [fonts] and [lsystem]. Plus [seq.m~].
