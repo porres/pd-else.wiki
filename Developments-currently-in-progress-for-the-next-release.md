@@ -52,6 +52,7 @@ Enhancements/fixes/other changes:
 - [shaper~] added a clip function.
 - [grain.live~] fixed annoying errors/warnings at initialization 
 - fixed [timed.gate~]: control trigger and 2nd output when in retrigger mode.
+- fixed retriggering in [gatehold] and [gatehold~]
 - [rec.file~]: fixed 'set' message.
 - fixed [samps2ms] and [ms2samps] which I fucked up with again and I can't believe the amount of headaches this has given me. Many other objects were broken because of this like [pvoc.player~] and [pvoc.live~]. Also, I added list support for [samps2ms] and [ms2samps].
 - [keyboard] fixed crash with the -tgl flag
