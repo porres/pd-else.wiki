@@ -97,7 +97,7 @@ Objects count: total of 613 (341 signal objects [195 of which are MC aware] and 
 
 **TUTORIAL:**
 - New examples and revisions to add the new objects, features and breaking changes in ELSE. 
-- Revised section on envelopes. 
+- Revised section on envelopes and buffer/playing. 
 - Revised subtractive synthesis examples, added new examples for keyboard pitch tracking, self-oscillating filters. Swapped the basic filter and synthesis parts.
 - Added a new section for formant synthesis. 
 - Added a new example for nested allpass reverberators.
