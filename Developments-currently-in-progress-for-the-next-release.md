@@ -39,7 +39,7 @@ Enhancements/fixes/other changes:
 - [note] Fix initializing with a zoomed patch. Improvements to properties, like being able to use a dropmenu for system installed fonts.
 - [bl.square~] fixed waveform for width 0 and width 1. Fixed width arg not working.
 - [bl.vsaw~] fixed waveform and width arg not working.
-- [superosc~]/[superosc.m~], fixed loading args/flags and added a sync mode and sync inlet.
+- [superosc~]/[superosc.m~], fixed loading args/flags and added a sync mode, sync message and sync inlet at audio rate. Added a mixmode, mix value and spread value.
 - [pulsecount~] added a second outlet for "page" count and new messages to set page number and maximum pages, plus a set message to set the count.
 - [tempo~] added 'start/stop', 'sync', 'tempo', 'swing' and 'set' messages. The swing method takes an extra 'cycle' parameter which is also set as the 3rd argument, which forces a compensation at the given cycle number. A 2nd outlet was added to output phase. A lot is going on, just check the help file...
 - [tempo] added, 'sync', 'tempo', 'swing' (and 'cycle') and 'set' methods. This is also now a compiled object and can now freeze/stop/pause when bpm = 0 like [tempo~].
