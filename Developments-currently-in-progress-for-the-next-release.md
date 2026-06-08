@@ -73,7 +73,7 @@ added a sine wave with waveshaping.
 - [adsr~] fixed a bug when jumping to the release phase before the sustain phase. 
 - [adsr~]/[asr~]: fixed initialization with flags. Added 'minsustain' / 'maxsustain' for advanced control of sustain time and to allow the object to be triggered as a one shot envelope via impulses. Added a new inlet for time multiplier. 
 - [envgen~]: Added a new inlet for time multiplier. 
-- [decay~]: Now you can also feed it gate inputs and not just impulses
+- [decay~]: Now you can also feed it gate inputs and not just impulses. Fixed retriggering in control mode.
 - [car2pol~]/[pol2car~] now have extra MAX named aliases: [cartopol~]/[poltocar~]. This serves to better integrate things in PlugData, and cyclone now carries these objects borrowed from ELSE.
 - [car2pol]/[pol2car] are now compiled objects with extra MAX named aliases as well, but perfectly interchangeable (exactly the same thing).
 - [play.file~], fixed 'set' message when no files are opened or playing. Fixed output when channels mismatch. Also fixed some memory leaks. Now it warns when Pd's and file's sample rates differ.
