@@ -93,8 +93,8 @@ added a sine wave with waveshaping.
 
 Objects count: total of 621 (344 signal objects [200 of which are MC aware] and 277 control objects)! 
 
-- 347 coded objects (222 signal objects / 125 control objects [including lua])
-- 249 abstractions objects (98 signal objects / 151 control objects)
+- 349 coded objects (223 signal objects / 126 control objects [including lua])
+- 247 abstractions objects (97 signal objects / 150 control objects)
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
 --------------------------------------
