@@ -84,6 +84,7 @@ added a sine wave with waveshaping.
 - [lua] updated pdlua to a new version that also loads luajit (faster). There are countless new features for lua support, mostly for graphics, specially allowing a properties window and image formats support.
 - [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency.
 - [scope3d~] is now also a .luajit code instead of .pd_lua, which is faster and more efficient.
+- [op~] fixed some results for multichannel opeartions.
 - [quantizer~] now allows more multichannel combinations.
 - expanded MC support to [vsaw~].
 - Added MC support to: [norm~], [above~], [tabread~], [detect~], [gate2imp~], [tempo~], [pimpmul~], [sh~], [downsample~], [play.file~], [tabreader~], [envelope~], [oscnoise~], [lowpass~], [lowshelf~], [highpass~], [highshelf~], [bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~], [quad~], [power~], [drive~], [drive.m~], [vcf.m~], [crush~], [crush.m~].
