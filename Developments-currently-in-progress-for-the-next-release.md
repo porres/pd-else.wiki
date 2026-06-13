@@ -80,7 +80,7 @@ added a sine wave with waveshaping.
 - [sample~] fixed 'save <symbol>' message.
 - [envelope~] now the phase input is clipped from 0-1 (arguably a breaking change). 
 - [tabgen] fix "apply gauss", added logistic and cauchy distributions. 
-- [pluck~] fixed an amplitude bug
+- [pluck~]/[pm6.m~] fixed an amplitude burst bug 
 - [blockize~], added more features to be consistent with [sr~]/[nyquist~], such as var symbol name.
 - [lua] updated pdlua to a new version that also loads luajit (faster). There are countless new features for lua support, mostly for graphics, specially allowing a properties window and image formats support.
 - [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency.
