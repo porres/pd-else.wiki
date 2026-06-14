@@ -47,6 +47,7 @@ added a sine wave with waveshaping.
 - [tempo] added, 'sync', 'tempo', 'swing' (and 'cycle') and 'set' methods. This is also now a compiled object and can now freeze/stop/pause when bpm = 0 like [tempo~].
 - [bpm] - added list support and a beat length parameter.
 - [mono] improved management by sending note off messages of previously pressed notes. Added a bang output for trigger/retriggering
+- [mono~] fixed impulse retrigger values, which were always normalized
 - [voices] - added 'noteoff' method to free the voice with noteoff release 
 - [voices~] added support for polyphonic aftertouch and release velocity
 - [rand.u] added a 'hold' parameter to hold values from the last sequence and prevent them from appearing early on the next sequence of unrepeated random numbers. Also added an offset parameter.
