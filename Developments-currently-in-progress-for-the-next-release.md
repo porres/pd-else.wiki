@@ -72,8 +72,9 @@ added a sine wave with waveshaping.
 - [sender]/[receiver]: there's a new feature that allows [receiver] to "learn" which [sender] is sending values (like MIDI-learn), plus 'forget' and 'deactivate' messages. A new outlet outputs the learnt symbol. It can listen to [sender] and built-in send names in [knob] for that. A new '-local' flag makes [sender] and [receive] work locally within a single patch window, so even other objects with the same name on different windows will be independent.
 - [knob]: Many things besides the new "send learn" feature mentioned above. Fixed saving send/receive/var names with spaces. The display number format changed. Added a 'reload' message to reload the load value (and added alt/option+click for this same feature). Fixed mouse wheel scrolling for Windows/Linux. Fixed outline color at initialization. Added 'dirty' message to allow setting the patch dirty when changing things via messages. Plus other significant improvements to the properties and I can't believe I'm still adding things to this object...
 - [adsr~] fixed a bug when jumping to the release phase before the sustain phase. 
-- [adsr~]/[asr~]: fixed initialization with flags. Added 'minsustain' / 'maxsustain' for advanced control of sustain time and to allow the object to be triggered as a one shot envelope via impulses. Added a new inlet for time multiplier. Added a 'normalization' method.
-- [envgen~]: Added a new inlet for time multiplier. 
+- [adsr~]/[asr~]: fixed initialization with flags. Added 'minsustain' / 'maxsustain' for advanced control of sustain time and to allow the object to be triggered as a one shot envelope via impulses. 
+- [adsr~], [decay~], [asr~] and [envgen~]: add 'normalization' method
+- [adsr~]/[asr~]/[envgen~]: Added a new inlet for time multiplier. 
 - [decay~]: Now you can also feed it gate inputs and not just impulses. Fixed retriggering in control mode.
 - [car2pol~]/[pol2car~] now have extra MAX named aliases: [cartopol~]/[poltocar~]. This serves to better integrate things in PlugData, and cyclone now carries these objects borrowed from ELSE.
 - [car2pol]/[pol2car] are now compiled objects with extra MAX named aliases as well, but perfectly interchangeable (exactly the same thing).
