@@ -109,6 +109,6 @@ Objects count: total of 624 (346 signal objects [204 of which are MC aware] and 
 - Revised subtractive synthesis examples, added new examples for keyboard pitch tracking, self-oscillating filters. Swapped the basic filter and synthesis parts.
 - Added a new section for formant synthesis. 
 - Added a new example for nested allpass reverberators.
-- Number of examples: 595! 
+- Number of examples: 596! 
 
 --------------------------------------
