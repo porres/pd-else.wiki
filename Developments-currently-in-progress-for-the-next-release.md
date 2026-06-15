@@ -49,7 +49,6 @@ added a sine wave with waveshaping.
 - [mono] improved management by sending note off messages of previously pressed notes. Added a bang output for trigger/retriggering
 - [mono~] fixed impulse retrigger values, which were always normalized
 - [voices] - added 'noteoff' method to free the voice with noteoff release 
-- [voices~] added support for polyphonic aftertouch and release velocity
 - [rand.u] added a 'hold' parameter to hold values from the last sequence and prevent them from appearing early on the next sequence of unrepeated random numbers. Also added an offset parameter.
 - [changed~], added a 2nd argument to set initial value
 - Improved [crossover~], it is now a 4th order filter. The last one didn't sound good when adding the lowpass and highpass output.
