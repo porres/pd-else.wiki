@@ -87,7 +87,7 @@ added a sine wave with waveshaping.
 - [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency.
 - [scope3d~] is now also a .luajit code instead of .pd_lua, which is faster and more efficient.
 - [op~] fixed some results for multichannel opeartions.
-- [tremolo~] fixed depth parameter.
+- [tremolo~] fixed depth parameter and added signal input for rate/depth.
 - [vibrato~] added signal input for rate/depth.
 - [quantizer~] now allows more multichannel combinations.
 - expanded MC support to [vsaw~].
