@@ -101,6 +101,7 @@ added a sine wave with waveshaping.
 - [del.out~] added 'set' message to change the delay line name.
 - [ffdelay~] fixed setting the delay size with arguments.
 - [comb.rev~] added -size flag
+- [allpass.filt~] is now a compiled object
 - Expanded MC support to [vsaw~] and [xfade.mc~].
 - Fixed MC init on [rampnoise~], [stepnoise~], [randpulse~] and [randpulse2~].
 - Added MC support to: [biquads~], [comb.rev~], [stretch.shift~], [echo.rev~], [allpass.filt~], [ffdelay~], [revdelay~], [del.in~], [del.out~], [lfnoise~], [pluck~], [gendyn~], [damp.osc~], [blip~], [resonator~], [resonator2~], [xmod~],  [xmod2~], [pitch.shift~], [drunkard~], [morph~], [hann~], [rms~], [noisegate~], [expand~], [compress~], [mov.avg~], [mov.rms~], [shaper~], [meter~], [tremolo~], [vibrato~], [norm~], [above~], [tabread~], [detect~], [schmitt~], [status~], [pulsecount~], [pulsediv~], [trighold~], [toggleff~], [gate2imp~], [tempo~], [pimpmul~], [sh~], [downsample~], [play.file~], [tabreader~], [envelope~], [oscnoise~], [lowpass~], [lowshelf~], [highpass~], [highshelf~], [bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~], [quad~], [power~], [drive~], [drive.m~], [vcf.m~], [phaser~], [phaser.m~], [flanger~], [flanger.m~], [crush~], [crush.m~], [chorus~], [chorus.m~], [rm~] and [rm.m~].
