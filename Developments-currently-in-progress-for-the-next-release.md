@@ -44,6 +44,7 @@ Enhancements/fixes/other changes:
 - expanded maximum number of channel from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
 - [out~]/[out2~]/[out4~]/[out.mc~] - added [clip~ -1 1] before the output as a safe guard
 - [note] Fix initializing with a zoomed patch. Improvements to properties, like being able to use a dropmenu for system installed fonts.
+- [ctl.in] fixed listening controller 0.
 - [bl.square~] fixed waveform for width 0 and width 1. Fixed width arg not working.
 - [bl.vsaw~] fixed waveform and width arg not working.
 - [superosc~]: fixed loading args/flags and added a sync mode, sync message and a sync inlet. Also added a mixmode, mix value, plus spread value/spreadcurve. Also also added setting number of oscillators. Also also also added detuning mode. And also also also also
@@ -101,7 +102,7 @@ added a sine wave with waveshaping.
 - [del.out~] added 'set' message to change the delay line name.
 - [ffdelay~] fixed setting the delay size with arguments.
 - [comb.rev~] added -size flag
-- [allpass.filt~] is now a compiled object
+- [allpass.filt~] is now a compiled object and has many new multichannel features. There's also a new feedback inlet, suited for implementing phasers.
 - Expanded MC support to [vsaw~] and [xfade.mc~].
 - Fixed MC init on [rampnoise~], [stepnoise~], [randpulse~] and [randpulse2~].
 - Added MC support to: [biquads~], [comb.rev~], [stretch.shift~], [echo.rev~], [allpass.filt~], [ffdelay~], [revdelay~], [del.in~], [del.out~], [lfnoise~], [pluck~], [gendyn~], [damp.osc~], [blip~], [resonator~], [resonator2~], [xmod~],  [xmod2~], [pitch.shift~], [drunkard~], [morph~], [hann~], [rms~], [noisegate~], [expand~], [compress~], [mov.avg~], [mov.rms~], [shaper~], [meter~], [tremolo~], [vibrato~], [norm~], [above~], [tabread~], [detect~], [schmitt~], [status~], [pulsecount~], [pulsediv~], [trighold~], [toggleff~], [gate2imp~], [tempo~], [pimpmul~], [sh~], [downsample~], [play.file~], [tabreader~], [envelope~], [oscnoise~], [lowpass~], [lowshelf~], [highpass~], [highshelf~], [bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~], [quad~], [power~], [drive~], [drive.m~], [vcf.m~], [phaser~], [phaser.m~], [flanger~], [flanger.m~], [crush~], [crush.m~], [chorus~], [chorus.m~], [rm~] and [rm.m~].
