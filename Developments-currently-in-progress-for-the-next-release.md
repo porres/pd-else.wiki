@@ -35,6 +35,8 @@ Breaking changes:
 - [power~] the power parameter is now inversed (1/p) for the default mode.
 - [seq8.m~] deleted and replaced by a new [seq.m~] module
 - [notedur2ratio] has been renamed to [dur2beat] but can still be created with the old name. Also, support for list was added.
+- [del.in~] removed outlet to help with order of execution (just use [ffdelay~])
+- [phaser~] / [phaser.m~] / [flanger~] / [flanger.m~] have been refactored to conform to a more faithful implementation
 
 
 Enhancements/fixes/other changes:
