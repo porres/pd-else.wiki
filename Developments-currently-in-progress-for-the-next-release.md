@@ -31,7 +31,7 @@ Breaking changes:
 - [asr~] should have been made as [adsr~] in the last release and I guess I forgot about it. Now it like the new [adsr~] above anyway... the main difference is that it's back into "immediate release" by default.
 - [mov.avg~] / [mov.rms~], removed right signal inlet.
 - [pulsecount~] is now indexed from 0.
-- [drive~] mode 1 has been replaced by 'atan', and this mode is now moved to a new mode in [power~].
+- [drive~] mode 1 has been removed and is now a new mode in [power~].
 - [power~] the power parameter is now inversed (1/p) for the default mode.
 - [seq8.m~] deleted and replaced by a new [seq.m~] module
 - [notedur2ratio] has been renamed to [dur2beat] but can still be created with the old name. Also, support for list was added.
@@ -44,7 +44,8 @@ Breaking changes:
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences.
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
-- [drive~] added 5 new more soft clipping modes.
+- [drive~] added 6 new more soft clipping modes.
+- [power~] added a new mode which used to be mode 1 in [drive~]
 - [bicoeff] added args to filter type to set it via messages. Added staesaving and a bang method, plus several other improvements in the code (for instance, calculations are now done on the C-side). Changing bandwidth now only affects horizontal axis change (so it doesn't affect the gain). Improved cursor management.
 - expanded maximum number of channel from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
 - [out~]/[out2~]/[out4~]/[out.mc~] - added [clip~ -1 1] before the output as a safe guard
