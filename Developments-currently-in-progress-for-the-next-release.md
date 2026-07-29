@@ -44,7 +44,7 @@ Breaking changes:
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences.
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
-- [drive~] added 4 new more soft clipping modes.
+- [drive~] added 5 new more soft clipping modes.
 - [bicoeff] added args to filter type to set it via messages. Added staesaving and a bang method, plus several other improvements in the code (for instance, calculations are now done on the C-side). Changing bandwidth now only affects horizontal axis change (so it doesn't affect the gain). Improved cursor management.
 - expanded maximum number of channel from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
 - [out~]/[out2~]/[out4~]/[out.mc~] - added [clip~ -1 1] before the output as a safe guard
