@@ -49,6 +49,7 @@ Enhancements/fixes/other changes:
 - [power~] added a new mode which used to be mode 1 in [drive~]
 - [bicoeff] added args to filter type to set it via messages. Added staesaving and a bang method, plus several other improvements in the code (for instance, calculations are now done on the C-side). Changing bandwidth now only affects horizontal axis change (so it doesn't affect the gain). Improved cursor management.
 - expanded maximum number of channel from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
+- [stack] now reports "-1" when empty, also improved the right outlet output
 - [out~]/[out2~]/[out4~]/[out.mc~] - added [clip~ -1 1] before the output as a safe guard
 - [note] Fix initializing with a zoomed patch. Improvements to properties, like being able to use a dropmenu for system installed fonts.
 - [ctl.in] fixed listening controller 0.
