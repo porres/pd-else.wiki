@@ -40,6 +40,7 @@ Breaking changes:
 - [duck~] renamed to [sidechain~] cause that's what it actually is.
 - [lop2~] renamed to [lop3~]
 - [lowpass~]/[highpass~] default Q is now sqrt(0.5) (arguably not a breaking change).
+- [notedur2ratio] renamed to [dur2beat].
 
 
 Enhancements/fixes/other changes:
