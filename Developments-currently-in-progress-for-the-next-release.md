@@ -35,6 +35,7 @@ Breaking changes:
 - [power~] the power parameter is now inversed (1/p) for the default mode.
 - [seq8.m~] deleted and replaced by a new [seq.m~] module
 - [notedur2ratio] has been renamed to [dur2beat] but can still be created with the old name. Also, support for list was added.
+- [stack] has been renamed to [deque], but can still be created with the old name. Also, support for list was added. It now reports "-1" when empty, also improved the right outlet output.
 - [del.in~] removed outlet to help with order of execution (just use [ffdelay~])
 - [phaser~] / [phaser.m~] / [flanger~] / [flanger.m~] have been refactored to conform to a more faithful implementation
 - [duck~] renamed to [sidechain~] cause that's what it actually is.
@@ -49,7 +50,6 @@ Enhancements/fixes/other changes:
 - [power~] added a new mode which used to be mode 1 in [drive~]
 - [bicoeff] added args to filter type to set it via messages. Added staesaving and a bang method, plus several other improvements in the code (for instance, calculations are now done on the C-side). Changing bandwidth now only affects horizontal axis change (so it doesn't affect the gain). Improved cursor management.
 - expanded maximum number of channel from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
-- [stack] now reports "-1" when empty, also improved the right outlet output
 - [out~]/[out2~]/[out4~]/[out.mc~] - added [clip~ -1 1] before the output as a safe guard
 - [note] Fix initializing with a zoomed patch. Improvements to properties, like being able to use a dropmenu for system installed fonts.
 - [ctl.in] fixed listening controller 0.
