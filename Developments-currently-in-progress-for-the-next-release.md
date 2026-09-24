@@ -45,6 +45,8 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences.
+- [op] added "!-" and "!/".
+- [op~] allow lists as arguments and added "*~", "-~", "+~", "/~", "!-" and "!/".
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
 - [drive~] added 6 new more soft clipping modes.
 - [power~] added a new mode which used to be mode 1 in [drive~]
