@@ -45,7 +45,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences.
-- [plaits~] (and [plaits.m~] by extension) fixed tuning as it was detuned about 4.5 cents upwards (arguably a breaking change).
+- [plaits~] (and [plaits.m~] by extension) fixed tuning as it was detuned about 4.5 cents upwards (arguably a breaking change). It also now uses the proper Pd sample rate for things like converting to delay time and stuff.
 - [op] made it a compiled object,added "!-" and "!/".
 - [op~] allow lists as arguments and added "log", "min", "max", "pow", "*", "-", "+", "/", "!-" and "!/".
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
