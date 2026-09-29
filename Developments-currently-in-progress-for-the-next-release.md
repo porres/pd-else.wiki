@@ -45,7 +45,6 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences.
-- [plaits~] (and [plaits.m~] by extension) fixed tuning as it was detuned about 4.5 cents upwards (arguably a breaking change). It also now uses the proper Pd sample rate for things like converting to delay time and stuff.
 - [op] made it a compiled object,added "!-" and "!/".
 - [op~] allow lists as arguments and added "log", "min", "max", "pow", "*", "-", "+", "/", "!-" and "!/".
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
@@ -115,6 +114,7 @@ added a sine wave with waveshaping.
 - [ffdelay~] fixed setting the delay size with arguments.
 - [comb.rev~] added -size flag
 - [allpass.filt~] is now a compiled object and has many new multichannel features. There's also a new feedback inlet, suited for implementing phasers.
+- [plaits~] (and [plaits.m~] by extension) fixed tuning as it was detuned about 4.5 cents upwards (arguably a breaking change). It also now uses the proper Pd sample rate for things like converting to delay time and stuff. I also figured out some missing features, cause the docs was misleading and simply missing info! So now I documented how mod amount affects when inputs are not patched. One example is how to do pitch envelope on the bassdrum engine. I can't believe I'm still getting this object right (see [plait.m~] changes also in MERDA below).
 - Expanded MC support to [vsaw~] and [xfade.mc~].
 - Fixed MC init on [rampnoise~], [stepnoise~], [randpulse~] and [randpulse2~].
 - Added MC support to: [add~], [lop3~], [svfilter~], [sidechain~], [xselect~], [biquads~], [comb.rev~], [allpass.rev~], [stretch.shift~], [echo.rev~], [allpass.filt~], [crossover~], [filterdelay~], [ffdelay~], [fbdelay~], [revdelay~], [comb.filt~], [lop.bw~], [hip.bw~], [del.in~], [del.out~], [lfnoise~], [pluck~], [gendyn~], [damp.osc~], [blip~], [resonator~], [resonator2~], [xmod~],  [xmod2~], [pitch.shift~], [drunkard~], [morph~], [hann~], [rms~], [noisegate~], [expand~], [compress~], [mov.avg~], [mov.rms~], [shaper~], [meter~], [tremolo~], [vibrato~], [norm~], [above~], [tabread~], [detect~], [schmitt~], [status~], [pulsecount~], [pulsediv~], [trighold~], [toggleff~], [gate2imp~], [tempo~], [pimpmul~], [sh~], [downsample~], [play.file~], [tabreader~], [envelope~], [oscnoise~], [lowpass~], [lowshelf~], [highpass~], [highshelf~], [bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~], [quad~], [power~], [drive~], [drive.m~], [vcf.m~], [phaser~], [phaser.m~], [flanger~], [flanger.m~], [crush~], [crush.m~], [chorus~], [chorus.m~], [rm~] and [rm.m~].
