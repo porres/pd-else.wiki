@@ -45,6 +45,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences.
+- [display] is now a luajit code with more features, like choosing colors from preferences and adapt to theme.
 - [op] made it a compiled object,added "!-" and "!/".
 - [op~] allow lists as arguments and added "log", "min", "max", "pow", "*", "-", "+", "/", "!-" and "!/".
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
