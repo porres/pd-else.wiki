@@ -46,6 +46,7 @@ Breaking changes:
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences.
 - [display] is now a luajit code with more features, like choosing colors from preferences and adapt to theme.
+- [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency. It also adapts to the theme and has transparency levels.
 - [op] made it a compiled object,added "!-" and "!/".
 - [op~] allow lists as arguments and added "log", "min", "max", "pow", "*", "-", "+", "/", "!-" and "!/".
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
@@ -105,7 +106,6 @@ added a sine wave with waveshaping.
 - [tabgen] fix "apply gauss", added logistic and cauchy distributions. 
 - [blockize~], added more features to be consistent with [sr~]/[nyquist~], such as var symbol name.
 - [lua] updated pdlua to a new version that also loads luajit (faster). There are countless new features for lua support, mostly for graphics, specially allowing a properties window and image formats support.
-- [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency.
 - [scope3d~] is now also a .luajit code instead of .pd_lua, which is faster and more efficient.
 - [op~] fixed some results for multichannel opeartions.
 - [tremolo~] fixed depth parameter and added signal input for rate/depth.
