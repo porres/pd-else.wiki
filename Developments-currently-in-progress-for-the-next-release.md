@@ -45,9 +45,9 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences.
-- [display] is now a luajit code with more features, like choosing colors from preferences and adapt to theme.
+- [display] and [drum.seq] are now objects coded in luajit with more features, like choosing colors from preferences and adapt to theme.
 - [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency. It also adapts to the theme and has transparency levels.
-- [op] made it a compiled object,added "!-" and "!/".
+- [op] made it a compiled object, added "!-" and "!/".
 - [op~] allow lists as arguments and added "log", "min", "max", "pow", "*", "-", "+", "/", "!-" and "!/".
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
 - [drive~] added 6 new more soft clipping modes.
