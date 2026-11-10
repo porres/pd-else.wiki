@@ -55,7 +55,6 @@ Enhancements/fixes/other changes:
 - [bicoeff] added args to filter type to set it via messages. Added staesaving and a bang method, plus several other improvements in the code (for instance, calculations are now done on the C-side). Changing bandwidth now only affects horizontal axis change (so it doesn't affect the gain). Improved cursor management.
 - expanded maximum number of channel from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
 - [out~]/[out2~]/[out4~]/[out.mc~] - added [clip~ -1 1] before the output as a safe guard
-- [note] Fix initializing with a zoomed patch. Improvements to properties, like being able to use a dropmenu for system installed fonts.
 - [ctl.in] fixed listening controller 0.
 - [bl.square~] fixed waveform for width 0 and width 1. Fixed width arg not working.
 - [bl.vsaw~] fixed waveform and width arg not working.
@@ -94,6 +93,7 @@ added a sine wave with waveshaping.
 - [sender]/[receiver]: there's a new feature that allows [receiver] to "learn" which [sender] is sending values (like MIDI-learn), plus 'forget' and 'deactivate' messages. A new outlet outputs the learnt symbol. It can listen to [sender] and built-in send names in [knob] for that. A new '-local' flag makes [sender] and [receive] work locally within a single patch window, so even other objects with the same name on different windows will be independent.
 - [pad] / [function]: added a resizing handle.
 - [knob] / [note] and [scope~] have been adapted to work with the new zooming system for 0.57. Earlier versions cannot resize via the handle in 0.57 and above.
+- [note] Fix initializing with a zoomed patch. Improvements to properties, like being able to use a dropmenu for system installed fonts. Fixed support for "\". Added text selection, control+c / control+v / control+x. Added theme and symbol colors (hex and names).
 - [scope~] added line width, transparency, theme and symbol colors (hex and names), plus colors message for all colors.
 - [knob]: Many things besides the new "send learn" feature mentioned above. Improved properties. Fixed saving send/receive/var names with spaces. The display number format changed. Added a 'reload' message to reload the load value (and added alt/option+click for this same feature). Fixed mouse wheel scrolling for Windows/Linux. Now when changing the focused window the knob is deactivated and stops receiving mouse scrolling and arrow keys when controlling another patch window. Fixed outline color at initialization. Added a 'default' value which can be different than arc start and now double clicking resets to it. Added 'dirty' message to allow setting the patch dirty when changing things via messages. Plus other significant improvements to the properties and I can't believe I'm still improving and adding things to this object...
 - [adsr~] fixed a bug when jumping to the release phase before the sustain phase. 
