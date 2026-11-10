@@ -41,6 +41,7 @@ Breaking changes:
 - [duck~] renamed to [sidechain~] cause that's what it actually is.
 - [lop2~] renamed to [lop3~]
 - [lowpass~]/[highpass~] default Q is now sqrt(0.5) (arguably not a breaking change).
+- [note] deleted 'bg' message, now we have a "transparent" mode as other guis.
 
 
 Enhancements/fixes/other changes:
