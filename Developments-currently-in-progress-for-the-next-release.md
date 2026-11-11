@@ -92,7 +92,7 @@ added a sine wave with waveshaping.
 - [mix~] added flag and message to set control gain values in dB (signal input is still only linear)
 - [phaser~] added signal inlets to set Q and wet.
 - [sender]/[receiver]: there's a new feature that allows [receiver] to "learn" which [sender] is sending values (like MIDI-learn), plus 'forget' and 'deactivate' messages. A new outlet outputs the learnt symbol. It can listen to [sender] and built-in send names in [knob] for that. A new '-local' flag makes [sender] and [receive] work locally within a single patch window, so even other objects with the same name on different windows will be independent.
-- [function]: added theme, transparency, symbol colors (hex and names), properties and a resizing handle.
+- [function]: added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle.
 - [pad]: added theme, symbol colors (hex and names), properties and a resizing handle.
 - [knob] / [note] and [scope~] have been adapted to work with the new zooming system for 0.57. Earlier versions cannot resize via the handle in 0.57 and above.
 - [note] Improvements to properties, like being able to use a dropmenu for system installed fonts. Fixed support for "\". Added text selection, adeed copy/cut/paste/click and drag to select/double-click to select/undo. Added theme and symbol colors (hex and names).
