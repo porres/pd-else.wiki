@@ -99,6 +99,7 @@ added a sine wave with waveshaping.
 - [button]: added resize handle, symbol colors, theme and properties
 - [numbox~]: added color symbols, theme and transparency
 - [function]: added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle.
+- [popmenu]: added symbol colors (hex and names).
 - [pad]: added theme, symbol colors (hex and names), properties and a resizing handle.
 - [knob] / [note] and [scope~] have been adapted to work with the new zooming system for 0.57. Earlier versions cannot resize via the handle in 0.57 and above.
 - [note] Improvements to properties, like being able to use a dropmenu for system installed fonts. Fixed support for "\". Added text selection, adeed copy/cut/paste/click and drag to select/double-click to select/undo. Added theme and symbol colors (hex and names).
