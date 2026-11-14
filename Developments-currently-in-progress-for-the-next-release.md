@@ -46,8 +46,6 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences.
-- [display] and [drum.seq] are now objects coded in luajit with more features, like choosing colors from preferences and adapt to theme.
-- [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency. It also adapts to the theme and has transparency levels.
 - [op] made it a compiled object, added "!-" and "!/".
 - [op~] allow lists as arguments and added "log", "min", "max", "pow", "*", "-", "+", "/", "!-" and "!/".
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
@@ -104,8 +102,6 @@ added a sine wave with waveshaping.
 - [envelope~] now the phase input is clipped from 0-1 (arguably a breaking change). 
 - [tabgen] fix "apply gauss", added logistic and cauchy distributions. 
 - [blockize~], added more features to be consistent with [sr~]/[nyquist~], such as var symbol name.
-- [lua] updated pdlua to a new version that also loads luajit (faster). There are countless new features for lua support, mostly for graphics, specially allowing a properties window and image formats support.
-- [scope3d~] is now also a .luajit code instead of .pd_lua, which is faster and more efficient.
 - [op~] fixed some results for multichannel opeartions.
 - [tremolo~] fixed depth parameter and added signal input for rate/depth.
 - [vibrato~] added signal input for rate/depth.
@@ -119,6 +115,11 @@ added a sine wave with waveshaping.
 
 GUI objects:
 
+- [lua] updated pdlua to a new version that also loads luajit (faster). There are countless new features for lua support, mostly for graphics, specially allowing a properties window and image formats support.
+- [scope3d~] is now also a .luajit code instead of .pd_lua, which is faster and more efficient.
+- [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency. It also adapts to the theme and has transparency levels.
+- [display] and [drum.seq] are not abstractions anymore, but objects coded in luajit (faster with more features, like choosing colors from preferences and adapt to theme.
+
 - All GUIs improved to use Pd colors for selection and stuff, properties have been improved as well and standardized.
 - [knob] / [note] and [scope~] have been adapted to work with the new zooming system for 0.57. Earlier versions cannot resize via the handle in 0.57 and above.
 - [knob]: Many things besides the new "send learn" feature mentioned above. Improved properties. Fixed saving send/receive/var names with spaces. The display number format changed. Added a 'reload' message to reload the load value (and added alt/option+click for this same feature). Fixed mouse wheel scrolling for Windows/Linux. Now when changing the focused window the knob is deactivated and stops receiving mouse scrolling and arrow keys when controlling another patch window. Fixed outline color at initialization. Added a 'default' value which can be different than arc start and now double clicking resets to it. Added 'dirty' message to allow setting the patch dirty when changing things via messages. Plus other significant improvements to the properties and I can't believe I'm still improving and adding things to this object...
@@ -129,7 +130,7 @@ GUI objects:
 - [button]: added resize handle, symbol colors, theme and properties
 - [numbox~]: added color symbols, theme and transparency
 - [function]: added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle.
-- [bicoeff]: now we hide inlet/outlet in edit mode as other GUIs, added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle.
+- [bicoeff]: now we hide inlet/outlet in edit mode as other GUIs, added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle. Fixed displacing.
 - [messbox]: now we hide inlet/outlet in edit mode as other guis, added color symbols, resize handle and properties, fixed paste error and other issues
 - [popmenu]: added symbol colors (hex and names).
 - [pad]: added theme, symbol colors (hex and names), properties and a resizing handle.
