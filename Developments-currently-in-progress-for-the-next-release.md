@@ -91,20 +91,7 @@ added a sine wave with waveshaping.
 - [sfont~] fixed some crashes when trying to load invalid programs
 - [mix~] added flag and message to set control gain values in dB (signal input is still only linear)
 - [phaser~] added signal inlets to set Q and wet.
-- [sender]/[receiver]: there's a new feature that allows [receiver] to "learn" which [sender] is sending values (like MIDI-learn), plus 'forget' and 'deactivate' messages. A new outlet outputs the learnt symbol. It can listen to [sender] and built-in send names in [knob] for that. A new '-local' flag makes [sender] and [receive] work locally within a single patch window, so even other objects with the same name on different windows will be independent.
-- [knob]: Many things besides the new "send learn" feature mentioned above. Improved properties. Fixed saving send/receive/var names with spaces. The display number format changed. Added a 'reload' message to reload the load value (and added alt/option+click for this same feature). Fixed mouse wheel scrolling for Windows/Linux. Now when changing the focused window the knob is deactivated and stops receiving mouse scrolling and arrow keys when controlling another patch window. Fixed outline color at initialization. Added a 'default' value which can be different than arc start and now double clicking resets to it. Added 'dirty' message to allow setting the patch dirty when changing things via messages. Plus other significant improvements to the properties and I can't believe I'm still improving and adding things to this object...
-- All GUIs improved to use Pd colors for selection and stuff, properties have been improved as well and standardized.
-- [colors]: added Pd colors support
-- [messbox]: fix paste error
-- [button]: added resize handle, symbol colors, theme and properties
-- [numbox~]: added color symbols, theme and transparency
-- [function]: added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle.
-- [popmenu]: added symbol colors (hex and names).
-- [pad]: added theme, symbol colors (hex and names), properties and a resizing handle.
-- [messbox]: now we hide inlet/outlet in edit mode as other guis, added color symbols, resize handle and properties, fixed paste error and other issues
-- [knob] / [note] and [scope~] have been adapted to work with the new zooming system for 0.57. Earlier versions cannot resize via the handle in 0.57 and above.
-- [note] Improvements to properties, like being able to use a dropmenu for system installed fonts. Fixed support for "\". Added text selection, adeed copy/cut/paste/click and drag to select/double-click to select/undo. Added theme and symbol colors (hex and names).
-- [scope~] added line width, transparency, theme and symbol colors (hex and names), plus colors message for all colors.
+
 - [adsr~] fixed a bug when jumping to the release phase before the sustain phase. 
 - [adsr~]/[asr~]: fixed initialization with flags. Added 'minsustain' / 'maxsustain' for advanced control of sustain time and to allow the object to be triggered as a one shot envelope via impulses. 
 - [adsr~], [decay~], [asr~] and [envgen~]: add 'normalization' method
@@ -127,7 +114,28 @@ added a sine wave with waveshaping.
 - [ffdelay~] fixed setting the delay size with arguments.
 - [comb.rev~] added -size flag
 - [allpass.filt~] is now a compiled object and has many new multichannel features. There's also a new feedback inlet, suited for implementing phasers.
+- [sender]/[receiver]: there's a new feature that allows [receiver] to "learn" which [sender] is sending values (like MIDI-learn), plus 'forget' and 'deactivate' messages. A new outlet outputs the learnt symbol. It can listen to [sender] and built-in send names in [knob] for that. A new '-local' flag makes [sender] and [receive] work locally within a single patch window, so even other objects with the same name on different windows will be independent.
 - [plaits~] (and [plaits.m~] by extension) fixed tuning as it was detuned about 4.5 cents upwards (arguably a breaking change). It also now uses the proper Pd sample rate for things like converting to delay time and stuff. This is still ongoing as some engines were not SR aware. Use a SR of 48khz to be "safe". We now use a hardware accurate timing for the envelopes. I removed a silly trigger delay that made no sense in the Pd port so now the object is more responsive (it used to wait a block of audio). Not only that, but clever hacks were made so the object was sample accurate for triggering! Another feature is that we can finally trigger the object with impulses. For last, I also removed an unnecessary 16bit quantization, because this is Pd (this also took care of a micro DC-Offset). I also figured out some missing features, cause the docs was misleading and simply missing info (so now I documented how mod amount affects when inputs are not patched. One example is how to do pitch envelope on the bassdrum engine)! You also get MC support (see it listed below). I can't believe I'm still getting this object right (see [plait.m~] changes also in MERDA below).
+
+GUI objects:
+
+- All GUIs improved to use Pd colors for selection and stuff, properties have been improved as well and standardized.
+- [knob] / [note] and [scope~] have been adapted to work with the new zooming system for 0.57. Earlier versions cannot resize via the handle in 0.57 and above.
+- [knob]: Many things besides the new "send learn" feature mentioned above. Improved properties. Fixed saving send/receive/var names with spaces. The display number format changed. Added a 'reload' message to reload the load value (and added alt/option+click for this same feature). Fixed mouse wheel scrolling for Windows/Linux. Now when changing the focused window the knob is deactivated and stops receiving mouse scrolling and arrow keys when controlling another patch window. Fixed outline color at initialization. Added a 'default' value which can be different than arc start and now double clicking resets to it. Added 'dirty' message to allow setting the patch dirty when changing things via messages. Plus other significant improvements to the properties and I can't believe I'm still improving and adding things to this object...
+- [note] Improvements to properties, like being able to use a dropmenu for system installed fonts. Fixed support for "\". Added text selection, adeed copy/cut/paste/click and drag to select/double-click to select/undo. Added theme and symbol colors (hex and names).
+- [scope~] added line width, transparency, theme and symbol colors (hex and names), plus colors message for all colors.
+- [colors]: added Pd colors support
+- [messbox]: fix paste error
+- [button]: added resize handle, symbol colors, theme and properties
+- [numbox~]: added color symbols, theme and transparency
+- [function]: added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle.
+- [bicoeff]: now we hide inlet/outlet in edit mode as other GUIs, added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle.
+- [messbox]: now we hide inlet/outlet in edit mode as other guis, added color symbols, resize handle and properties, fixed paste error and other issues
+- [popmenu]: added symbol colors (hex and names).
+- [pad]: added theme, symbol colors (hex and names), properties and a resizing handle.
+
+MC Support
+
 - Expanded MC support to [vsaw~] and [xfade.mc~].
 - Fixed MC init on [rampnoise~], [stepnoise~], [randpulse~] and [randpulse2~].
 - Added MC support to: [add~], [lop3~], [svfilter~], [sidechain~], [xselect~], [biquads~], [comb.rev~], [allpass.rev~], [stretch.shift~], [echo.rev~], [allpass.filt~], [crossover~], [filterdelay~], [ffdelay~], [fbdelay~], [revdelay~], [comb.filt~], [lop.bw~], [hip.bw~], [del.in~], [del.out~], [lfnoise~], [pluck~], [plaits~] [gendyn~], [damp.osc~], [blip~], [resonator~], [resonator2~], [xmod~],  [xmod2~], [pitch.shift~], [drunkard~], [morph~], [hann~], [rms~], [noisegate~], [expand~], [compress~], [mov.avg~], [mov.rms~], [shaper~], [meter~], [tremolo~], [vibrato~], [norm~], [above~], [tabread~], [detect~], [schmitt~], [status~], [pulsecount~], [pulsediv~], [trighold~], [toggleff~], [gate2imp~], [tempo~], [pimpmul~], [sh~], [downsample~], [play.file~], [tabreader~], [envelope~], [oscnoise~], [lowpass~], [lowshelf~], [highpass~], [highshelf~], [bandpass~], [resonant~], [bandstop~], [eq~], [brown~], [ikeda~], [latoocarfian~], [lincong~], [logistic~], [standard~], [fbsine2~], [henon~], [lorenz~], [quad~], [power~], [drive~], [drive.m~], [vcf.m~], [phaser~], [phaser.m~], [flanger~], [flanger.m~], [crush~], [crush.m~], [chorus~], [chorus.m~], [rm~] and [rm.m~].
