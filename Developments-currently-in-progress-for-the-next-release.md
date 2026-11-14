@@ -119,7 +119,7 @@ GUI objects:
 - [lua] updated pdlua to a new version that also loads luajit (faster). There are countless new features for lua support, mostly for graphics, specially allowing a properties window and image formats support.
 - [scope3d~] is now also a .luajit code instead of .pd_lua, which is faster and more efficient.
 - [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency. It also adapts to the theme and has transparency levels.
-- [display] and [drum.seq] are not abstractions anymore, but objects coded in luajit (faster with more features, like choosing colors from preferences and adapt to theme.
+- [display], [mtx.ctl] and [drum.seq] are not abstractions anymore, but objects coded in luajit (faster with more features, like choosing colors from preferences, set transparency and adapt to theme.
 
 - All GUIs improved to use Pd colors for selection and stuff, properties have been improved as well and standardized.
 - [knob] / [note] and [scope~] have been adapted to work with the new zooming system for 0.57. Earlier versions cannot resize via the handle in 0.57 and above.
