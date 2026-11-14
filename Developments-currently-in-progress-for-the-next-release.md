@@ -148,8 +148,8 @@ MC Support
 
 Objects count: total of 655 (355 signal objects [270 of which are MC aware] and 300 control objects)! 
 
-- 379 coded objects (234 signal objects / 145 control objects [including lua])
-- 251 abstractions objects (97 signal objects / 154 control objects)
+- 382 coded objects (233 signal objects / 149 control objects [including lua])
+- 248 abstractions objects (98 signal objects / 150 control objects)
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
 --------------------------------------
