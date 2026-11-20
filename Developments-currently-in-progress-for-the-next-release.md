@@ -145,10 +145,10 @@ MC Support
 
 - 72 new objects: [formlet~] (similar to an old [resonant2~] object that was deleted earlier), [formant~], [paf~], [vosim~], [formfm~], [packet~], [bassdrum~], [limit~], [conv.filt~], [moog~], [lop2~], [hip2~], [dcblock~], [svfilter2~], [pvretune~], [gatenorm], [gatenorm~], [tanh], [atan2~], [hz2bpm], [bpm2hz], [sign], [sign~], [keytrack], [keytrack2], [keytrack~], [keytrack2~], [shark~], [fbdelay2~], [streamin~], [streamout~], [gatemin~], [gatemin], [closebang], [intervals], [beat2ms], [ms2beat], [notes.on], [sortnote], [unique], [filter], [reorder], [elapsed], [robin], [listspread], [shift], [fonts], [lsystem], [messcoll], [mutli.hsl], [range.vsl], [nlist.insert], [nlist.delete], [nlist.append], [nlist.prepend], [nlist.define], [nlist.depth], [nlist.flat], [nlist.get], [nlist.iter], [nlist.len], [nlist.set], [nlist.traverse], [dict.define], [dict.add], [dict.delete], [dict.get], [dict.has], [dict.keys], [dict.set] and [dict.size]. Plus [seq.m~].
 
-Objects count: total of 657 (355 signal objects [270 of which are MC aware] and 302 control objects)! 
+Objects count: total of 658 (355 signal objects [270 of which are MC aware] and 303 control objects)! 
 
-- 384 coded objects (233 signal objects / 151 control objects [including lua])
-- 248 abstractions objects (98 signal objects / 150 control objects)
+- 389 coded objects (233 signal objects / 156 control objects [including lua])
+- 244 abstractions objects (98 signal objects / 146 control objects)
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
 --------------------------------------
