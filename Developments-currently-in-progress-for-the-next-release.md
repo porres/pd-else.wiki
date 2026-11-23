@@ -117,7 +117,7 @@ added a sine wave with waveshaping.
 GUI objects:
 
 - [lua] updated pdlua to a new version that also loads luajit (faster). There are countless new features for lua support, mostly for graphics, specially allowing a properties window and image formats support.
-- [scope3d~] is now also a .luajit code instead of .pd_lua, which is faster and more efficient.
+- [scope3d~] is now also a .luajit code instead of .pd_lua, which is faster and more efficient. It now has theme/transparency and properties as well.
 - [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency. It also adapts to the theme and has transparency levels.
 - [display], [mtx.ctl], [drum.seq], [slider2], [multi.vsl], [range.hsl] and [zbiplot] are not abstractions anymore, but objects coded in luajit (faster with more features, like choosing colors from preferences, set transparency and adapt to theme). Specially [zbiplot] has many new features and is basically a new object that can also deal with higher orders and cascading, plus a new visual overall.
 - All GUIs improved to use Pd colors for selection and stuff, properties have been improved as well and standardized.
