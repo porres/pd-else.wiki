@@ -43,7 +43,7 @@ Breaking changes:
 - [lowpass~]/[highpass~] default Q is now sqrt(0.5) (arguably not a breaking change).
 - [note] deleted 'bg' message, now we have a "transparent" mode as other guis.
 - [canvas.zoom] deleted, but just because it is useless and ineffective in 0.57
-
+- [pic]/[button] renamed 'latch' to 'gate'
 
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences.
