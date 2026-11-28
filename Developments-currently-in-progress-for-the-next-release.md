@@ -126,7 +126,7 @@ GUI objects:
 - [note] Improvements to properties, like being able to use a dropmenu for system installed fonts. Fixed support for "\". Added text selection, adeed copy/cut/paste/click and drag to select/double-click to select/undo. Added theme and symbol colors (hex and names).
 - [scope~] added line width, transparency, theme and symbol colors (hex and names), plus colors message for all colors.
 - [colors]: added Pd colors support
-- [messbox]: fix paste error
+- [messbox]: fixed a loadbang issue and a paste error
 - [button]: added resize handle, symbol colors, theme and properties
 - [numbox~]: added color symbols, theme and transparency
 - [function]: added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle.
