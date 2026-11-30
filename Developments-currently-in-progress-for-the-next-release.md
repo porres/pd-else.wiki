@@ -24,7 +24,6 @@ CHANGELOG:
 Breaking changes:
 - [ikeda~], [latoocarfian~], [lincong~], [logistic~], [quad~], [standard~], [lorenz~], [fbsine2~] and [henon~] - by adding multichannel support to thse chaotic generators, a list input now sets frequency and not coeffs. Some other changes happened to make them all more consistent.
 - [ikeda~], removed 2nd signal output for consistency and added a builtin DC Offset filter for usable audio range.
-- [delace~] fixed an error with no input.
 - [compress~] fixed setting size.
 - [arpeggiator]: there's a new unsorted mode now by default, "up/down" message/flag renamed to "forward/rev". You can sort now via a new 'sort' message/flag.
 - [pm2~]/[pm4~]/[pm6~] and [pm6.m~]: detuning used to be applied to the frequency before ratio multiplication, which was wrong. Now it's applied later and allows you to set a fixed frequency if the ratio is 0. The level inputs now also affect modulation level within the matrix, as it should have been from the start but I fucked that up - the [pm6.m~] was also fixed by this by extension.
@@ -54,6 +53,7 @@ Enhancements/fixes/other changes:
 - [op~] allow lists as arguments and added "log", "min", "max", "pow", "*", "-", "+", "/", "!-" and "!/".
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
 - [drive~] added 6 new more soft clipping modes.
+- [delace~] fixed an error with no input.
 - [power~] added a new mode which used to be mode 1 in [drive~]
 - [bicoeff] added args to filter type to set it via messages. Added staesaving and a bang method, plus several other improvements in the code (for instance, calculations are now done on the C-side). Changing bandwidth now only affects horizontal axis change (so it doesn't affect the gain). Improved cursor management.
 - expanded maximum number of channel from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
