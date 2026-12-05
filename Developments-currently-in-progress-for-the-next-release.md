@@ -39,6 +39,7 @@ Breaking changes:
 - [stack] has been renamed to [deque], but can still be created with the old name. Also, support for list was added. It now reports "-1" when empty, also improved the right outlet output.
 - [del.in~] removed outlet to help with order of execution (just use [ffdelay~])
 - [phaser~] / [phaser.m~] / [flanger~] / [flanger.m~] have been refactored to conform to a more faithful implementation
+- [rec] has been simplified yet some more (it was already a simplified version of [cyclone/mtr]), no more independent track playing and things like that. The idea is that you should use more objects for independent track manipulations. I just hope no one was doing anything like it, cause I also think it doesn't make much sense... if you recorded a bunch of channels for a performance, you probably want them in sync.
 - [duck~] renamed to [sidechain~] cause that's what it actually is.
 - [lop2~] renamed to [lop3~]
 - [lowpass~]/[highpass~] default Q is now sqrt(0.5) (arguably not a breaking change).
