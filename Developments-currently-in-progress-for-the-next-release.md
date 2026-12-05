@@ -137,6 +137,7 @@ GUI objects:
 - [messbox]: now we hide inlet/outlet in edit mode as other guis, added color symbols, resize handle and properties, fixed paste error and other issues
 - [popmenu]: added symbol colors (hex and names).
 - [pad]: added theme, symbol colors (hex and names), properties and a resizing handle.
+- [else] now detects and reports if it's loaded in pd-l2ork correctly (and ELSE is in the process of being incorporated into Pd-L2ork, yay!)
 
 MC Support
 
