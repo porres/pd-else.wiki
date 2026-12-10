@@ -56,6 +56,7 @@ Enhancements/fixes/other changes:
 - [drive~] added 6 new more soft clipping modes.
 - [delace~] fixed an error with no input.
 - [power~] added a new mode which used to be mode 1 in [drive~]
+- [hann~] improved initialization.
 - [lcm] is now a compiled object.
 - [bicoeff] added args to filter type to set it via messages. Added staesaving and a bang method, plus several other improvements in the code (for instance, calculations are now done on the C-side). Changing bandwidth now only affects horizontal axis change (so it doesn't affect the gain). Improved cursor management.
 - expanded maximum number of channel from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
