@@ -49,7 +49,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - browser plugin has been revamped and now you can disable it via preferences.
-- [sfload] fixed loading files with different sample rates.
+- [sfload] fixed loading files with different sample rates and fixes threaded mode.
 - [op] made it a compiled object, added "!-" and "!/".
 - [op~] allow lists as arguments and added "log", "min", "max", "pow", "*", "-", "+", "/", "!-" and "!/".
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
