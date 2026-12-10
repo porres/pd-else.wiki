@@ -56,6 +56,7 @@ Enhancements/fixes/other changes:
 - [drive~] added 6 new more soft clipping modes.
 - [delace~] fixed an error with no input.
 - [power~] added a new mode which used to be mode 1 in [drive~]
+- [lcm] is now a compiled object.
 - [bicoeff] added args to filter type to set it via messages. Added staesaving and a bang method, plus several other improvements in the code (for instance, calculations are now done on the C-side). Changing bandwidth now only affects horizontal axis change (so it doesn't affect the gain). Improved cursor management.
 - expanded maximum number of channel from 64 to 4096 in table playing objects like [tabplayer~], [tabreader~], [tabwriter~], etc...
 - [out~]/[out2~]/[out4~]/[out.mc~] - added [clip~ -1 1] before the output as a safe guard
@@ -125,6 +126,7 @@ GUI objects:
 - [circle] is now a single '.luajit' code with properties window and not an abstraction that loaded circle.pd_lua as a dependency. It also adapts to the theme and has transparency levels.
 - [display], [mtx.ctl], [drum.seq], [slider2], [multi.vsl], [range.hsl] and [zbiplot] are not abstractions anymore, but objects coded in luajit (faster with more features, like choosing colors from preferences, set transparency and adapt to theme). Specially [zbiplot] has many new features and is basically a new object that can also deal with higher orders and cascading, plus a new visual overall.
 - All GUIs improved to use Pd colors for selection and stuff, properties have been improved as well and standardized.
+- [scope~] added a new 'auto' mode that automatically detects the frequency and adapts the display to fit the waveform.
 - [knob] / [note] and [scope~] have been adapted to work with the new zooming system for 0.57. Earlier versions cannot resize via the handle in 0.57 and above.
 - [knob]: Many things besides the new "send learn" feature mentioned above. Improved properties. Fixed saving send/receive/var names with spaces. The display number format changed. Added a 'reload' message to reload the load value (and added alt/option+click for this same feature). Fixed mouse wheel scrolling for Windows/Linux. Now when changing the focused window the knob is deactivated and stops receiving mouse scrolling and arrow keys when controlling another patch window. Fixed outline color at initialization. Added a 'default' value which can be different than arc start and now double clicking resets to it. Added 'dirty' message to allow setting the patch dirty when changing things via messages. Plus other significant improvements to the properties and I can't believe I'm still improving and adding things to this object...
 - [note] Improvements to properties, like being able to use a dropmenu for system installed fonts. Fixed support for "\". Added text selection, adeed copy/cut/paste/click and drag to select/double-click to select/undo. Added theme and symbol colors (hex and names).
