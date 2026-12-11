@@ -139,7 +139,7 @@ GUI objects:
 - [messbox]: fixed a loadbang issue and a paste error
 - [button]: added resize handle, symbol colors, theme and properties
 - [numbox~]: added color symbols, theme and transparency
-- [function]: added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle.
+- [function]: fixed not deleting dots on windows (or out of macOS), added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle.
 - [bicoeff]: now we hide inlet/outlet in edit mode as other GUIs, added theme, transparency, loadbang, symbol colors (hex and names), properties and a resizing handle. Fixed displacing.
 - [messbox]: now we hide inlet/outlet in edit mode as other guis, added color symbols, resize handle and properties, fixed paste error and other issues
 - [popmenu]: added symbol colors (hex and names).
