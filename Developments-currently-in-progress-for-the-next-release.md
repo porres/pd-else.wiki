@@ -171,6 +171,6 @@ Objects count: total of 668 (362 signal objects [283 of which are MC aware] and 
 - Revised filters, added a new example for convolution, a new section for nonlinear and state variable filters  and more...
 - Added a new section for formant synthesis. 
 - Added a new example for nested Allpass reverberators.
-- Number of examples: 642! 
+- Number of examples: 641!
 
 --------------------------------------
