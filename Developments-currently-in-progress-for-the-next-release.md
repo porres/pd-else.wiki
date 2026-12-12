@@ -107,7 +107,8 @@ added a sine wave with waveshaping.
 - [car2pol~]/[pol2car~] now have extra MAX named aliases: [cartopol~]/[poltocar~]. This serves to better integrate things in PlugData, and cyclone now carries these objects borrowed from ELSE.
 - [car2pol]/[pol2car] are now compiled objects with extra MAX named aliases as well, but perfectly interchangeable (exactly the same thing).
 - [play.file~], fixed 'set' message when no files are opened or playing. Fixed output when channels mismatch. Also fixed some memory leaks. Now it warns when Pd's and file's sample rates differ.
-- [sample~] fixed 'save <symbol>' message.
+- [sample~] fixed 'save <symbol>' message. Added threaded option.
+- made players (like player~/pvoc.player~) threaded, so they work better and faster when loading large files.
 - [envelope~] now the phase input is clipped from 0-1 (arguably a breaking change). 
 - [tabgen] fix "apply gauss", added logistic and cauchy distributions. 
 - [blockize~], added more features to be consistent with [sr~]/[nyquist~], such as var symbol name.
