@@ -161,7 +161,7 @@ NEW OBJECTS:
 
 - 83 new objects: [formlet~] (similar to an old [resonant2~] object that was deleted earlier), [formant~], [paf~], [vosim~], [formfm~], [packet~], [ping.pong.mc~], [tabreader.mc~], [player.mc~], [pvoc.player.mc~], [gran.player.mc~], [bassdrum~], [limit~], [conv.filt~], [moog~], [lop2~], [bp2~], [hip2~], [bp2bank~], [eqbank~], [dcblock~], [svfilter2~], [pvretune~], [gatenorm], [gatenorm~], [tanh], [atan2~], [hz2bpm], [bpm2hz], [sign], [sign~], [keytrack], [keytrack2], [keytrack~], [keytrack2~], [shark~], [fbdelay2~], [streamin~], [streamout~], [gatemin~], [gatemin], [closebang], [intervals], [beat2ms], [ms2beat], [notes.on], [sortnote], [unique], [filter], [reorder], [elapsed], [robin], [listspread], [shift], [fonts], [lsystem], [messcoll], [mutli.hsl], [range.vsl], [incdec], [nlist.insert], [nlist.delete], [nlist.append], [nlist.prepend], [nlist.define], [nlist.depth], [nlist.flat], [nlist.get], [nlist.iter], [nlist.len], [nlist.set], [nlist.sweep], [nlist.dive], [nlist.walk], [dict.define], [dict.add], [dict.delete], [dict.get], [dict.has], [dict.keys], [dict.set] and [dict.size]. Plus [seq.m~].
 
-Objects count: total of 669 (362 signal objects [284 of which are MC aware] and 306 control objects)! 
+Objects count: total of 669 (363 signal objects [284 of which are MC aware] and 306 control objects)! 
 
 - 395 coded objects (235 signal objects / 158 control objects [including lua])
 - 249 abstractions objects (104 signal objects / 145 control objects)
