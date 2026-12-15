@@ -24,7 +24,6 @@ CHANGELOG:
 Breaking changes:
 - [ikeda~], [latoocarfian~], [lincong~], [logistic~], [quad~], [standard~], [lorenz~], [fbsine2~] and [henon~] - by adding multichannel support to thse chaotic generators, a list input now sets frequency and not coeffs. Some other changes happened to make them all more consistent.
 - [ikeda~], removed 2nd signal output for consistency and added a builtin DC Offset filter for usable audio range.
-- [compress~] fixed setting size.
 - [arpeggiator]: there's a new unsorted mode now by default, "up/down" message/flag renamed to "forward/rev". You can sort now via a new 'sort' message/flag.
 - [pm2~]/[pm4~]/[pm6~] and [pm6.m~]: detuning used to be applied to the frequency before ratio multiplication, which was wrong. Now it's applied later and allows you to set a fixed frequency if the ratio is 0. The level inputs now also affect modulation level within the matrix, as it should have been from the start but I fucked that up - the [pm6.m~] was also fixed by this by extension.
 - [adsr~] disabled the newly included idea of an '-imp' flag/message. It still works, but expect errors to tell you to change. Now there's a new system based on "minimum sustain time" (see below).
@@ -33,6 +32,7 @@ Breaking changes:
 - [pulsecount~] is now indexed from 0.
 - [drive~] mode 1 has been removed and is now a new mode in [power~].
 - [power~] the power parameter is now inversed (1/p) for the default mode.
+- [properties] deleted (I never used it and now all GUIs in ELSE that would use this are compiled)
 - [seq8.m~] deleted and replaced by a new [seq.m~] module
 - [stretch.shift~] renamed to [gran.live~] but can still be created with the old name.
 - [notedur2ratio] has been renamed to [dur2beat] but can still be created with the old name. Also, support for list was added.
@@ -53,6 +53,7 @@ Enhancements/fixes/other changes:
 - [sfload] fixed loading files with different sample rates and fixes threaded mode.
 - [op] made it a compiled object, added "!-" and "!/".
 - [op~] allow lists as arguments and added "log", "min", "max", "pow", "*", "-", "+", "/", "!-" and "!/".
+- [compress~] fixed setting size.
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
 - [drive~] added 6 new more soft clipping modes.
 - [delace~] fixed an error with no input.
