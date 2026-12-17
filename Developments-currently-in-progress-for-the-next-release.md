@@ -53,6 +53,7 @@ Enhancements/fixes/other changes:
 - [sfload] fixed loading files with different sample rates and fixes threaded mode.
 - [op] made it a compiled object, added "!-" and "!/".
 - [op~] allow lists as arguments and added "log", "min", "max", "pow", "*", "-", "+", "/", "!-" and "!/".
+- [scales] fixed a bug and added support for scale names.
 - [compress~] fixed setting size.
 - [flanger~] / [flanger.m~] added new paramneters (delay, width) and more refactoring.
 - [drive~] added 6 new more soft clipping modes.
