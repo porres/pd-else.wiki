@@ -100,7 +100,6 @@ added a sine wave with waveshaping.
 - [sfont~] fixed some crashes when trying to load invalid programs
 - [mix~] added flag and message to set control gain values in dB (signal input is still only linear)
 - [phaser~] added signal inlets to set Q and wet.
-
 - [adsr~] fixed a bug when jumping to the release phase before the sustain phase. 
 - [adsr~]/[asr~]: fixed initialization with flags. Added 'minsustain' / 'maxsustain' for advanced control of sustain time and to allow the object to be triggered as a one shot envelope via impulses. 
 - [adsr~], [decay~], [asr~] and [envgen~]: add 'normalization' method
