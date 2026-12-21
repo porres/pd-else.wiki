@@ -23,6 +23,7 @@ CHANGELOG:
 
 Breaking changes:
 - [resonator2~] renamed to [modal~], there's a new [resonator2~] object now (klatt resonator).
+- similarly [resonbank~] is now [modalbank~] and we have a new [resonabnk2~] object.
 
 Enhancements/fixes/other changes:
 GUI:
@@ -32,12 +33,12 @@ M.E.R.D.A:
 
 NEW OBJECTS:
 
-- 1 new object: [resonator2~] 
+- 2 new object: [resonator2~] and [resonbank2~].
 
-Objects count: total of 671 (365 signal objects [287 of which are MC aware] and 306 control objects)! 
+Objects count: total of 672 (366 signal objects [288 of which are MC aware] and 306 control objects)! 
 
 - 396 coded objects (237 signal objects / 159 control objects [including lua])
-- 250 abstractions objects (104 signal objects / 146 control objects)
+- 251 abstractions objects (105 signal objects / 146 control objects)
 - 25 MERDA modular abstractions (24 audio / 1 control)
 
 --------------------------------------
