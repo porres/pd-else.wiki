@@ -26,6 +26,7 @@ Breaking changes:
 - similarly [resonbank~] is now [modalbank~] and we have a new [resonabnk2~] object.
 
 Enhancements/fixes/other changes:
+- [op], fixed default arg to '+'
 GUI:
 MC Support:
 M.E.R.D.A: 
@@ -33,7 +34,7 @@ M.E.R.D.A:
 
 NEW OBJECTS:
 
-- 2 new object: [resonator2~] and [resonbank2~].
+- 2 new objects: [resonator2~] and [resonbank2~].
 
 Objects count: total of 672 (366 signal objects [288 of which are MC aware] and 306 control objects)! 
 
