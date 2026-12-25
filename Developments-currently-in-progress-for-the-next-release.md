@@ -27,6 +27,7 @@ Breaking changes:
 
 Enhancements/fixes/other changes:
 - [op], fixed default arg to '+'
+- [sfont~] now frees the previous soundfont on 'open'
 GUI:
 MC Support:
 M.E.R.D.A: 
